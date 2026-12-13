@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 330" font-family="DejaVu Sans Mono, monospace">
+  <title>Skizze: Der grüne Stein im Baukasten</title>
+  <rect width="560" height="330" fill="#fff"/>
+  <text x="20" y="34" font-size="24" font-family="DejaVu Sans, sans-serif">Ein grüner Stein für den Modus</text>
+  <!-- Indikativ -->
+  <text x="20" y="80" font-size="18" font-family="DejaVu Sans, sans-serif">Indikativ</text>
+  <rect x="140" y="56" width="110" height="44" rx="6" fill="#1f5fa8" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="195" y="88" font-size="30" fill="#fff" text-anchor="middle">laudā</text>
+  <path d="M262 56 h60 v44 h-60 l10 -22 z" fill="#6b3fa0" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="296" y="88" font-size="30" fill="#fff" text-anchor="middle">t</text>
+  <text x="140" y="124" font-size="16" font-family="DejaVu Sans, sans-serif">er lobt</text>
+  <!-- Konjunktiv -->
+  <text x="20" y="190" font-size="18" font-family="DejaVu Sans, sans-serif">Konjunktiv</text>
+  <rect x="140" y="166" width="90" height="44" rx="6" fill="#1f5fa8" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="185" y="198" font-size="30" fill="#fff" text-anchor="middle">laud</text>
+  <polygon points="270,162 300,188 270,214 240,188" fill="#2e7d32" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="270" y="198" font-size="28" fill="#fff" text-anchor="middle">e</text>
+  <path d="M312 166 h60 v44 h-60 l10 -22 z" fill="#6b3fa0" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="346" y="198" font-size="30" fill="#fff" text-anchor="middle">t</text>
+  <text x="140" y="234" font-size="16" font-family="DejaVu Sans, sans-serif">er soll loben / er möge loben … (Gebrauch → Kap. 2)</text>
+  <!-- Legend -->
+  <g font-size="15" font-family="DejaVu Sans, sans-serif">
+    <rect x="20" y="268" width="22" height="16" rx="3" fill="#1f5fa8" stroke="#1a1a1a"/><text x="48" y="281">Stamm (blau, Rechteck)</text>
+    <polygon points="231,266 242,276 231,286 220,276" fill="#2e7d32" stroke="#1a1a1a"/><text x="250" y="281">Moduszeichen (grün, Raute)</text>
+    <path d="M20 296 h22 v16 h-22 l5 -8 z" fill="#6b3fa0" stroke="#1a1a1a"/><text x="48" y="309">Personalendung (lila, Kerbe links)</text>
+  </g>
+</svg>

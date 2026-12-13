@@ -87,6 +87,84 @@ nennt nur Bitten/Fordern. Kap. 3 nimmt die Verben des Fürchtens deshalb mit auf
   Wikipedia v. a. für indirekte Fragen → Kap. 4 sagt „vor allem im indirekten Fragesatz“. Lemmalängen prüfe ich in Code
   in Wiktionary.
 
+### Schwester-Apps (Live-Seiten und deren Content-Guides, gelesen am 2026-12-13)
+
+- Baukasten (#531/#535): statische SVGs, erzeugt von `scripts/baukasten.ts` aus `src/data/steine.yaml`; Steine mit
+  Farbe **und** Form (Stamm blau Rechteck, Perfektstamm dunkelblau gestreift, Bindevokal grau Keil, Tempuszeichen orange
+  Sechseck, Personalendung lila Kerbe, Infinitivendung Spitze, Passivendung rot Zacken, PPP braun Fahne, Form von esse
+  weißes Oval). Übungskomponente `Baukasten.vue` (Modi `zerlegen`, `bauen`, neutrale Steine ohne Farbe). Guide von #531:
+  „#536 a green `modus` stone: a new record, no code change.“ Schreibweise: `laudā|tur`, Stein mit U+2011 (‑ba‑).
+- Seitenaufbau: Einstieg (Szene + „Nach dieser Seite kannst du … Du brauchst dafür …“ + eine Aufgabe) → Erklärung mit
+  Bild, Tabelle ≤ 2 Spalten, Merke → „Wörter für die Übungen“ → „Übungen“ (≥ 4, endet mit „Als Nächstes …“) →
+  Kapitelende „Rückblick“. Wiederholungsseite „Das brauchst du hier“ ohne Bild und Setting.
+- Satzbild (#532): Kern, Baustein, andocken; Bedingungssatz dockt als adverbiale Bestimmung an („Unter welcher
+  Bedingung?“); Realis: beide Prädikate im Indikativ, sī „wenn, falls“, nisi „wenn nicht“.
+- Figuren: #531 Tullia (11), Lucius (9), Großvater; #535 Livia (16, schreibt Nachrichten auf eine Tafel am Forum),
+  Marcus (17); #532 Claudia (11), Titus (12).
+
+### Seiten und Kapitel (erste Version)
+
+Kapitel `moduszeichen` „Das Moduszeichen“ – der grüne Stein:
+
+1. `das-brauchst-du` – recap: passiv-praesensstamm, passiv-perfektstamm, infinitiv-praesens, infinitiv-perfekt.
+2. `konjunktiv-praesens` – -e-/-a-, Passiv (laudētur, regātur), eigene Formen sim, possim, velim, nōlim, mālim, eam,
+   feram; Fallen regam/audiam/capiam (Futur I = Konj.), regēs ↔ regās, monēs ↔ laudēs. Was „Konjunktiv“ heißt, nur
+   als Ausblick (Bedeutung → Kap. 2).
+3. `konjunktiv-imperfekt` – Infinitiv Präsens + Endung (‑rē‑): laudārem, essem, possem, vellem, īrem, ferrem;
+   laudārētur. Falle: laudāre (Infinitiv) ↔ laudārem.
+4. `konjunktiv-perfekt` – Perfektstamm + ‑eri‑ (laudāverim); PPP + sim (laudātus sit); Falle: Futur II nur in der
+   1. Sg. verschieden (‑erō/‑erim).
+5. `konjunktiv-plusquamperfekt` – Infinitiv Perfekt + Endung (‑issē‑): laudāvissem; laudātus esset; Indikativ ↔
+   Konjunktiv umbauen in allen vier Tempora; Rückblick: der Baukasten mit allen grünen Steinen.
+
+Kapitel `kompass` „Wollen, wünschen, vermuten“ – der Konjunktiv-Kompass:
+
+6. `das-brauchst-du` – recap: satzarten, konditionalsaetze.
+7. `aufforderung-im-konjunktiv` – Richtung Wille: Hortativ (1. Pl., „Lasst uns …“), Jussiv (3. P., „Er soll …“),
+   Prohibitiv nē + Konj. Perf. („Tu das nicht!“), nōlī/nōlīte + Inf.
+8. `wunschsaetze` – Richtung Wunsch: utinam (nē), Präs./Perf. erfüllbar („Hoffentlich …“), Impf./Plqpf. unerfüllbar
+   („Wenn … doch …!“ Gegenwart/Vergangenheit).
+9. `potentialis-und-deliberativ` – Richtung Möglichkeit: Potentialis Gegenwart Konj. Präs./Perf. („dürfte, könnte“),
+   Vergangenheit Konj. Impf. („man hätte … können“), Verneinung nōn; Deliberativ („Was soll ich tun?“).
+10. `irrealis` – Richtung Nichtwirklichkeit: sī/nisi + Konj. Impf. = Gegenwart, Konj. Plqpf. = Vergangenheit;
+    Tempusverschiebung ausdrücklich; baut auf dem Satzbild von #532 auf. Rückblick: der volle Kompass.
+
+Später (`increment/gliedsaetze`): Kap. 3 `ut-ne-qui` (recap hauptsatz-und-nebensatz, relativsatz; finalsatz,
+konsekutivsatz, abhaengige-begehrsaetze, konjunktiv-im-relativsatz), Kap. 4 `cum-frage-rede` (recap
+adverbialsaetze-indikativ, interrogativpronomen, aci-vorzeitig, reflexiv-im-aci; cum-mit-konjunktiv,
+indirekter-fragesatz, consecutio-temporum, oratio-obliqua). Die Consecutio-Tabelle steht schon jetzt als Datendatei
+an (zwei Tabellen à 2 Spalten: nach Haupttempus / nach Nebentempus), damit Kap. 3–4 sie füllen.
+
+Vorausgesetzt, nicht geübt (Link oder recap): Konjugationsklassen und Lernformen (#531), Futur I/II (#531),
+Passivendungen und PPP (#535), Satzarten und Bedingungssätze (#532), deutscher Konjunktiv II (Deutschunterricht).
+
+### Wie Lernende hinkommen (herleiten) und welche Fehlvorstellung das Feedback fängt
+
+- konjunktiv-praesens: vergleichen Indikativ/Konjunktiv-Paare im Baukasten und finden den neuen Stein selbst; Feedback
+  fängt „‑e‑ heißt immer Konjunktiv“ (monēs, regēs) und „regam ist nur Futur“.
+- konjunktiv-imperfekt: bauen aus dem Infinitiv, den sie kennen, die Form selbst; fängt die Verwechslung mit dem
+  Infinitiv (laudāre ↔ laudārem) und vergessenes ‑rē‑ bei esse/posse (essem, nicht *esarem).
+- konjunktiv-perfekt: leiten aus Perfektstamm + ‑eri‑ ab; fängt Futur II ↔ Konj. Perf. (nur 1. Sg. eindeutig) und
+  „laudātus est“ statt „sit“.
+- konjunktiv-plusquamperfekt: leiten aus dem Infinitiv Perfekt ab (wie beim Impf. aus dem Inf. Präs.); fängt
+  Indikativ Plqpf. (‑era‑) ↔ Konjunktiv (‑issē‑).
+- aufforderung-im-konjunktiv: ordnen Person → Übersetzungsmuster zu; fängt „Konjunktiv = würde“ und „nē + Imperativ“.
+- wunschsaetze: bestimmen am Tempus erfüllbar/unerfüllbar; fängt „Impf. = Vergangenheit“.
+- potentialis-und-deliberativ: unterscheiden Frage nach dem Sollen vs. Aussage über Möglichkeit; fängt „Perfekt = Vergangenheit“
+  beim Potentialis.
+- irrealis: vergleichen Realis (Satzbild #532) und Irrealis desselben Satzes; fängt die Tempusverschiebung (Impf. als
+  Vergangenheit übersetzt).
+
+### Umfang
+
+- Drin: alle vier Konjunktiv-Tempora Aktiv und Passiv der a-, e-, i-, konsonantischen und gemischten Konjugation,
+  dazu esse, posse, velle, nōlle, mālle, īre, ferre; Konjunktiv im Hauptsatz (vier Kompass-Richtungen).
+- Später (Inkrement): Gliedsätze im Konjunktiv bis zur Oratio obliqua.
+- Draußen: Deponentien im Konjunktiv (nur einzelne Formen ohne eigene Erklärung, guess), Futur-Konjunktiv (gibt es
+  nicht; nur ‑ūrus sim/essem in Kap. 4), Gliedsätze im Indikativ (#532), AcI (#534), Passivformen an sich (#535) –
+  verlinken statt erklären; keine Audio-Dateien (keine Stimme für Latein).
+- Sprachen: Deutsch; lateinische Beispiele mit Makrons, Schreibaufgaben ohne Makronpflicht (`accents: ok`).
+
 ### Wie Lernende üben (Muster aus lernapps-exercise-patterns, Fremdsprachen)
 
 - **Formen erkennen** (Kap. 1): Form bestimmen – `single-choice`/`multiple-choice` mit Formen derselben Art
@@ -139,13 +217,13 @@ nennt nur Bitten/Fordern. Kap. 3 nimmt die Verben des Fürchtens deshalb mit auf
 - [x] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
-- [ ] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
+- [x] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
       competencies by chapter with their ids, the sources you opened.
-- [ ] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
+- [x] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
       skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
-- [ ] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
+- [x] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
       off), and which misconception the feedback catches.
-- [ ] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
+- [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
 - [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
@@ -202,11 +280,59 @@ nennt nur Bitten/Fordern. Kap. 3 nimmt die Verben des Fürchtens deshalb mit auf
 
 ### Content method
 
-<!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
-checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
-<!-- An explainer: per figure, model and component its learning action in two to four sentences
-(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
-page, which a link. -->
+**Abbildungen**
+- *Baukasten* (aus #531/#535 übernommen, MIT): `src/data/steine.yaml` bekommt den Datensatz `modus` „Moduszeichen“,
+  grün (#2e7d32) und Raute (Farbe **und** Form; Legende „Moduszeichen (grün, Raute)“). `scripts/baukasten.ts` zeichnet
+  daraus die SVGs (`src/images/baukasten-*.svg`), je Seite ein Bild Indikativ über Konjunktiv. Lernhandlung: Lernende
+  vergleichen die beiden Reihen und finden den Stein, der neu ist; danach zerlegen und bauen sie selbst.
+- *Baukasten-Übung* `Baukasten.vue` (aus #531/#535, Modi `zerlegen` und `bauen`, neutrale Steine): Grund für eine
+  Komponente – Trennen einer Form in Steine kann kein Block prüfen. Prüft die Trennstellen bzw. die Wahl je Slot;
+  kann nicht prüfen, ob Lernende den Stein benennen können (dafür matching/single-choice).
+- *Konjunktiv-Kompass*: SVG aus `scripts/kompass.ts` und `src/data/kompass.yaml` (vier Richtungen: Wille, Wunsch,
+  Möglichkeit, Nichtwirklichkeit; je Richtung Fachwort, Tempora, deutsches Muster). Jede Seite von Kap. 2 zeigt den
+  Kompass mit den bisher gefüllten Richtungen (gefüllt: grüner Rahmen durchgezogen; leer: grau gestrichelt). Kein
+  Zustand, keine Eingabe → kein Vue nötig (`prefer-built-in-block`). Lernhandlung: Satz lesen → Richtung bestimmen →
+  Übersetzungsmuster wählen.
+- *Consecutio-Tabelle*: `src/data/consecutio.yaml` angelegt, erst in Kap. 3–4 gezeigt (zwei `table`-Blöcke à 2
+  Spalten, damit 360 px reichen).
+
+**Muster**
+- Erkennen: matching Form ↔ Bestimmung; single-choice aus Formen gleicher Art; true-false mit hint (Fallen).
+- Bilden: language-task `write` mit `cue`, `table` mit Lücken; `accents: ok`, Aufgabentext sagt „Längenzeichen musst
+  du nicht schreiben“, `mistakes` ohne Makron.
+- Umbauen Ind. ↔ Konj.: language-task `write`, cue = Ausgangsform + Ziel.
+- Gebrauch bestimmen: single-choice/matching Satz ↔ Kompass-Richtung.
+- Übersetzen la → de: language-task `write` (alle gleichwertigen Fassungen ausgeschrieben, `examples`) und `choice`
+  (deutsche Lücke, ungrammatische Ablenker).
+- Baukasten `zerlegen`/`bauen` als Zusatz (zählt nicht als Pflichtübung).
+
+**Wörter**: Wortschatz der Schwester-Apps (#531 Lernformen, #535), sonst Glosse im `vocabulary`-Block; jedes Lemma mit
+Längen in Wiktionary geprüft und im Content-Guide gelistet. Kein Hören/Sprechen: keine Stimme für Latein.
+
+**Sätze**: Lehrsätze oder „frei nach …“ (gekennzeichnet); Originale (Caesar, Catull, Cicero) nur wörtlich mit
+Stellenangabe und Textausgabe, Übersetzung eigen.
+
+**Seiten (Einstieg · Wechsel · Belohnung · Szene)**
+1. das-brauchst-du (Kap. 1): Wiederholung, keine Szene, ≤ 2 Selbsttests.
+2. konjunktiv-praesens: Einstieg Satzpaar Ind./Konj. „welcher Stein ist neu?“ · Bild → Tabelle → zerlegen → schreiben ·
+   „Du erkennst den grünen Stein“ · Szene: ein Feldherr plant (frei nach Caesar).
+3. konjunktiv-imperfekt: Einstieg „aus welchem Teil ist laudārem gebaut?“ (Inf. bekannt) · Bild → bauen → Tabelle ·
+   eigene Formen essem/possem · Szene weiter.
+4. konjunktiv-perfekt: Einstieg Futur II vs. Konj. Perf. nebeneinander, „wo unterscheiden sie sich?“ · Bild → Fallen ·
+   „du trennst zwei Zwillingsformen“.
+5. konjunktiv-plusquamperfekt: Einstieg Plqpf. Ind. ‑era‑ vs. ‑issē‑ · bauen → umbauen in allen Tempora · Rückblick:
+   alle vier grünen Steine.
+6. das-brauchst-du (Kap. 2): Wiederholung Satzarten, Realis.
+7. aufforderung-im-konjunktiv: Einstieg Satz mit Konj. → „Befehl oder Aussage?“ · Kompass (Wille) · Person → Muster ·
+   Szene: eine Rede vor der Schlacht (frei nach antikem Stoff).
+8. wunschsaetze: Einstieg zwei utinam-Sätze, Tempus vergleichen · Kompass (Wunsch) · erfüllbar/unerfüllbar.
+9. potentialis-und-deliberativ: Einstieg „Quid faciam?“ – Frage nach Fakt oder nach dem Sollen? · Kompass
+   (Möglichkeit).
+10. irrealis: Einstieg Realis-Satz aus #532 umgebaut · Satzbild + Kompass (Nichtwirklichkeit) · Tempusverschiebung ·
+    Rückblick: voller Kompass.
+
+**Ein späteres Kapitel anbauen**: neue Seite mit `competencies`, Kompass bleibt, Consecutio-Tabelle aus
+`consecutio.yaml` wächst um Zeilen; Recap-Seite am Kapitelanfang.
 
 ## Code
 
