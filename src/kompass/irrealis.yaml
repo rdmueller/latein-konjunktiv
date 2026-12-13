@@ -1,0 +1,188 @@
+title: Wenn es so wäre
+description: "Die Nichtwirklichkeit (Irrealis) jetzt und früher erkennen und übersetzen: die Richtung Nichtwirklichkeit im Konjunktiv-Kompass."
+competencies: [irrealis]
+blocks:
+  - type: section
+    id: einstieg
+    title: Zwei Bedingungen
+    blocks:
+      - type: text
+        text: |
+          Livia schreibt zwei Sätze über Marcus auf ihre Tafel:
+
+          1. *Sī Mārcus adest, amīcī gaudent.*
+          2. *Sī Mārcus adesset, amīcī gaudērent.*
+
+          Nach dieser Seite kannst du eine Nichtwirklichkeit (Irrealis) jetzt und früher erkennen und übersetzen. Du
+          brauchst dafür die Bedingungssätze im Indikativ und den Konjunktiv Imperfekt und Plusquamperfekt.
+      - type: single-choice
+        id: irrealis-einstieg
+        text: Was sagt der zweite Satz über Marcus?
+        options:
+          - text: Marcus ist vielleicht da.
+            correct: false
+            info: "Offen lässt das der erste Satz, die offene Bedingung (Realis) im Indikativ."
+          - text: Marcus ist nicht da.
+            correct: true
+            info: "adesset ist Konjunktiv Imperfekt: Die Bedingung ist nicht erfüllt. Marcus ist nicht da, seine Freunde freuen sich darum nicht."
+          - text: Marcus war früher einmal da.
+            correct: false
+            info: "In der Nichtwirklichkeit (Irrealis) meint der Konjunktiv Imperfekt jetzt. Von früher spricht er hier nicht."
+        explanation: "Der zweite Satz spricht von etwas, das nicht wirklich ist. Wie man das übersetzt, zeigt der Kompass."
+  - type: section
+    id: kompass
+    title: Der Kompass – die Richtung Nichtwirklichkeit
+    blocks:
+      - type: text
+        text: |
+          In der **offenen Bedingung (Realis)** stehen beide Prädikate im Indikativ: Ob die Bedingung erfüllt ist,
+          bleibt offen. In der **Nichtwirklichkeit (Irrealis)** stehen meist beide im Konjunktiv: Der Sprecher weiß,
+          dass die Bedingung **nicht** erfüllt ist. Im Satzbild aus
+          [Sätze bauen](https://rdmueller.github.io/latein-saetze/satz-im-satz/konditionalsaetze/) hängt der sī-Satz
+          in beiden Fällen als Bedingung am Prädikat.
+      - type: figure
+        image: images/kompass-voll.svg
+        alt: "Der volle Konjunktiv-Kompass: Wille, Wunsch, Möglichkeit und, neu, Nichtwirklichkeit sind grün. Nichtwirklichkeit: Bedingung nicht erfüllt (Irrealis); Konjunktiv Imperfekt für die Gegenwart, Konjunktiv Plusquamperfekt für die Vergangenheit."
+        caption: "Die letzte Richtung: Nichtwirklichkeit. Jetzt sind alle vier Richtungen grün."
+        source: eigene Zeichnung
+        author: Ralf D. Müller
+        licence: CC-BY-4.0
+      - type: table
+        caption: Offene Bedingung und Nichtwirklichkeit
+        header: [Art, Beispiel und deutsches Muster]
+        rows:
+          - [
+              "offene Bedingung (Realis): Indikativ",
+              "*Sī puer dormit, māter gaudet.* „Wenn der Junge schläft, freut sich die Mutter.“",
+            ]
+          - [
+              "Nichtwirklichkeit jetzt (Irrealis der Gegenwart): Konj. Imperfekt",
+              "*Sī puer dormīret, māter gaudēret.* „Wenn der Junge schliefe, würde sich die Mutter freuen.“",
+            ]
+          - [
+              "Nichtwirklichkeit früher (Irrealis der Vergangenheit): Konj. Plusquamperfekt",
+              "*Sī puer dormīvisset, māter gāvīsa esset.* „Wenn der Junge geschlafen hätte, hätte sich die Mutter gefreut.“",
+            ]
+      - type: note
+        title: "Merke: Eine Stufe zurück"
+        blocks:
+          - type: text
+            text: |
+              Wie im Wunsch rückt das Tempus eine Stufe zurück: Der Konjunktiv **Imperfekt** meint die **Gegenwart**,
+              der Konjunktiv **Plusquamperfekt** die **Vergangenheit**. Im Irrealis übersetzt du den
+              Konjunktiv Imperfekt nicht mit „war“: *adesset* heißt „wäre da“ – jetzt. Im Deutschen hilft der Konjunktiv II: „wäre, hätte, würde“.
+              *nisi* heißt auch hier „wenn nicht“.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - { target: sī, source: "wenn, falls" }
+          - { target: nisi, source: "wenn nicht" }
+          - { target: gaudēre, source: sich freuen, forms: [gaudeō, gāvīsus sum] }
+          - { target: laetus, source: froh, forms: [laeta, laetum] }
+          - { target: nihil, source: nichts }
+          - { target: scrībere, source: schreiben, forms: [scrībō, scrīpsī, scrīptum] }
+  - type: section
+    id: uebungen
+    title: Übungen
+    blocks:
+      - type: matching
+        id: irrealis-zuordnen
+        text: Ordne jedem Satz seine Art zu.
+        pairs:
+          - { left: "Sī Līvia scrībit, cīvēs legunt.", right: "offene Bedingung (Realis)" }
+          - { left: "Sī Līvia scrīberet, cīvēs legerent.", right: "Nichtwirklichkeit jetzt (Irrealis der Gegenwart)" }
+          - { left: "Utinam Līvia scrīberet!", right: "unerfüllbarer Wunsch (Optativ)" }
+          - {
+              left: "Sī Līvia scrīpsisset, cīvēs lēgissent.",
+              right: "Nichtwirklichkeit früher (Irrealis der Vergangenheit)",
+            }
+        distractors: ["vorsichtige Aussage (Potentialis)"]
+        hint: "Steht sī oder utinam? Indikativ, Konjunktiv Imperfekt oder Plusquamperfekt?"
+        explanation: "scrīberet steht zweimal: Mit utinam ist es ein Wunsch, mit sī eine Bedingung, die nicht erfüllt ist."
+      - type: true-false
+        id: irrealis-zeit
+        text: "Sī Mārcus mānsisset, nōn discessissem. – Dieser Satz spricht über die Vergangenheit."
+        answer: true
+        hint: "Welches Tempus haben mānsisset und discessissem, und welche Zeit meint es in der Nichtwirklichkeit?"
+        explanation: "Konjunktiv Plusquamperfekt: Nichtwirklichkeit früher. „Wenn Marcus geblieben wäre, wäre ich nicht weggegangen.“"
+      - type: language-task
+        id: irrealis-uebersetzen
+        task: "Übersetze ins Deutsche."
+        languages: { source: la, target: de }
+        form: { case: ok, punctuation: ok }
+        items:
+          - source: "Sī Mārcus hīc esset, cīvēs gaudērent."
+            target: "(Wenn Marcus hier wäre|Wäre Marcus hier), (würden sich die Bürger freuen|würden die Bürger sich freuen|freuten sich die Bürger)."
+            accepted:
+              [
+                "Die Bürger würden sich freuen, wenn Marcus hier wäre.",
+                "Die Bürger freuten sich, wenn Marcus hier wäre.",
+              ]
+            mistakes:
+              - {
+                  answer: "Wenn Marcus hier war, freuten sich die Bürger.",
+                  message: "Der Konjunktiv Imperfekt meint in der Nichtwirklichkeit (Irrealis) die Gegenwart. Welche deutschen Formen passen?",
+                }
+              - {
+                  answer: "Wenn Marcus hier ist, freuen sich die Bürger.",
+                  message: "Das ist eine offene Bedingung (Realis). Was zeigt der Konjunktiv über die Bedingung?",
+                }
+          - source: "Nisi Līvia nūntiāvisset, cīvēs nihil audīvissent."
+            target: "(Wenn Livia es nicht gemeldet hätte|Wenn Livia das nicht gemeldet hätte|Wenn Livia nicht gemeldet hätte|Hätte Livia es nicht gemeldet|Hätte Livia das nicht gemeldet|Hätte Livia nicht gemeldet), hätten die Bürger nichts gehört."
+            accepted:
+              [
+                "Die Bürger hätten nichts gehört, wenn Livia es nicht gemeldet hätte.",
+                "Die Bürger hätten nichts gehört, wenn Livia das nicht gemeldet hätte.",
+              ]
+            mistakes:
+              - {
+                  answer: "Wenn Livia es nicht meldet, hören die Bürger nichts.",
+                  message: "Das ist eine offene Bedingung (Realis). Welches Tempus und welchen Modus haben die Verben?",
+                }
+              - {
+                  answer: "Wenn Livia es nicht melden würde, würden die Bürger nichts hören.",
+                  message: "Das meint jetzt. Welche Zeit meint der Konjunktiv Plusquamperfekt?",
+                }
+      - type: language-task
+        id: irrealis-umbauen
+        task: "Mach aus der offenen Bedingung (Realis) eine Nichtwirklichkeit (Irrealis). Längenzeichen musst du nicht schreiben."
+        languages: { source: de, target: la }
+        form: { accents: ok, case: ok, punctuation: ok }
+        items:
+          - cue: "Sī amīcus venit, laetus sum. → Nichtwirklichkeit jetzt"
+            target: "Sī amīcus venīret, laetus essem."
+            mistakes:
+              - {
+                  answer: "Si amicus veniat, laetus sim.",
+                  message: "Das ist der Konjunktiv Präsens. Welches Tempus braucht die Nichtwirklichkeit jetzt?",
+                }
+              - {
+                  answer: "Si amicus venisset, laetus fuissem.",
+                  message: "Das meint die Vergangenheit. Welches Tempus meint in der Nichtwirklichkeit jetzt?",
+                }
+          - cue: "Sī amīcus venit, laetus sum. → Nichtwirklichkeit früher"
+            target: "Sī amīcus vēnisset, laetus fuissem."
+            mistakes:
+              - {
+                  answer: "Si amicus veniret, laetus essem.",
+                  message: "Das meint jetzt. Welches Tempus meint in der Nichtwirklichkeit früher?",
+                }
+  - type: section
+    id: rueckblick
+    title: "Rückblick: der volle Kompass"
+    blocks:
+      - type: table
+        caption: Die vier Richtungen auf einen Blick
+        header: [Richtung, Woran du sie erkennst]
+        rows:
+          - [Wille, "1. oder 3. Person, Konj. Präsens; Verbot: nē + Konj. Perfekt"]
+          - [Wunsch, "oft utinam; das Tempus zeigt, ob der Wunsch erfüllbar ist"]
+          - [Möglichkeit, "vorsichtige Aussage oder Frage, was man tun soll; Verneinung nōn"]
+          - [Nichtwirklichkeit, "sī oder nisi, meist beide Prädikate im Konj. Imperfekt oder Plusquamperfekt"]
+      - type: text
+        text: "Du kannst jetzt den Konjunktiv bilden und im Hauptsatz übersetzen. Ein Konjunktiv steht aber auch im Gliedsatz, zum Beispiel nach ut, nē, cum oder in einer indirekten Frage. Das kommt in einer späteren Fassung dieser App."

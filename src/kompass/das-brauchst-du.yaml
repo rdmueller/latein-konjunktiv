@@ -1,0 +1,40 @@
+title: Das brauchst du hier
+description: "Wiederholung vor dem Konjunktiv im Hauptsatz: Satzarten und Bedingungssätze im Indikativ."
+recap:
+  - latein/satzarten
+  - latein/konditionalsaetze
+blocks:
+  - type: text
+    text: |
+      In diesem Kapitel geht es um ganze Sätze. Kannst du das schon?
+
+      - **Satzarten:** Ich kann Aussagesatz, Fragesatz und Aufforderungssatz unterscheiden.
+      - **Konditionalsätze (Realis):** Ich kann ein Bedingungsgefüge mit sī oder nisi im Indikativ (Realis) erkennen
+        und übersetzen.
+  - type: table
+    caption: Drei Satzarten
+    header: [Satzart, Beispiel]
+    rows:
+      - [Aussagesatz, "Puer dormit. – Der Junge schläft."]
+      - [Fragesatz, "Dormitne puer? – Schläft der Junge?"]
+      - [Aufforderungssatz, "Dormī! – Schlaf!"]
+  - type: text
+    text: |
+      Ein **Bedingungssatz** nennt, unter welcher Bedingung etwas geschieht: *sī* „wenn, falls“, *nisi* „wenn nicht“.
+      Stehen beide Prädikate im Indikativ, ist es eine **offene Bedingung (Realis)**: Der Sprecher sagt nicht, ob die
+      Bedingung erfüllt ist. *Sī puer dormit, māter gaudet.* „Wenn der Junge schläft, freut sich die
+      Mutter.“ Mehr dazu in [Sätze bauen](https://rdmueller.github.io/latein-saetze/satz-im-satz/konditionalsaetze/).
+  - type: self-test
+    question: "Nisi puer dormit, māter nōn gaudet. Was heißt nisi?"
+    options:
+      - text: wenn nicht
+        correct: true
+        info: "nisi enthält schon das „nicht“: „Wenn der Junge nicht schläft, freut sich die Mutter nicht.“"
+      - text: weil
+        correct: false
+        info: "„weil“ heißt quod oder quia. nisi leitet eine Bedingung ein."
+      - text: ob
+        correct: false
+        info: "nisi fragt nicht. Es nennt eine Bedingung: „wenn nicht“."
+    right: Gut, die offene Bedingung (Realis) sitzt.
+    wrong: "Lies den Absatz über Bedingungssätze noch einmal."

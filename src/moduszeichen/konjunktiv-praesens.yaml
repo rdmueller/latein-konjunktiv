@@ -1,0 +1,266 @@
+title: Konjunktiv Präsens
+description: "Den Konjunktiv Präsens im Aktiv und Passiv an seinem Moduszeichen erkennen und bilden, mit den Verwechslungsfallen."
+competencies: [konjunktiv-praesens]
+blocks:
+  - type: section
+    id: einstieg
+    title: Drei Zettel für die Tafel
+    blocks:
+      - type: text
+        text: |
+          Ein Bote bringt Livia drei Zettel. Er sagt: „Einer meldet, was gerade geschieht. Einer meldet, was erst
+          geschehen wird. Und einer sagt nur, was jemand will.“
+
+          Nach dieser Seite kannst du den Konjunktiv Präsens erkennen und bilden, im Aktiv und im Passiv. Du brauchst
+          dafür die Konjugationen und die Passivendungen.
+      - type: single-choice
+        id: praesens-einstieg
+        text: Welcher Zettel sagt nur, was jemand will?
+        options:
+          - text: Mārcus veniat.
+            correct: true
+            info: "veniat ist ein Konjunktiv: Jemand will, dass Marcus kommt."
+          - text: Mārcus venit.
+            correct: false
+            info: "venit: „Marcus kommt.“ Das geschieht gerade."
+          - text: Mārcus veniet.
+            correct: false
+            info: "veniet: „Marcus wird kommen.“"
+        explanation: "Woran du die neue Form erkennst, zeigt der Baukasten."
+  - type: section
+    id: baukasten
+    title: Der Baukasten – ein Stein für den Modus
+    blocks:
+      - type: text
+        text: |
+          Indikativ und Konjunktiv sind zwei **Aussageweisen (Modi**, Einzahl: Modus) des Verbs. Die
+          **Wirklichkeitsform (Indikativ)** stellt etwas als Tatsache hin. Die **Möglichkeitsform (Konjunktiv)** zeigt eine Handlung als gewollt, gewünscht,
+          möglich oder nicht wirklich. Was der Konjunktiv im Satz bedeutet, lernst du im nächsten Kapitel.
+      - type: figure
+        image: images/baukasten-konjunktiv-praesens.svg
+        alt: "Sieben Formen aus Steinen, links Indikativ, rechts Konjunktiv: lauda|t wird laud|e|t, mone|t wird mone|a|t, reg|i|t wird reg|a|t, audi|t wird audi|a|t, capi|t wird capi|a|t, laud|ō wird laud|e|m, laudā|tur wird laud|ē|tur. Im Konjunktiv steht ein grüner Stein vor der Endung."
+        caption: "Vergleiche links und rechts: Was kommt dazu, was fällt weg? Was ein Konjunktiv bedeutet, hängt vom Satz ab: Das lernst du im nächsten Kapitel."
+        source: eigene Zeichnung
+        author: Ralf D. Müller
+        licence: CC-BY-4.0
+      - type: text
+        text: |
+          Der grüne Stein heißt **Moduszeichen**. In der konsonantischen Konjugation nimmt er den Platz des
+          Bindevokals ein. In der 1. Person Singular endet der Konjunktiv auf ‑m, nicht auf ‑ō. Vor ‑m, ‑r und ‑t am
+          Wortende und vor ‑nt ist das Moduszeichen kurz (*laudet*), sonst lang (*laudētur*), genau wie das ā in
+          *laudat* und *laudātur*.
+      - type: table
+        caption: Das Moduszeichen im Konjunktiv Präsens
+        header: [Konjugation, Moduszeichen]
+        rows:
+          - [a-Konjugation, "‑e‑ (das ā des Stamms fällt weg)"]
+          - ["e-, i-, konsonantische und gemischte Konjugation", "‑a‑"]
+      - type: table
+        caption: "Eigene Formen: Diese Verben bilden den Konjunktiv Präsens mit ‑i‑."
+        header: [Infinitiv, Konjunktiv Präsens]
+        rows:
+          - [esse (sein), "sim, sīs, sit, sīmus, sītis, sint"]
+          - [posse (können), "possim, possīs, possit … (wie sim, mit pos‑ davor)"]
+          - ["velle (wollen), nōlle (nicht wollen), mālle (lieber wollen)", "velim, nōlim, mālim …"]
+      - type: text
+        text: "*īre* (gehen) und *ferre* (tragen) haben ‑a‑ wie die anderen Verben: *eam*, *feram*. *feram* kann auch Futur I sein: „ich werde tragen“."
+      - type: note
+        title: "Merke: Nicht jedes ‑e‑ und ‑a‑ ist ein Moduszeichen"
+        blocks:
+          - type: text
+            text: |
+              - *regam, audiam, capiam* (*capere* „fassen“): In der konsonantischen, i- und gemischten Konjugation
+                sehen Futur I und Konjunktiv Präsens in der 1. Person Singular gleich aus. Erst der Satz zeigt, was
+                gemeint ist.
+              - *regēs* ist Futur I: Das ‑ē‑ ist dort das Tempuszeichen. Der Konjunktiv heißt *regās*.
+              - *monēs* ist Indikativ: Das e gehört zum Stamm von *monēre*. In *laudēs* ist das e das Moduszeichen.
+
+              Bestimme darum zuerst die Konjugation mit der Lernform. Erst dann kannst du das Zeichen deuten.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: vocabulary
+        caption: Verben für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - { target: vocāre, source: rufen, forms: [vocō, vocāvī, vocātum] }
+          - { target: nūntiāre, source: melden, forms: [nūntiō, nūntiāvī, nūntiātum] }
+          - { target: tenēre, source: halten, forms: [teneō, tenuī, tentum] }
+          - { target: mittere, source: schicken, forms: [mittō, mīsī, missum] }
+          - { target: dīcere, source: sagen, forms: [dīcō, dīxī, dictum] }
+          - { target: scrībere, source: schreiben, forms: [scrībō, scrīpsī, scrīptum] }
+          - { target: venīre, source: kommen, forms: [veniō, vēnī, ventum] }
+          - { target: facere, source: "machen, tun", forms: [faciō, fēcī, factum] }
+  - type: section
+    id: uebungen
+    title: Übungen
+    blocks:
+      - type: single-choice
+        id: praesens-erkennen
+        text: Welche Form ist Konjunktiv Präsens?
+        options:
+          - text: tenēs
+            correct: false
+            info: "Bei tenēre gehört das e zum Stamm: tenēs ist Indikativ."
+          - text: mittēs
+            correct: false
+            info: "Bei mittere ist ‑ē‑ das Tempuszeichen des Futurs."
+          - text: vocēs
+            correct: true
+            info: "In der a-Konjugation ist ‑e‑ das Moduszeichen."
+          - text: veniēs
+            correct: false
+            info: "Bei venīre ist ‑ē‑ das Tempuszeichen des Futurs."
+        explanation: "Nur in der a-Konjugation ist ‑e‑ das Moduszeichen."
+      - type: matching
+        id: praesens-zuordnen
+        text: Ordne jeder Form ihre Konjugation und ihre Bestimmung zu.
+        pairs:
+          - { left: vocet, right: "a-Konjugation, Konjunktiv Präsens" }
+          - { left: tenet, right: "e-Konjugation, Indikativ Präsens" }
+          - { left: teneat, right: "e-Konjugation, Konjunktiv Präsens" }
+          - { left: mittat, right: "konsonantische Konjugation, Konjunktiv Präsens" }
+          - { left: mittet, right: "konsonantische Konjugation, Futur I" }
+        distractors: ["a-Konjugation, Indikativ Präsens"]
+        hint: "Erst die Konjugation bestimmen!"
+        explanation: "Das e ist in vocet Moduszeichen, in tenet Stamm, in mittet Tempuszeichen."
+      - type: multiple-choice
+        id: praesens-futur-oder-konjunktiv
+        text: "Welche Formen können Futur I sein? Kreuze alle an."
+        options:
+          - text: scrībās
+            correct: false
+            info: "Moduszeichen ‑a‑: nur Konjunktiv."
+          - text: scrībam
+            correct: true
+            info: "Futur I oder Konjunktiv: Der Satz entscheidet."
+          - text: vocem
+            correct: false
+            info: "a-Konjugation: Ihr Futur I heißt vocābō."
+          - text: scrībēs
+            correct: true
+            info: "‑ē‑ ist hier das Tempuszeichen des Futurs."
+          - text: dīcam
+            correct: true
+            info: "Futur I oder Konjunktiv, wie scrībam."
+        hint: "In welchen Konjugationen sehen Futur I und Konjunktiv gleich aus?"
+        explanation: "Gleich sind sie nur in der 1. Person Singular der konsonantischen, i- und gemischten Konjugation."
+
+      - type: vue-component
+        id: praesens-zerlegen
+        component: Baukasten
+        props:
+          steine: { data: steine }
+          deineForm: "Deine Steine: {form}"
+          trennen: "Trennstrich nach {b} (Buchstabe {n})"
+          hinweis: "Tippe auf den letzten Buchstaben eines Steins. Dahinter steht dann ein Trennstrich. Die Steine sind hier grau, damit die Farbe nichts verrät."
+          zuViele: "Die Form hat nur {n} Steine: Stamm, Moduszeichen und Endung."
+          aufgaben:
+            - modus: zerlegen
+              auftrag: "Zerlege nūntiēmus in Stamm, Moduszeichen und Endung."
+              teile:
+                - { art: stamm, text: nūnti }
+                - { art: modus, text: ē }
+                - { art: endung, text: mus }
+              regeln:
+                - "Das ā des Stamms fällt weg."
+                - "Das Moduszeichen ist ein Laut."
+                - "Endung der 1. Person Plural?"
+            - modus: zerlegen
+              auftrag: "Zerlege dīcant in Stamm, Moduszeichen und Endung."
+              teile:
+                - { art: stamm, text: dīc }
+                - { art: modus, text: a }
+                - { art: endung, text: nt }
+              regeln:
+                - "Der Stamm endet auf einen Konsonanten."
+                - "Das Moduszeichen ersetzt den Bindevokal."
+                - "Endung der 3. Person Plural?"
+            - modus: zerlegen
+              auftrag: "Zerlege faciat in Stamm, Moduszeichen und Endung."
+              teile:
+                - { art: stamm, text: faci }
+                - { art: modus, text: a }
+                - { art: endung, text: t }
+              regeln:
+                - "Das i gehört zum Stamm, wie bei audi|a|t."
+                - "Das Moduszeichen ist ein Laut."
+                - "Endung der 3. Person Singular?"
+            - modus: zerlegen
+              auftrag: "Zerlege vocentur in Stamm, Moduszeichen und Endung."
+              teile:
+                - { art: stamm, text: voc }
+                - { art: modus, text: e }
+                - { art: passiv-endung, text: ntur }
+              regeln:
+                - "Das ā des Stamms fällt weg."
+                - "Das Moduszeichen ist ein Laut."
+                - "Passivendung der 3. Person Plural?"
+        examples:
+          accepted:
+            - { answer: [nūnti, ē, mus], seed: 1 }
+            - { answer: [voc, e, ntur], seed: 4 }
+          rejected:
+            - { answer: [nūntiēmus], seed: 1 }
+            - { answer: [nūntiē, mus], seed: 1 }
+      - type: language-task
+        id: praesens-bilden
+        task: "Bilde die Form im Konjunktiv Präsens. Längenzeichen musst du nicht schreiben."
+        languages: { source: de, target: la }
+        form: { accents: ok, case: ok, punctuation: ok }
+        items:
+          - cue: "vocāre · 3. Person Singular · Passiv"
+            target: vocētur
+            mistakes:
+              - { answer: vocatur, message: "Das ist der Indikativ. Welcher Stein fehlt vor der Passivendung?" }
+          - cue: "mittere · 3. Person Plural · Aktiv"
+            target: mittant
+            mistakes:
+              - {
+                  answer: mittunt,
+                  message: "Das ist der Indikativ mit dem Bindevokal u. Was steht im Konjunktiv an seinem Platz?",
+                }
+              - {
+                  answer: mittent,
+                  message: "Das ist Futur I: In der konsonantischen Konjugation ist ‑e‑ das Tempuszeichen. Welches Moduszeichen hat sie?",
+                }
+          - cue: "scrībere · 3. Person Singular · Passiv"
+            target: scrībātur
+            mistakes:
+              - { answer: scribitur, message: "Das ist der Indikativ. Was ersetzt im Konjunktiv den Bindevokal?" }
+              - {
+                  answer: scribetur,
+                  message: "Das ist Futur I. Welches Moduszeichen hat die konsonantische Konjugation?",
+                }
+      - type: language-task
+        id: praesens-umbauen
+        task: "Bau in den Konjunktiv Präsens um. Längenzeichen musst du nicht schreiben."
+        languages: { source: de, target: la }
+        form: { accents: ok, case: ok, punctuation: ok }
+        items:
+          - cue: "tenent (sie halten)"
+            target: teneant
+            mistakes:
+              - { answer: tenent, message: "Das ist noch der Indikativ. Welches Moduszeichen hat die e-Konjugation?" }
+              - { answer: tenant, message: "Bei tenēre gehört das e zum Stamm. Bleibt es im Konjunktiv stehen?" }
+          - cue: "nūntiat (er meldet)"
+            target: nūntiet
+            mistakes:
+              - { answer: nuntiat, message: "Das ist noch der Indikativ. Welches Moduszeichen hat die a-Konjugation?" }
+              - {
+                  answer: nuntiaet,
+                  message: "In der a-Konjugation fällt das ā des Stamms vor dem Moduszeichen weg. Was bleibt vom Stamm übrig?",
+                }
+          - cue: "vult (er will)"
+            target: velit
+            mistakes:
+              - { answer: vult, message: "Das ist noch der Indikativ. Welches Zeichen hat velle im Konjunktiv?" }
+              - { answer: velat, message: "velle hat eigene Formen. Welches Zeichen haben sie statt ‑a‑?" }
+          - cue: "potestis (ihr könnt)"
+            target: possītis
+            mistakes:
+              - { answer: potestis, message: "Das ist noch der Indikativ. Wie bildet esse den Konjunktiv?" }
+              - { answer: possatis, message: "posse bildet den Konjunktiv wie esse. Welches Zeichen hat es statt ‑a‑?" }
+      - type: text
+        text: "Als Nächstes: der Konjunktiv Imperfekt. Ihn baust du aus einer Form, die du schon kennst – dem Infinitiv."

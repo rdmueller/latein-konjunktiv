@@ -1,0 +1,208 @@
+title: Konjunktiv Perfekt
+description: "Den Konjunktiv Perfekt im Aktiv und Passiv bilden, erkennen und vom Futur II unterscheiden."
+competencies: [konjunktiv-perfekt]
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Zettel mit einer bekannten Form?
+    blocks:
+      - type: text
+        text: |
+          Auf einem Zettel steht: *Mārcus vēnerit.* Livia sagt: „Die Form kenne ich. Das ist Futur II: Marcus wird
+          gekommen sein.“
+
+          Nach dieser Seite kannst du den Konjunktiv Perfekt bilden und erkennen, im Aktiv und im Passiv, und ihn vom
+          Futur II unterscheiden. Du brauchst dafür den Perfektstamm und das Perfekt Passiv.
+      - type: single-choice
+        id: perfekt-einstieg
+        text: Hat Livia sicher recht?
+        options:
+          - text: "Ja, vēnerit kann nur Futur II sein."
+            correct: false
+            info: "Futur II ist eine mögliche Bestimmung, aber nicht die einzige."
+          - text: "Nein, vēnerit kann auch noch eine andere Form sein."
+            correct: true
+            info: "vēnerit kann Futur II sein oder Konjunktiv Perfekt. Erst der Satz entscheidet."
+          - text: "Nein, vēnerit ist Indikativ Perfekt."
+            correct: false
+            info: "Der Indikativ Perfekt heißt vēnit: Perfektstamm vēn‑ und Endung ‑it."
+        explanation: "Welche zweite Form gleich aussieht, zeigt der Baukasten."
+  - type: section
+    id: baukasten
+    title: Der Baukasten – ein Stein am Perfektstamm
+    blocks:
+      - type: text
+        text: |
+          Im **Konjunktiv Perfekt Aktiv** steht das Moduszeichen ‑erī‑ zwischen Perfektstamm und Endung. Im
+          **Passiv** steht das PPP mit dem Konjunktiv Präsens von esse: *sim, sīs, sit …* statt *sum, es, est …*
+      - type: figure
+        image: images/baukasten-konjunktiv-perfekt.svg
+        alt: "Vier Paare aus Steinen, oben Indikativ, unten Konjunktiv Perfekt: laudāv|it und laudāv|eri|t, rēx|it und rēx|eri|t, fu|it und fu|eri|t, laudātus est und laudātus sit."
+        caption: "Vergleiche oben und unten: Im Aktiv kommt ein grüner Stein ‑erī‑ (vor ‑m, ‑t, ‑nt kurz) an den Perfektstamm, im Passiv wird est zu sit. Was ein Konjunktiv bedeutet, hängt vom Satz ab: Das lernst du im nächsten Kapitel."
+        source: eigene Zeichnung
+        author: Ralf D. Müller
+        licence: CC-BY-4.0
+      - type: text
+        text: |
+          Auch *esse*, *posse* und *velle* bauen ihn so: *fuerim*, *potuerim*, *voluerim*. In der 1. Person Singular
+          endet er auf ‑m. Das Futur II hat fast dieselben Formen:
+      - type: table
+        caption: Konjunktiv Perfekt und Futur II von laudāre
+        header: [Konjunktiv Perfekt, Futur II]
+        rows:
+          - [laudāverim, laudāverō]
+          - [laudāverīs, laudāveris]
+          - [laudāverit, laudāverit]
+          - [laudāverīmus, laudāverimus]
+          - [laudāverītis, laudāveritis]
+          - [laudāverint, laudāverint]
+      - type: note
+        title: "Merke: Zwillinge"
+        blocks:
+          - type: text
+            text: |
+              Ohne Längenzeichen unterscheiden sich Konjunktiv Perfekt und Futur II nur in der 1. Person Singular:
+              ‑erim gegen ‑erō. Sonst entscheidet der Satz. Im Passiv gibt es keine Verwechslung: *laudātus sit* ist
+              Konjunktiv, *laudātus erit* Futur II.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: vocabulary
+        caption: Verben für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - { target: manēre, source: bleiben, forms: [maneō, mānsī, mānsum] }
+          - { target: crēdere, source: glauben, forms: [crēdō, crēdidī, crēditum] }
+          - { target: pugnāre, source: kämpfen, forms: [pugnō, pugnāvī, pugnātum] }
+          - { target: servāre, source: "retten, bewahren", forms: [servō, servāvī, servātum] }
+          - { target: exspectāre, source: erwarten, forms: [exspectō, exspectāvī, exspectātum] }
+  - type: section
+    id: uebungen
+    title: Übungen
+    blocks:
+      - type: single-choice
+        id: perfekt-erkennen
+        text: Welche Form ist auch ohne Längenzeichen eindeutig Konjunktiv Perfekt?
+        options:
+          - text: mānserō
+            correct: false
+            info: "‑erō ist die 1. Person Singular des Futur II."
+          - text: mānserim
+            correct: true
+            info: "‑erim gibt es nur im Konjunktiv Perfekt."
+          - text: mānserit
+            correct: false
+            info: "mānserit kann Konjunktiv Perfekt oder Futur II sein."
+          - text: mānsit
+            correct: false
+            info: "mānsit ist Indikativ Perfekt: Es fehlt das Moduszeichen."
+        explanation: "Eindeutig ist nur die 1. Person Singular."
+      - type: language-task
+        id: perfekt-passiv-tabelle
+        task: "Ergänze den Konjunktiv Perfekt Passiv von servāre. Gemeint sind Männer oder ein Mann. Längenzeichen musst du nicht schreiben."
+        languages: { source: de, target: la }
+        mode: table
+        form: { accents: ok, case: ok, punctuation: ok }
+        table:
+          caption: "servāre · Konjunktiv Perfekt Passiv"
+          header: [Person, Form]
+          rows:
+            - [1. Person Singular, "[servātus sim]"]
+            - [2. Person Singular, "[servātus sīs]"]
+            - [1. Person Plural, "[servātī sīmus]"]
+            - [3. Person Plural, "[servātī sint]"]
+        hint: "PPP mit dem Konjunktiv Präsens von esse. Im Plural steht das PPP im Plural."
+        explanation: "sim, sīs, sīmus, sint sind Konjunktiv Präsens von esse; das PPP richtet sich nach dem Subjekt."
+      - type: vue-component
+        id: perfekt-zerlegen
+        component: Baukasten
+        props:
+          steine: { data: steine }
+          deineForm: "Deine Steine: {form}"
+          trennen: "Trennstrich nach {b} (Buchstabe {n})"
+          hinweis: "Tippe auf den letzten Buchstaben eines Steins. Dahinter steht dann ein Trennstrich. Die Steine sind hier grau, damit die Farbe nichts verrät."
+          zuViele: "Die Form hat nur {n} Steine: Perfektstamm, Moduszeichen und Endung."
+          aufgaben:
+            - modus: zerlegen
+              auftrag: "Zerlege pugnāverint in Perfektstamm, Moduszeichen und Endung."
+              teile:
+                - { art: perfektstamm, text: pugnāv }
+                - { art: modus, text: eri }
+                - { art: endung, text: nt }
+              regeln:
+                - "Der Perfektstamm endet auf das v."
+                - "Das Moduszeichen hat drei Buchstaben."
+                - "Endung der 3. Person Plural?"
+            - modus: zerlegen
+              auftrag: "Zerlege servāverim in Perfektstamm, Moduszeichen und Endung."
+              teile:
+                - { art: perfektstamm, text: servāv }
+                - { art: modus, text: eri }
+                - { art: endung, text: m }
+              regeln:
+                - "Der Perfektstamm endet auf das v."
+                - "Das Moduszeichen hat drei Buchstaben."
+                - "Endung der 1. Person Singular?"
+            - modus: zerlegen
+              auftrag: "Zerlege mānserītis in Perfektstamm, Moduszeichen und Endung."
+              teile:
+                - { art: perfektstamm, text: māns }
+                - { art: modus, text: erī }
+                - { art: endung, text: tis }
+              regeln:
+                - "Der Perfektstamm von manēre ist māns‑."
+                - "Das Moduszeichen hat drei Buchstaben."
+                - "Endung der 2. Person Plural?"
+        examples:
+          accepted:
+            - { answer: [pugnāv, eri, nt], seed: 1 }
+          rejected:
+            - { answer: [pugnā, verint], seed: 1 }
+      - type: language-task
+        id: perfekt-bilden
+        task: "Bilde die Form im Konjunktiv Perfekt. Längenzeichen musst du nicht schreiben."
+        languages: { source: de, target: la }
+        form: { accents: ok, case: ok, punctuation: ok }
+        items:
+          - cue: "exspectāre · 3. Person Plural · Aktiv"
+            target: exspectāverint
+            mistakes:
+              - { answer: exspectaverunt, message: "Das ist der Indikativ Perfekt. Welcher Stein fehlt?" }
+              - { answer: exspectarent, message: "Das ist der Konjunktiv Imperfekt. Woraus baust du das Perfekt?" }
+          - cue: "servāre · 3. Person Singular, ein Mann · Passiv"
+            target: servātus sit
+            mistakes:
+              - { answer: servatus est, message: "Das ist der Indikativ. Welche Form von esse braucht der Konjunktiv?" }
+              - {
+                  answer: servatus esset,
+                  message: "esset gehört zu einem anderen Tempus. Welche Form von esse passt zum Perfekt?",
+                }
+          - cue: "posse · 1. Person Plural"
+            target: potuerīmus
+            mistakes:
+              - { answer: potuimus, message: "Das ist der Indikativ Perfekt. Welcher Stein fehlt?" }
+              - { answer: possimus, message: "Das ist der Konjunktiv Präsens. Woraus baust du das Perfekt?" }
+      - type: language-task
+        id: perfekt-umbauen
+        task: "Bau vom Indikativ Perfekt in den Konjunktiv Perfekt um. Längenzeichen musst du nicht schreiben."
+        languages: { source: de, target: la }
+        form: { accents: ok, case: ok, punctuation: ok }
+        items:
+          - cue: "vīdit (er hat gesehen)"
+            target: vīderit
+            mistakes:
+              - { answer: vidit, message: "Das ist noch der Indikativ. Welcher Stein kommt an den Perfektstamm?" }
+          - cue: "lēgērunt (sie haben gelesen)"
+            target: lēgerint
+            mistakes:
+              - { answer: legerunt, message: "Das ist noch der Indikativ. Welches Moduszeichen steht vor ‑nt?" }
+          - cue: "audītī sunt (sie sind gehört worden)"
+            target: audītī sint
+            mistakes:
+              - {
+                  answer: auditi sunt,
+                  message: "Das ist noch der Indikativ. Welche Form von esse braucht der Konjunktiv?",
+                }
+      - type: text
+        text: "Als Nächstes: der Konjunktiv Plusquamperfekt, das letzte der vier Tempora."

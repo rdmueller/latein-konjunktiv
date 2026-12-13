@@ -1,0 +1,18 @@
+title: Das Moduszeichen
+summary: |
+  Im Konjunktiv bekommt das Verb einen neuen Stein: das **Moduszeichen**. Du lernst es in allen vier Tempora kennen,
+  im Aktiv und im Passiv, und baust Formen vom Indikativ in den Konjunktiv um.
+pages: [das-brauchst-du, konjunktiv-praesens, konjunktiv-imperfekt, konjunktiv-perfekt, konjunktiv-plusquamperfekt]
+selfAssessment:
+  pages:
+    - exercises:
+        - /moduszeichen/konjunktiv-praesens/#praesens-erkennen
+        - /moduszeichen/konjunktiv-praesens/#praesens-zerlegen
+        - /moduszeichen/konjunktiv-imperfekt/#imperfekt-erkennen
+    - exercises:
+        - /moduszeichen/konjunktiv-imperfekt/#imperfekt-bauen
+        - /moduszeichen/konjunktiv-perfekt/#perfekt-erkennen
+        - /moduszeichen/konjunktiv-perfekt/#perfekt-zerlegen
+    - exercises:
+        - /moduszeichen/konjunktiv-plusquamperfekt/#plusquamperfekt-ordnen
+        - /moduszeichen/konjunktiv-plusquamperfekt/#plusquamperfekt-zuordnen

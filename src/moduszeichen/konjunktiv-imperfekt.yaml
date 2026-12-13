@@ -1,0 +1,205 @@
+title: Konjunktiv Imperfekt
+description: "Den Konjunktiv Imperfekt im Aktiv und Passiv aus dem Infinitiv bilden und erkennen."
+competencies: [konjunktiv-imperfekt]
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Muster auf Livias Zetteln
+    blocks:
+      - type: text
+        text: |
+          Auf Livias neuen Zetteln stehen Formen, die sie nicht kennt: *laudārem, monērem, regerem, caperem*. Livia legt
+          die Infinitive daneben: *laudāre, monēre, regere, capere*.
+
+          Nach dieser Seite kannst du den Konjunktiv Imperfekt bilden und erkennen, im Aktiv und im Passiv. Du brauchst
+          dafür den Infinitiv Präsens und das Moduszeichen von der Seite davor.
+      - type: language-task
+        id: imperfekt-einstieg
+        task: "Bilde nach Livias Muster dieselbe Form von audīre. Längenzeichen musst du nicht schreiben."
+        languages: { source: de, target: la }
+        form: { accents: ok, case: ok, punctuation: ok }
+        items:
+          - cue: "audīre (hören) · dieselbe Form wie laudārem"
+            target: audīrem
+            mistakes:
+              - { answer: audiam, message: "Das ist der Konjunktiv Präsens. Was steht in Livias Formen vor dem ‑m?" }
+              - { answer: audiebam, message: "Das ist der Indikativ Imperfekt. Vergleiche laudārem mit laudāre." }
+        explanation: "Livias Formen sind Infinitiv + ‑m. Wie das heißt, zeigt der Baukasten."
+  - type: section
+    id: baukasten
+    title: Der Baukasten – aus dem Infinitiv gebaut
+    blocks:
+      - type: text
+        text: |
+          Die Formen auf Livias Zetteln sind **Konjunktiv Imperfekt**. Du baust ihn aus dem Infinitiv Präsens Aktiv:
+          Dessen Endung ‑re wird zum grünen Moduszeichen ‑rē‑, dahinter steht die Personal- oder Passivendung.
+      - type: figure
+        image: images/baukasten-konjunktiv-imperfekt.svg
+        alt: "Sieben Paare aus Steinen, links Infinitiv, rechts Konjunktiv Imperfekt: laudā|re wird laudā|re|t, monē|re wird monē|re|t, reg|e|re wird reg|e|re|t, audī|re wird audī|re|t, cap|e|re wird cap|e|re|t, laudā|re wird laudā|rē|tur, es|se wird es|se|t."
+        caption: "Vergleiche links und rechts: Die magentafarbene Infinitivendung wird grün, eine Endung kommt dazu. Was ein Konjunktiv bedeutet, hängt vom Satz ab: Das lernst du im nächsten Kapitel."
+        source: eigene Zeichnung
+        author: Ralf D. Müller
+        licence: CC-BY-4.0
+      - type: text
+        text: |
+          Das gilt für die fünf Konjugationen und für die eigenen Verben, nicht aber für die Deponentien (Verben mit passiven Formen und aktiver Bedeutung). Die Länge folgt derselben Regel wie im
+          Präsens: kurz vor ‑m, ‑r, ‑t am Wortende und vor ‑nt (*laudāret*), sonst lang (*laudārēs*, *laudārētur*).
+      - type: table
+        caption: "Auch die eigenen Verben bauen den Konjunktiv Imperfekt aus dem Infinitiv"
+        header: [Infinitiv, Konjunktiv Imperfekt]
+        rows:
+          - [esse (sein), essem]
+          - [posse (können), possem]
+          - ["velle (wollen), nōlle (nicht wollen), mālle (lieber wollen)", "vellem, nōllem, māllem"]
+          - ["īre (gehen), ferre (tragen)", "īrem, ferrem"]
+      - type: note
+        title: "Merke: Zwei Imperfekte, ein Infinitiv"
+        blocks:
+          - type: text
+            text: |
+              - *laudābam* ist **Indikativ** Imperfekt: Tempuszeichen ‑bā‑. *laudārem* ist **Konjunktiv** Imperfekt:
+                Moduszeichen ‑rē‑.
+              - *laudāre* ist der Infinitiv, *laudārem* hat eine Endung dahinter. Schau immer bis zum letzten Buchstaben.
+              - Das Moduszeichen ist die Infinitivendung: meist ‑rē‑, bei *esse* und *posse* ‑sē‑, bei *velle*,
+                *nōlle* und *mālle* ‑lē‑.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: vocabulary
+        caption: Verben für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - { target: vidēre, source: sehen, forms: [videō, vīdī, vīsum] }
+          - { target: legere, source: lesen, forms: [legō, lēgī, lēctum] }
+          - { target: dormīre, source: schlafen, forms: [dormiō, dormīvī, dormītum] }
+          - { target: clāmāre, source: "rufen, schreien", forms: [clāmō, clāmāvī, clāmātum] }
+          - { target: audīre, source: hören, forms: [audiō, audīvī, audītum] }
+          - { target: capere, source: "fassen, nehmen", forms: [capiō, cēpī, captum] }
+  - type: section
+    id: uebungen
+    title: Übungen
+    blocks:
+      - type: single-choice
+        id: imperfekt-erkennen
+        text: Welche Form ist Konjunktiv Imperfekt?
+        options:
+          - text: vīderat
+            correct: false
+            info: "vīderat ist Indikativ Plusquamperfekt: Perfektstamm vīd‑ und Tempuszeichen ‑erā‑."
+          - text: vidēre
+            correct: false
+            info: "vidēre ist der Infinitiv: Es fehlt eine Endung."
+          - text: vīderit
+            correct: false
+            info: "vīderit ist Futur II oder Konjunktiv Perfekt: Es baut auf dem Perfektstamm vīd‑ auf."
+          - text: vidēret
+            correct: true
+            info: "Infinitiv vidēre + Endung ‑t: Konjunktiv Imperfekt."
+        explanation: "Nur vidēret ist aus dem Infinitiv Präsens und einer Endung gebaut."
+      - type: matching
+        id: imperfekt-zuordnen
+        text: Ordne jeder Form von legere ihre Bestimmung zu.
+        pairs:
+          - { left: legeret, right: "Konjunktiv Imperfekt Aktiv" }
+          - { left: legerētur, right: "Konjunktiv Imperfekt Passiv" }
+          - { left: legēbat, right: "Indikativ Imperfekt Aktiv" }
+          - { left: legat, right: "Konjunktiv Präsens Aktiv" }
+        distractors: ["Futur I Aktiv"]
+        hint: "Moduszeichen ‑a‑ oder ‑rē‑? Tempuszeichen ‑ēbā‑?"
+        explanation: "‑rē‑ steht für den Konjunktiv Imperfekt, ‑a‑ für den Konjunktiv Präsens, ‑ēbā‑ für den Indikativ Imperfekt."
+      - type: vue-component
+        id: imperfekt-bauen
+        component: Baukasten
+        props:
+          steine: { data: steine }
+          deineForm: "Deine Form: {form}"
+          trennen: "Trennstrich nach {b} (Buchstabe {n})"
+          zuViele: "Die Form hat nur {n} Steine."
+          aufgaben:
+            - modus: bauen
+              auftrag: "Baue: dormīre · 3. Person Plural · Konjunktiv Imperfekt Aktiv"
+              teile:
+                - { art: stamm, text: dormī, platz: Anfang }
+                - { art: modus, text: re, platz: Mitte }
+                - { art: endung, text: nt, platz: Endung }
+              wahl: [[dormī, dormiē], [re, ba, a], [nt, ntur, t]]
+              regeln:
+                - "Der Konjunktiv Imperfekt beginnt wie der Infinitiv."
+                - "Welches Zeichen kommt aus der Infinitivendung?"
+                - "Aktiv, 3. Person Plural: welche Endung?"
+            - modus: bauen
+              auftrag: "Baue: clāmāre · 3. Person Singular · Konjunktiv Imperfekt Passiv"
+              teile:
+                - { art: stamm, text: clāmā, platz: Anfang }
+                - { art: modus, text: rē, platz: Mitte }
+                - { art: passiv-endung, text: tur, platz: Endung }
+              wahl: [[clāmā, clām], [bā, rē, ē], [t, tur, r]]
+              regeln:
+                - "Der Konjunktiv Imperfekt beginnt wie der Infinitiv."
+                - "Welches Zeichen kommt aus der Infinitivendung?"
+                - "Passiv, 3. Person Singular: welche Endung?"
+            - modus: bauen
+              auftrag: "Baue: esse · 1. Person Plural · Konjunktiv Imperfekt"
+              teile:
+                - { art: stamm, text: es, platz: Anfang }
+                - { art: modus, text: sē, platz: Mitte }
+                - { art: endung, text: mus, platz: Endung }
+              wahl: [[es, er], [ī, sē, rē], [mus, m, nt]]
+              regeln:
+                - "Auch esse baut den Konjunktiv Imperfekt aus dem Infinitiv."
+                - "Welches Zeichen kommt aus der Infinitivendung ‑se?"
+                - "1. Person Plural: welche Endung?"
+        examples:
+          accepted:
+            - { answer: [dormī, re, nt], seed: 1 }
+            - { answer: [es, sē, mus], seed: 3 }
+          rejected:
+            - { answer: [dormī, ba, nt], seed: 1 }
+      - type: language-task
+        id: imperfekt-bilden
+        task: "Bilde die Form im Konjunktiv Imperfekt. Längenzeichen musst du nicht schreiben."
+        languages: { source: de, target: la }
+        form: { accents: ok, case: ok, punctuation: ok }
+        items:
+          - cue: "vidēre · 3. Person Plural · Aktiv"
+            target: vidērent
+            mistakes:
+              - { answer: videbant, message: "Das ist der Indikativ Imperfekt. Woraus baust du den Konjunktiv?" }
+              - { answer: videant, message: "Das ist der Konjunktiv Präsens. Welches Moduszeichen hat das Imperfekt?" }
+          - cue: "legere · 1. Person Singular · Passiv"
+            target: legerer
+            mistakes:
+              - { answer: legerem, message: "Das ist Aktiv. Welche Passivendung hat die 1. Person Singular?" }
+              - { answer: legebar, message: "Das ist der Indikativ Imperfekt. Woraus baust du den Konjunktiv?" }
+          - cue: "īre · 3. Person Singular"
+            target: īret
+            mistakes:
+              - { answer: eat, message: "Das ist der Konjunktiv Präsens. Woraus baust du das Imperfekt?" }
+              - { answer: ibat, message: "Das ist der Indikativ Imperfekt. Woraus baust du den Konjunktiv?" }
+      - type: language-task
+        id: imperfekt-umbauen
+        task: "Bau vom Indikativ Imperfekt in den Konjunktiv Imperfekt um. Längenzeichen musst du nicht schreiben."
+        languages: { source: de, target: la }
+        form: { accents: ok, case: ok, punctuation: ok }
+        items:
+          - cue: "vocābat (er rief)"
+            target: vocāret
+            mistakes:
+              - { answer: vocabat, message: "Das ist noch der Indikativ. Welches Zeichen ersetzt ‑bā‑?" }
+          - cue: "tenēbantur (sie wurden gehalten)"
+            target: tenērentur
+            mistakes:
+              - { answer: tenebantur, message: "Das ist noch der Indikativ. Welches Zeichen ersetzt ‑bā‑?" }
+              - { answer: tenerent, message: "Das ist Aktiv. Welche Passivendung braucht die 3. Person Plural?" }
+          - cue: "scrībēbās (du schriebst)"
+            target: scrīberēs
+            mistakes:
+              - { answer: scribas, message: "Das ist der Konjunktiv Präsens. Woraus baust du das Imperfekt?" }
+          - cue: "poterat (er konnte)"
+            target: posset
+            mistakes:
+              - { answer: poteret, message: "Woraus baust du den Konjunktiv Imperfekt?" }
+              - { answer: possit, message: "Das ist der Konjunktiv Präsens. Woraus baust du das Imperfekt?" }
+      - type: text
+        text: "Als Nächstes: der Konjunktiv Perfekt. Dort kommt das Moduszeichen an den Perfektstamm."

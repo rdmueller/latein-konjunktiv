@@ -1,0 +1,18 @@
+title: Wollen, wünschen, vermuten
+summary: |
+  Was bedeutet ein Konjunktiv im Hauptsatz? Der **Konjunktiv-Kompass** zeigt vier Richtungen: Wille, Wunsch,
+  Möglichkeit und Nichtwirklichkeit. Zu jeder Richtung lernst du ein deutsches Übersetzungsmuster.
+pages: [das-brauchst-du, aufforderung-im-konjunktiv, wunschsaetze, potentialis-und-deliberativ, irrealis]
+selfAssessment:
+  pages:
+    - exercises:
+        - /kompass/aufforderung-im-konjunktiv/#wille-zuordnen
+        - /kompass/aufforderung-im-konjunktiv/#wille-auswaehlen
+        - /kompass/wunschsaetze/#wunsch-zuordnen
+    - exercises:
+        - /kompass/wunschsaetze/#wunsch-zeit
+        - /kompass/potentialis-und-deliberativ/#moeglichkeit-frage
+        - /kompass/potentialis-und-deliberativ/#moeglichkeit-zuordnen
+    - exercises:
+        - /kompass/irrealis/#irrealis-zuordnen
+        - /kompass/irrealis/#irrealis-zeit

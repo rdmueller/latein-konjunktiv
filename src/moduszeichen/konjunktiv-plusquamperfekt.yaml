@@ -1,0 +1,203 @@
+title: Konjunktiv Plusquamperfekt
+description: "Den Konjunktiv Plusquamperfekt im Aktiv und Passiv bilden und erkennen, und alle vier Tempora vom Indikativ in den Konjunktiv umbauen."
+competencies: [konjunktiv-plusquamperfekt]
+blocks:
+  - type: section
+    id: einstieg
+    title: Noch ein Stein für Livia
+    blocks:
+      - type: text
+        text: |
+          Auf Livias letztem Zettel steht *laudāvissem*. Livia erinnert sich, wie sie *laudārem* gebaut hat.
+
+          Nach dieser Seite kannst du den Konjunktiv Plusquamperfekt bilden und erkennen, im Aktiv und im Passiv, und
+          alle vier Tempora vom Indikativ in den Konjunktiv umbauen. Du brauchst dafür den Infinitiv Perfekt.
+      - type: single-choice
+        id: plusquamperfekt-einstieg
+        text: Aus welcher Form, die du kennst, ist laudāvissem gebaut?
+        options:
+          - text: "aus dem Indikativ Plusquamperfekt laudāveram"
+            correct: false
+            info: "laudāveram hat das Tempuszeichen ‑erā‑. In laudāvissem steht etwas anderes."
+          - text: "aus dem Futur II laudāverō"
+            correct: false
+            info: "laudāverō hat ‑er‑ nach dem Perfektstamm, laudāvissem hat ‑iss‑."
+          - text: "aus dem Infinitiv Perfekt laudāvisse"
+            correct: true
+            info: "laudāvisse + ‑m: so wie laudārem aus laudāre + ‑m."
+          - text: "aus dem Infinitiv Präsens laudāre"
+            correct: false
+            info: "Aus laudāre wird laudārem, der Konjunktiv Imperfekt."
+        explanation: "Wie beim Imperfekt steht ein Infinitiv mit einer Endung dahinter."
+  - type: section
+    id: baukasten
+    title: Der Baukasten – ‑issē‑ statt ‑erā‑
+    blocks:
+      - type: text
+        text: |
+          Den **Konjunktiv Plusquamperfekt Aktiv** baust du aus dem Infinitiv Perfekt: Perfektstamm, Moduszeichen
+          ‑issē‑, Endung. Im **Passiv** steht das PPP mit dem Konjunktiv Imperfekt von esse: *essem, essēs, esset …*
+      - type: figure
+        image: images/baukasten-konjunktiv-plusquamperfekt.svg
+        alt: "Vier Paare aus Steinen, oben Indikativ Plusquamperfekt, unten Konjunktiv: laudāv|era|t und laudāv|isse|t, rēx|era|t und rēx|isse|t, fu|era|t und fu|isse|t, laudātus erat und laudātus esset."
+        caption: "Vergleiche oben und unten: Der orange Stein ‑erā‑ wird zum grünen ‑issē‑ (vor ‑t kurz), im Passiv wird erat zu esset. Was ein Konjunktiv bedeutet, hängt vom Satz ab: Das lernst du im nächsten Kapitel."
+        source: eigene Zeichnung
+        author: Ralf D. Müller
+        licence: CC-BY-4.0
+      - type: text
+        text: |
+          Die Länge folgt der Regel von Präsens und Imperfekt: *laudāvisset*, aber *laudāvissētis*. Auch *esse* und
+          *posse* bauen ihn so: *fuissem*, *potuissem*.
+      - type: note
+        title: "Merke: Infinitiv oder Konjunktiv?"
+        blocks:
+          - type: text
+            text: |
+              *laudāvisse* ist der Infinitiv Perfekt, *laudāvissem* hat eine Endung dahinter. Und *laudāverat* mit
+              ‑erā‑ ist Indikativ, *laudāvisset* mit ‑issē‑ Konjunktiv.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: vocabulary
+        caption: "Verben von den Seiten davor, mit Perfektstamm und PPP"
+        languages: { source: de, target: la }
+        entries:
+          - { target: vidēre, source: sehen, forms: [videō, vīdī, vīsum] }
+          - { target: legere, source: lesen, forms: [legō, lēgī, lēctum] }
+          - { target: mittere, source: schicken, forms: [mittō, mīsī, missum] }
+          - { target: crēdere, source: glauben, forms: [crēdō, crēdidī, crēditum] }
+          - { target: manēre, source: bleiben, forms: [maneō, mānsī, mānsum] }
+          - { target: pugnāre, source: kämpfen, forms: [pugnō, pugnāvī, pugnātum] }
+          - { target: dormīre, source: schlafen, forms: [dormiō, dormīvī, dormītum] }
+          - { target: clāmāre, source: "rufen, schreien", forms: [clāmō, clāmāvī, clāmātum] }
+  - type: section
+    id: uebungen
+    title: Übungen
+    blocks:
+      - type: ordering
+        id: plusquamperfekt-ordnen
+        text: "Bring die Konjunktivformen von vidēre in die Reihenfolge der Tempora: Präsens, Imperfekt, Perfekt, Plusquamperfekt."
+        items: [videat, vidēret, vīderit, vīdisset]
+        hint: "Achte auf den grünen Stein: ‑a‑, ‑rē‑, ‑eri‑ oder ‑issē‑?"
+        explanation: "videat hat ‑a‑, vidēret ‑rē‑, vīderit ‑eri‑ am Perfektstamm, vīdisset ‑issē‑."
+      - type: matching
+        id: plusquamperfekt-zuordnen
+        text: Ordne jeder Form von pugnāre ihre Bestimmung zu.
+        pairs:
+          - { left: pugnāverat, right: "Indikativ Plusquamperfekt" }
+          - { left: pugnāvisset, right: "Konjunktiv Plusquamperfekt" }
+          - { left: pugnāverit, right: "Konjunktiv Perfekt oder Futur II" }
+          - { left: pugnāvisse, right: "Infinitiv Perfekt" }
+        distractors: ["Konjunktiv Imperfekt"]
+        hint: "‑erā‑ oder ‑issē‑? Steht eine Endung dahinter?"
+        explanation: "‑erā‑ ist Indikativ, ‑issē‑ mit Endung Konjunktiv, ‑isse ohne Endung der Infinitiv."
+      - type: vue-component
+        id: plusquamperfekt-bauen
+        component: Baukasten
+        props:
+          steine: { data: steine }
+          deineForm: "Deine Form: {form}"
+          trennen: "Trennstrich nach {b} (Buchstabe {n})"
+          zuViele: "Die Form hat nur {n} Steine."
+          aufgaben:
+            - modus: bauen
+              auftrag: "Baue: manēre · 3. Person Plural · Konjunktiv Plusquamperfekt Aktiv"
+              teile:
+                - { art: perfektstamm, text: māns, platz: Anfang }
+                - { art: modus, text: isse, platz: Mitte }
+                - { art: endung, text: nt, platz: Endung }
+              wahl: [[mane, māns], [era, isse, eri], [nt, t, ntur]]
+              regeln:
+                - "Das Plusquamperfekt baut auf dem Perfektstamm auf."
+                - "Welcher Stein steht im Konjunktiv statt ‑erā‑?"
+                - "Aktiv, 3. Person Plural: welche Endung?"
+            - modus: bauen
+              auftrag: "Baue: audīre · 3. Person Singular, eine Frau · Konjunktiv Plusquamperfekt Passiv"
+              teile:
+                - { art: ppp, text: audīta, platz: 1. Wort }
+                - { art: esse-form, text: esset, platz: 2. Wort }
+              wahl: [[audītus, audīta], [erat, sit, esset]]
+              regeln:
+                - "Das PPP richtet sich nach dem Subjekt: eine Frau."
+                - "Welche Form von esse gehört zum Konjunktiv Plusquamperfekt?"
+            - modus: bauen
+              auftrag: "Baue: esse · 1. Person Singular · Konjunktiv Plusquamperfekt"
+              teile:
+                - { art: perfektstamm, text: fu, platz: Anfang }
+                - { art: modus, text: isse, platz: Mitte }
+                - { art: endung, text: m, platz: Endung }
+              wahl: [[es, fu], [se, isse, era], [ō, m, t]]
+              regeln:
+                - "Das Plusquamperfekt baut auf dem Perfektstamm auf."
+                - "Welcher Stein steht im Konjunktiv statt ‑erā‑?"
+                - "1. Person Singular im Konjunktiv: welche Endung?"
+        examples:
+          accepted:
+            - { answer: [māns, isse, nt], seed: 1 }
+            - { answer: [audīta, esset], seed: 2 }
+          rejected:
+            - { answer: [māns, era, nt], seed: 1 }
+      - type: language-task
+        id: plusquamperfekt-bilden
+        task: "Bilde die Form im Konjunktiv Plusquamperfekt. Längenzeichen musst du nicht schreiben."
+        languages: { source: de, target: la }
+        form: { accents: ok, case: ok, punctuation: ok }
+        items:
+          - cue: "legere · 2. Person Plural · Aktiv"
+            target: lēgissētis
+            mistakes:
+              - { answer: legeratis, message: "Das ist der Indikativ Plusquamperfekt. Welcher Stein ersetzt ‑erā‑?" }
+              - { answer: legeretis, message: "Das ist der Konjunktiv Imperfekt. Woraus baust du das Plusquamperfekt?" }
+          - cue: "mittere · 3. Person Plural, Männer · Passiv"
+            target: missī essent
+            mistakes:
+              - { answer: missi erant, message: "Das ist der Indikativ. Welche Form von esse braucht der Konjunktiv?" }
+              - {
+                  answer: missi sint,
+                  message: "PPP + sint ist Konjunktiv Perfekt Passiv. Welche Form von esse passt zum Plusquamperfekt?",
+                }
+          - cue: "posse · 3. Person Singular"
+            target: potuisset
+            mistakes:
+              - { answer: potuerat, message: "Das ist der Indikativ Plusquamperfekt. Welcher Stein ersetzt ‑erā‑?" }
+              - { answer: posset, message: "Das ist der Konjunktiv Imperfekt. Woraus baust du das Plusquamperfekt?" }
+      - type: language-task
+        id: plusquamperfekt-umbauen
+        task: "Bau in den Konjunktiv um. Das Tempus bleibt gleich. Längenzeichen musst du nicht schreiben."
+        languages: { source: de, target: la }
+        form: { accents: ok, case: ok, punctuation: ok }
+        items:
+          - cue: "dormit (er schläft)"
+            target: dormiat
+            mistakes:
+              - { answer: dormiret, message: "Das ist der Konjunktiv Imperfekt. Welches Tempus hat dormit?" }
+          - cue: "clāmābant (sie riefen)"
+            target: clāmārent
+            mistakes:
+              - { answer: clament, message: "Das ist der Konjunktiv Präsens. Welches Tempus hat clāmābant?" }
+          - cue: "vīdistis (ihr habt gesehen)"
+            target: vīderītis
+            mistakes:
+              - { answer: vidissetis, message: "Das ist der Konjunktiv Plusquamperfekt. Welches Tempus hat vīdistis?" }
+          - cue: "crēdiderāmus (wir hatten geglaubt)"
+            target: crēdidissēmus
+            mistakes:
+              - {
+                  answer: crediderimus,
+                  message: "crēdiderīmus (Konjunktiv Perfekt) und crēdiderimus (Futur II) sehen ohne Längen gleich aus. Welches Tempus hat crēdiderāmus?",
+                }
+  - type: section
+    id: rueckblick
+    title: "Rückblick: vier grüne Steine"
+    blocks:
+      - type: table
+        caption: So baust du den Konjunktiv in den vier Tempora
+        header: [Tempus, Bau im Aktiv · im Passiv]
+        rows:
+          - [Präsens, "Moduszeichen ‑e‑ oder ‑a‑ (bei sim, possim, velim … ‑i‑) · Passivendung"]
+          - [Imperfekt, "Infinitiv Präsens + Endung (‑rē‑) · Passivendung"]
+          - [Perfekt, "Perfektstamm + ‑erī‑ + Endung · PPP + sim"]
+          - [Plusquamperfekt, "Infinitiv Perfekt + Endung (‑issē‑) · PPP + essem"]
+      - type: text
+        text: "Du kannst jetzt jeden Konjunktiv bauen und erkennen. Im nächsten Kapitel erfährst du, was er bedeutet: Livia bekommt Forderungen, Wünsche und Vermutungen für ihre Tafel."
