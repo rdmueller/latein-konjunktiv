@@ -263,6 +263,41 @@ function vergleich(
   return svg(width, y + 50, svgTitle, b);
 }
 
+/** Pairs stacked: per row the first form (e.g. Indikativ) with its meaning beside it, the second form below it. */
+function paare(
+  width: number,
+  title: string,
+  oben: string,
+  unten: string,
+  rows: Vergleich[],
+  kinds: string[],
+  svgTitle: string,
+): string {
+  let b = text(16, 40, title, 28, 700);
+  b += text(16, 76, `oben: ${oben} · unten: ${unten}`, 22);
+  let y = 96;
+  const line = (pieces: Piece[][], de: string) => {
+    let x = 16;
+    for (const w of pieces) {
+      const made = word(x, y, w);
+      b += made.svg;
+      x += made.w + 12;
+    }
+    b += text(x + 8, y + 37, de, 22);
+  };
+  for (const row of rows) {
+    line(row.links, row.deLinks);
+    y += 66;
+    line(row.rechts, row.deRechts);
+    y += 86;
+  }
+  for (const k of kinds) {
+    b += legend(16, y, k, LEGEND[k] ?? k);
+    y += 40;
+  }
+  return svg(width, y + 50, svgTitle, b);
+}
+
 const figures: Record<string, () => string> = {
   "baukasten-konjunktiv-praesens": () =>
     vergleich(
@@ -315,6 +350,130 @@ const figures: Record<string, () => string> = {
       ],
       ["stamm", "bindevokal", "modus", "endung", "passiv-endung"],
       "Indikativ und Konjunktiv Präsens von laudāre, monēre, regere, audīre und capere aus Steinen: Im Konjunktiv steht ein grünes Moduszeichen vor der Endung.",
+    ),
+  "baukasten-konjunktiv-imperfekt": () =>
+    vergleich(
+      560,
+      "Aus dem Infinitiv gebaut",
+      ["Infinitiv Präsens", "Konjunktiv Imperfekt"],
+      [
+        {
+          links: [[s("stamm", "laudā"), s("infinitiv", "re")]],
+          rechts: [[s("stamm", "laudā"), s("modus", "re"), s("endung", "t")]],
+          deLinks: "loben",
+          deRechts: "er würde loben",
+        },
+        {
+          links: [[s("stamm", "monē"), s("infinitiv", "re")]],
+          rechts: [[s("stamm", "monē"), s("modus", "re"), s("endung", "t")]],
+          deLinks: "mahnen",
+          deRechts: "er würde mahnen",
+        },
+        {
+          links: [[s("stamm", "reg"), s("bindevokal", "e"), s("infinitiv", "re")]],
+          rechts: [[s("stamm", "reg"), s("bindevokal", "e"), s("modus", "re"), s("endung", "t")]],
+          deLinks: "lenken",
+          deRechts: "er würde lenken",
+        },
+        {
+          links: [[s("stamm", "audī"), s("infinitiv", "re")]],
+          rechts: [[s("stamm", "audī"), s("modus", "re"), s("endung", "t")]],
+          deLinks: "hören",
+          deRechts: "er würde hören",
+        },
+        {
+          links: [[s("stamm", "cap"), s("bindevokal", "e"), s("infinitiv", "re")]],
+          rechts: [[s("stamm", "cap"), s("bindevokal", "e"), s("modus", "re"), s("endung", "t")]],
+          deLinks: "fassen",
+          deRechts: "er würde fassen",
+        },
+        {
+          links: [[s("stamm", "laudā"), s("infinitiv", "re")]],
+          rechts: [[s("stamm", "laudā"), s("modus", "rē"), s("passiv-endung", "tur")]],
+          deLinks: "loben",
+          deRechts: "er würde gelobt",
+        },
+        {
+          links: [[s("stamm", "es"), s("infinitiv", "se")]],
+          rechts: [[s("stamm", "es"), s("modus", "se"), s("endung", "t")]],
+          deLinks: "sein",
+          deRechts: "er wäre",
+        },
+      ],
+      ["stamm", "bindevokal", "infinitiv", "modus", "endung", "passiv-endung"],
+      "Infinitiv Präsens und Konjunktiv Imperfekt von laudāre, monēre, regere, audīre, capere und esse aus Steinen: Aus der Infinitivendung wird das grüne Moduszeichen, dahinter steht die Endung.",
+    ),
+
+  "baukasten-konjunktiv-perfekt": () =>
+    paare(
+      560,
+      "Ein grüner Stein im Perfekt",
+      "Indikativ",
+      "Konjunktiv",
+      [
+        {
+          links: [[s("perfektstamm", "laudāv"), s("endung", "it")]],
+          rechts: [[s("perfektstamm", "laudāv"), s("modus", "eri"), s("endung", "t")]],
+          deLinks: "er hat gelobt",
+          deRechts: "er habe gelobt",
+        },
+        {
+          links: [[s("perfektstamm", "rēx"), s("endung", "it")]],
+          rechts: [[s("perfektstamm", "rēx"), s("modus", "eri"), s("endung", "t")]],
+          deLinks: "er hat gelenkt",
+          deRechts: "er habe gelenkt",
+        },
+        {
+          links: [[s("perfektstamm", "fu"), s("endung", "it")]],
+          rechts: [[s("perfektstamm", "fu"), s("modus", "eri"), s("endung", "t")]],
+          deLinks: "er ist gewesen",
+          deRechts: "er sei gewesen",
+        },
+        {
+          links: [[s("ppp", "laudātus")], [s("esse-form", "est")]],
+          rechts: [[s("ppp", "laudātus")], [s("esse-form", "sit")]],
+          deLinks: "er ist gelobt worden",
+          deRechts: "er sei gelobt worden",
+        },
+      ],
+      ["perfektstamm", "modus", "endung", "ppp", "esse-form"],
+      "Indikativ und Konjunktiv Perfekt von laudāre, regere und esse aus Steinen: Im Aktiv steht ‑eri‑ zwischen Perfektstamm und Endung, im Passiv sit statt est.",
+    ),
+
+  "baukasten-konjunktiv-plusquamperfekt": () =>
+    paare(
+      600,
+      "Ein grüner Stein im Plusquamperfekt",
+      "Indikativ",
+      "Konjunktiv",
+      [
+        {
+          links: [[s("perfektstamm", "laudāv"), s("tempus", "era"), s("endung", "t")]],
+          rechts: [[s("perfektstamm", "laudāv"), s("modus", "isse"), s("endung", "t")]],
+          deLinks: "er hatte gelobt",
+          deRechts: "er hätte gelobt",
+        },
+        {
+          links: [[s("perfektstamm", "rēx"), s("tempus", "era"), s("endung", "t")]],
+          rechts: [[s("perfektstamm", "rēx"), s("modus", "isse"), s("endung", "t")]],
+          deLinks: "er hatte gelenkt",
+          deRechts: "er hätte gelenkt",
+        },
+        {
+          links: [[s("perfektstamm", "fu"), s("tempus", "era"), s("endung", "t")]],
+          rechts: [[s("perfektstamm", "fu"), s("modus", "isse"), s("endung", "t")]],
+          deLinks: "er war gewesen",
+          deRechts: "er wäre gewesen",
+        },
+        {
+          links: [[s("ppp", "laudātus")], [s("esse-form", "erat")]],
+          rechts: [[s("ppp", "laudātus")], [s("esse-form", "esset")]],
+          deLinks: "er war gelobt worden",
+          deRechts: "er wäre gelobt worden",
+        },
+      ],
+      ["perfektstamm", "tempus", "modus", "endung", "ppp", "esse-form"],
+      "Indikativ und Konjunktiv Plusquamperfekt von laudāre, regere und esse aus Steinen: Im Aktiv steht ‑isse‑ statt ‑era‑, im Passiv esset statt erat.",
     ),
 };
 

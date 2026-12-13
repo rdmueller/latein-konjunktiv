@@ -376,9 +376,10 @@ Stellenangabe und Textausgabe, Übersetzung eigen.
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-- [ ] Seite moduszeichen/konjunktiv-imperfekt – zeigt Konj. Impf. aus Infinitiv + Endung, Aktiv und Passiv, eigene Formen
+      Creator: Ja, die anderen Seiten dürfen diesem Muster folgen. Grüner Stein als Parallelogramm: einverstanden. Irrealis der Gegenwart: ja, belegt mit en.wikipedia Latin conditional clauses.
+- [x] Seite moduszeichen/konjunktiv-imperfekt – zeigt Konj. Impf. aus Infinitiv + Endung, Aktiv und Passiv, eigene Formen
 - [ ] Seite moduszeichen/konjunktiv-perfekt – zeigt -eri- und PPP + sim, Falle Futur II
 - [ ] Seite moduszeichen/konjunktiv-plusquamperfekt – zeigt -issē- und PPP + essem, Umbauen in allen Tempora, Rückblick Baukasten
 - [ ] Kapitel kompass – Wiederholungsseite kompass/das-brauchst-du und Seite kompass/aufforderung-im-konjunktiv mit Kompass Richtung Wille
