@@ -1,0 +1,11 @@
+# The Consecutio-Tabelle for chapters 3-4 (increment/gliedsaetze), not shown in the first version. Two tables of two
+# columns each (360 px): after a Haupttempus and after a Nebentempus of the main clause. Source: de.wikipedia
+# "Consecutio temporum" (read 2026-12-13); nachzeitig -ūrus sim/essem mainly in indirect questions.
+- hauptsatz: Haupttempus (Präsens, Futur)
+  gleichzeitig: Konjunktiv Präsens
+  vorzeitig: Konjunktiv Perfekt
+  nachzeitig: "‑ūrus sim (vor allem im indirekten Fragesatz)"
+- hauptsatz: Nebentempus (Vergangenheitstempora)
+  gleichzeitig: Konjunktiv Imperfekt
+  vorzeitig: Konjunktiv Plusquamperfekt
+  nachzeitig: "‑ūrus essem (vor allem im indirekten Fragesatz)"

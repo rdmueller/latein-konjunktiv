@@ -1,0 +1,22 @@
+# The four directions of the Konjunktiv-Kompass (chapter kompass), read by scripts/kompass.ts. z1-z3: the lines of the
+# detail box under the compass (Fachwort, Tempora, German pattern), at most about 40 characters each.
+- id: wille
+  richtung: Wille
+  z1: "Hortativ, Jussiv, Prohibitiv"
+  z2: "Konj. Präsens; Verbot: nē + Konj. Perfekt"
+  z3: "„Lasst uns …!“ · „Er soll …“ · „Tu das nicht!“"
+- id: wunsch
+  richtung: Wunsch
+  z1: "Optativ, oft mit utinam"
+  z2: "Präs./Perf.: erfüllbar"
+  z3: "Impf./Plqpf.: unerfüllbar"
+- id: moeglichkeit
+  richtung: Möglichkeit
+  z1: "Potentialis, Deliberativ"
+  z2: "Konj. Präsens oder Perfekt"
+  z3: "„… könnte, dürfte“ · „Was soll ich tun?“"
+- id: nichtwirklichkeit
+  richtung: Nichtwirklichkeit
+  z1: "Irrealis"
+  z2: "Konj. Imperfekt: Gegenwart"
+  z3: "Konj. Plusquamperfekt: Vergangenheit"

@@ -12,7 +12,7 @@ intro: |
   Du baust seine Formen im Konjugationsbaukasten, den du schon kennst, jetzt mit einem neuen grünen Stein. Danach
   lernst du, was ein Konjunktiv im Satz bedeutet und wie du ihn ins Deutsche übersetzt.
 languages: [de]
-chapters: [moduszeichen]
+chapters: [moduszeichen, kompass]
 sources:
   - title: "Lernlandkarte Latein (lernapps.net)"
     url: "https://github.com/lernapps/apps/blob/main/map/latein.yaml"
@@ -20,3 +20,9 @@ sources:
     url: "https://de.wikipedia.org/wiki/Lateinische_Grammatik"
   - title: "Latin conjugation (Wikipedia, englisch)"
     url: "https://en.wikipedia.org/wiki/Latin_conjugation"
+  - title: "Adhortativ, Jussiv, Prohibitiv, Optativ, Potentialis, Deliberativ (Wikipedia), je Abschnitt Latein"
+    url: "https://de.wikipedia.org/wiki/Optativ"
+  - title: "Latin syntax (Wikipedia, englisch), Abschnitt The subjunctive mood"
+    url: "https://en.wikipedia.org/wiki/Latin_syntax"
+  - title: "Latin conditional clauses (Wikipedia, englisch), Abschnitt Unreal conditions"
+    url: "https://en.wikipedia.org/wiki/Latin_conditional_clauses"
