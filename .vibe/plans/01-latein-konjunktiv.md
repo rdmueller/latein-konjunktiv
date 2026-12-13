@@ -381,7 +381,7 @@ Stellenangabe und Textausgabe, Übersetzung eigen.
       Creator: Ja, die anderen Seiten dürfen diesem Muster folgen. Grüner Stein als Parallelogramm: einverstanden. Irrealis der Gegenwart: ja, belegt mit en.wikipedia Latin conditional clauses.
 - [x] Seite moduszeichen/konjunktiv-imperfekt – zeigt Konj. Impf. aus Infinitiv + Endung, Aktiv und Passiv, eigene Formen
 - [x] Seite moduszeichen/konjunktiv-perfekt – zeigt -eri- und PPP + sim, Falle Futur II
-- [ ] Seite moduszeichen/konjunktiv-plusquamperfekt – zeigt -issē- und PPP + essem, Umbauen in allen Tempora, Rückblick Baukasten
+- [x] Seite moduszeichen/konjunktiv-plusquamperfekt – zeigt -issē- und PPP + essem, Umbauen in allen Tempora, Rückblick Baukasten
 - [ ] Kapitel kompass – Wiederholungsseite kompass/das-brauchst-du und Seite kompass/aufforderung-im-konjunktiv mit Kompass Richtung Wille
 - [ ] Seite kompass/wunschsaetze – zeigt utinam, erfüllbar und unerfüllbar, Kompass Richtung Wunsch
 - [ ] Seite kompass/potentialis-und-deliberativ – zeigt Potentialis und Deliberativ, Kompass Richtung Möglichkeit
