@@ -100,9 +100,12 @@ Exercise ids: see each page file; ids are `<kurzname>-<art>` (e.g. `praesens-fal
 
 ## Figures
 
-- **Baukasten** (from #531/#535, MIT): SVGs `src/images/baukasten-*.svg`, drawn by `scripts/baukasten.ts` from
-  `src/data/steine.yaml`. Stones have colour and shape. New record `modus` „Moduszeichen“: green `#2e7d32`, diamond
-  (Raute), white text; legend „Moduszeichen (grün, Raute)“. Each figure shows the indicative row above the
+- **Baukasten** (taken over from rdmueller/latein-passiv, commit 0ba8b19e74bc26ec7ca849dc53736dd16d3615a1, MIT, same
+  author; there from #531): SVGs `src/images/baukasten-*.svg`, drawn by `node scripts/baukasten.ts` from
+  `src/data/steine.yaml`; component `src/components/Baukasten.vue` (+ `.ts`, `.test.ts`). Stones have colour and
+  shape. New record `modus` „Moduszeichen“: green `#2e7d32` (contrast with white text 5.1:1), form `raute` drawn as a
+  stone with slanted edges on both sides (parallelogram); legend „Moduszeichen (grün, schräge Kanten)“. Figure
+  function `vergleich` draws two columns (Indikativ → Konjunktiv) with an arrow per row. Each figure shows the indicative row above the
   subjunctive row with the German meaning below.
 - **Konjunktiv-Kompass**: SVGs `src/images/kompass-*.svg`, drawn by `scripts/kompass.ts` from `src/data/kompass.yaml`
   (per direction: name, Fachwort, Tempora, German pattern). Filled direction: green solid frame; open: grey dashed.
@@ -118,9 +121,13 @@ Exercise ids: see each page file; ids are `<kurzname>-<art>` (e.g. `praesens-fal
 - Only facts a read source supports go into the app.
 - Lemmas with vowel lengths checked in Wiktionary (list below, filled while writing).
 
-### Lemmas (checked in Wiktionary)
+### Lemmas (checked in en.wiktionary, headword templates, 2026-12-13)
 
-Filled per page while writing.
+laudō, laudāre · moneō, monēre · regō, regere, rēxī, rēctum · audiō, audīre · capiō, capere, cēpī, captum ·
+vocō, vocāre, vocāvī, vocātum · nūntiō, nūntiāre · teneō, tenēre, tenuī, tentum · mittō, mittere, mīsī, missum ·
+dīcō, dīcere, dīxī, dictum · scrībō, scrībere, scrīpsī, scrīptum · veniō, venīre, vēnī, ventum ·
+faciō, facere, fēcī, factum · sum, esse · possum, posse · volō, velle · nōlō, nōlle · mālō, mālle · eō, īre ·
+ferō, ferre · amō, amāre · dūcō, dūcere.
 
 ## Adding a chapter or round
 
@@ -134,4 +141,13 @@ Filled per page while writing.
 
 ## Rules learned from mistakes
 
-None yet.
+Taken over from the content guide of latein-passiv (same Baukasten, same author):
+
+- A `bauen` slot whose choice mixes kinds gets a neutral `platz`; never a slot with only one stone.
+- Rules, Merke and text refer to the form, never „always“ when the page has counter-examples.
+- An exercise's solution appears in no other exercise of the same page, nor in the Einstieg, the Merke or the
+  explanation's table.
+- Latin writing tasks: `form: { accents: ok, case: ok, punctuation: ok }` (with `case: hint` the runtime also says
+  „Achte auf die Akzente“).
+- No claim of completeness without a source („vier wichtige“, not „die vier“).
+- Each figure (Livia, Marcus) has one role; another person in a sentence has another name.
