@@ -1,0 +1,130 @@
+title: Vermuten und überlegen
+description: "Potentialis und Deliberativ erkennen und übersetzen: die Richtung Möglichkeit im Konjunktiv-Kompass."
+competencies: [potentialis-und-deliberativ]
+blocks:
+  - type: section
+    id: einstieg
+    title: Livia ist unsicher
+    blocks:
+      - type: text
+        text: |
+          Ein Bote erzählt Livia ein Gerücht. Sie weiß nicht, ob es stimmt. Sie fragt sich: *Quid nūntiem?*
+
+          Nach dieser Seite kannst du vorsichtige Aussagen und Fragen nach dem, was man tun soll, erkennen und
+          übersetzen. Du brauchst dafür den Konjunktiv Präsens und Perfekt aus Kapitel 1.
+      - type: single-choice
+        id: moeglichkeit-einstieg
+        text: Was fragt sich Livia?
+        options:
+          - text: Was melde ich gerade?
+            correct: false
+            info: "Das wäre Indikativ: Quid nūntiō? nūntiem hat das Moduszeichen ‑e‑."
+          - text: Was habe ich gemeldet?
+            correct: false
+            info: "Das wäre Perfekt: Quid nūntiāvī?"
+          - text: Was soll ich melden?
+            correct: true
+            info: "nūntiem ist Konjunktiv Präsens. In einer Frage überlegt Livia, was sie tun soll."
+        explanation: "Eine Frage im Konjunktiv kann fragen, was man tun soll. Mehr zeigt der Kompass."
+  - type: section
+    id: kompass
+    title: Der Kompass – die Richtung Möglichkeit
+    blocks:
+      - type: text
+        text: |
+          In der Richtung **Möglichkeit** stellt der Sprecher etwas als möglich hin, nicht als sicher. Dazu gehören
+          zwei Fachwörter.
+      - type: figure
+        image: images/kompass-moeglichkeit.svg
+        alt: "Der Konjunktiv-Kompass: Wille und Wunsch sind grün, Möglichkeit ist grün und neu: Potentialis, Deliberativ; Konjunktiv Präsens oder Perfekt; „… könnte, dürfte“, „Was soll ich tun?“. Nichtwirklichkeit ist noch grau."
+        caption: "Die neue Richtung Möglichkeit mit ihren zwei Fachwörtern."
+        source: eigene Zeichnung
+        author: Ralf D. Müller
+        licence: CC-BY-4.0
+      - type: table
+        caption: Zwei Fachwörter für die Richtung Möglichkeit
+        header: [Fachwort, Was es zeigt und deutsches Muster]
+        rows:
+          - [
+              Potentialis,
+              "eine vorsichtige Aussage, Konj. Präsens oder Perfekt: *Aliquis dīcat.* „Jemand könnte sagen.“",
+            ]
+          - [Deliberativ, "eine Frage, was man tun soll, Konj. Präsens: *Quid faciam?* „Was soll ich tun?“"]
+      - type: note
+        title: "Merke: Perfekt ohne Vergangenheit, nōn statt nē"
+        blocks:
+          - type: text
+            text: |
+              - Im Potentialis meint auch der Konjunktiv **Perfekt** die Gegenwart: *dīxerit* „man könnte sagen“.
+              - Der Potentialis wird mit *nōn* verneint, Wille und Wunsch mit *nē*.
+              - Ein Deliberativ ist eine **Frage**, ein Hortativ eine **Aufforderung**: *Quid faciāmus?* „Was sollen wir
+                tun?“, aber *Faciāmus!* „Lasst es uns tun!“
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - { target: aliquis, source: jemand }
+          - { target: nēmō, source: niemand }
+          - { target: quem, source: "wen?" }
+          - { target: hoc, source: das, gender: n }
+          - { target: respondēre, source: antworten, forms: [respondeō, respondī, respōnsum] }
+          - { target: crēdere, source: glauben, forms: [crēdō, crēdidī, crēditum] }
+  - type: section
+    id: uebungen
+    title: Übungen
+    blocks:
+      - type: true-false
+        id: moeglichkeit-frage
+        text: "In Quid respondeam? fragt der Sprecher, was er gerade antwortet."
+        answer: false
+        hint: "respondeam ist Konjunktiv. Was fragt eine Frage im Konjunktiv?"
+        explanation: "Das ist ein Deliberativ: „Was soll ich antworten?“"
+      - type: single-choice
+        id: moeglichkeit-uebersetzung
+        text: "Welche Übersetzung passt zu Hoc nēmō crēdiderit?"
+        options:
+          - text: Niemand hat das geglaubt.
+            correct: false
+            info: "Das wäre Indikativ Perfekt: crēdidit. crēdiderit ist hier Konjunktiv."
+          - text: Niemand soll das glauben!
+            correct: false
+            info: "Ein Verbot würde mit nē gebildet. Hier steht der Konjunktiv Perfekt einer vorsichtigen Aussage."
+          - text: Das dürfte niemand glauben.
+            correct: true
+            info: "Potentialis: Der Konjunktiv Perfekt meint die Gegenwart, „dürfte“ zeigt die Vorsicht."
+        explanation: "Im Potentialis meint der Konjunktiv Perfekt die Gegenwart."
+      - type: matching
+        id: moeglichkeit-zuordnen
+        text: Ordne jedem Satz seine Richtung im Kompass zu.
+        pairs:
+          - { left: "Quid labōrēmus?", right: "Möglichkeit: Deliberativ" }
+          - { left: "Labōrēmus!", right: "Wille: Hortativ" }
+          - { left: "Utinam labōrēmus!", right: "Wunsch: Optativ" }
+          - { left: "Aliquis hoc crēdiderit.", right: "Möglichkeit: Potentialis" }
+        hint: "Frage, Aufforderung, Wunsch mit utinam oder vorsichtige Aussage?"
+        explanation: "Das Fragezeichen, das Ausrufezeichen, utinam und die Aussage zeigen die Richtung."
+      - type: language-task
+        id: moeglichkeit-uebersetzen
+        task: "Übersetze ins Deutsche."
+        languages: { source: la, target: de }
+        form: { case: ok, punctuation: ok }
+        items:
+          - source: "Quem vocem?"
+            target: "Wen soll ich rufen?"
+            mistakes:
+              - { answer: "Wen rufe ich?", message: "Das wäre Indikativ. Was fragt eine Frage im Konjunktiv?" }
+              - { answer: "Wen würde ich rufen?", message: "„würde“ passt hier nicht. Was überlegt der Sprecher?" }
+          - source: "Hoc nōn crēdiderim."
+            target: "Das (dürfte|möchte|würde) ich nicht glauben."
+            accepted: ["Ich dürfte das nicht glauben.", "Ich möchte das nicht glauben.", "Ich würde das nicht glauben."]
+            mistakes:
+              - {
+                  answer: "Das habe ich nicht geglaubt.",
+                  message: "Im Potentialis meint der Konjunktiv Perfekt die Gegenwart. Wie drückst du Vorsicht aus?",
+                }
+      - type: text
+        text: "Als Nächstes: die letzte Richtung, die Nichtwirklichkeit. Dafür brauchst du die Bedingungssätze."
