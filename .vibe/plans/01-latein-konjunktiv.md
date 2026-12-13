@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: code
+phase: commit
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -182,6 +182,29 @@ Passivendungen und PPP (#535), Satzarten und Bedingungssätze (#532), deutscher 
   … können“), Deliberativ der Vergangenheit, Irrealis der Gegenwart mit lateinischem Beispiel (nur dt. Analogie +
   gemischtes en-Beispiel; Kap.-2-Seite stützt sich auf Karte + Analogie, Creator wird gefragt), timeō ut/nē nōn
   (Kap. 3, später nachrecherchieren). Meldung an den Creator.
+
+### Prüfungen in Code (was gefunden und behoben wurde)
+
+- Musterseite, Lernenden-Check: Einstieg „zwei Zettel“ bei drei Optionen; gemischte Konj. und 1. Sg. fehlten im Bild;
+  e/ē-Länge unerklärt; Zuordnung per Ausschluss lösbar; Umbau-Fehler ohne Meldung; graue Steine unerklärt; Trenn-Tasten
+  22 px → 24 px. Fachprüfung: Merke zu allgemein (Futur = Konj. nur kons./i-/gemischt), feram auch Futur I, fehlende
+  Bedeutungen, vocāvisse ohne Makron, est→sit stand in der Tabelle, true-false zu raten.
+- Fachprüfung aller Seiten: crēdiderit mit zwei Lesarten (Futur II) ersetzt; „Quid labōrēmus?“ (quid = warum)
+  ersetzt; „utinam immer“ → „in der Regel“; Irrealis „beide“ → „meist beide“; Imperfekt-Regel ohne Deponentien;
+  Bilder mit „er würde …“ → neutrale Bezeichnung; Vorlösungen auf derselben Seite entfernt; fehlende deutsche
+  Varianten ergänzt; zwei true-false durch single-choice ersetzt; nōlīte + Inf. geübt; Kontrast Wunsch/Irrealis als
+  letzte Zuordnung; Zeichenschreibung ‑erī‑, ‑erā‑, ‑bā‑ vereinheitlicht.
+- Regeln 97–99 des Creators: Fachbegriffe deutsch zuerst (Aufforderung an uns (Hortativ) …, Aussageweise (Modus),
+  Wirklichkeits-/Möglichkeitsform), Hortativ-Beispiel Eāmus (Sonderfall īre) → Cantēmus, „Adhortativ“ aus der Tabelle in
+  einen eigenen Satz.
+- Lernenden-Check der ganzen App: Marcus im Intro eingeführt; „Kapitel 1/2“ → Kapitelnamen; Deponentien kurz
+  erklärt; Imperfekt-Tabelle wieder mit esse/posse/īre; Wörterliste Plqpf. ergänzt; Livia nicht mehr in eigener
+  Wunsch-/Irrealis-Szene in 3. Person; Lizenz-Plakette überdeckte Kompass-Legende; Bildbeschriftung abgeschnitten.
+- Laufzeit-Funde (nicht änderbar): Intro doppelt auf Start und „Worum geht es?“; recap-Links zeigen ids; Baukasten
+  startet bei zufälliger Aufgabennummer; lange Antwort im Eingabefeld abgeschnitten; Tutor-Markdown „Merke: Merke:“
+  und „.:“ nach Tabellentiteln.
+- Hinweis: Während des Ganz-App-Checks habe ich das Build einmal getauscht (Regelverstoß); der Prüfer hat alle Seiten
+  auf dem letzten Build neu gelesen.
 
 ### Wie Lernende üben (Muster aus lernapps-exercise-patterns, Fremdsprachen)
 
@@ -388,11 +411,11 @@ Stellenangabe und Textausgabe, Übersetzung eigen.
 - [x] Seite kompass/irrealis – zeigt Irrealis mit Tempusverschiebung auf dem Satzbild, voller Kompass im Rückblick; consecutio.yaml für Kap. 3–4 anlegen
 <!-- tasks: pages (7 added): the other pages or screens, after the pattern -->
 - [x] Update the content guide so that it describes the app as built (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
-- [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
+- [x] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
 
 ## Commit
 

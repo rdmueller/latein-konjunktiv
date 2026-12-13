@@ -469,7 +469,7 @@ const figures: Record<string, () => string> = {
           links: [[s("ppp", "laudātus")], [s("esse-form", "erat")]],
           rechts: [[s("ppp", "laudātus")], [s("esse-form", "esset")]],
           deLinks: "er war gelobt worden",
-          deRechts: "Konj. Plusquamperfekt Passiv",
+          deRechts: "Konj. Plusquamperfekt",
         },
       ],
       ["perfektstamm", "tempus", "modus", "endung", "ppp", "esse-form"],

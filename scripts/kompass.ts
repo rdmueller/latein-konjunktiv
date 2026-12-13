@@ -100,7 +100,7 @@ function kompass(learnt: string[], neu: string, title: string): string {
   b += text(68, y + 62, "grau, gestrichelt: kommt noch", 20);
   b += `<rect x="16" y="${y + 78}" width="50" height="26" rx="13" fill="${INK}"/>${text(41, y + 98, "neu", 18, 700, "middle", "#ffffff")}`;
   b += text(78, y + 98, "neu: auf dieser Seite dazugekommen", 20);
-  const h = y + 126;
+  const h = y + 176;
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${h}" width="${W}" height="${h}"><title>${esc(title)}</title><rect width="${W}" height="${h}" rx="12" fill="#ffffff"/>${b}</svg>\n`;
 }
 
