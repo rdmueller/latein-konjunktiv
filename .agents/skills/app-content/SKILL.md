@@ -5,59 +5,133 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
+Latein: Der Konjunktiv – Formen und Gebrauch (lernapps/apps#536). Einheiten-App `subject: latein` (no `strand`),
+explainer, German only. First version: chapters `moduszeichen` and `kompass`; chapters 3–4 come as increment
+`increment/gliedsaetze`.
 
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+- Latein als 2. Fremdsprache, Gymnasium, Klasse 9/10 (4. und 5. Lernjahr), Richtstufe 9-10 of the learning map.
+- No Lehrplan needed: the learning map `map/latein.yaml` of lernapps/apps gives competencies and order (its comments
+  cite HE, BY, NW). The map stays unchanged; remarks on it go to the creator.
+- Sister apps the learners know (links, not repeated): #531 latein-konjugation (Konjugationsbaukasten, Futur),
+  #535 latein-passiv (Passiv, PPP, Deponentien), #532 latein-saetze (Satzbild, Konditionalsätze Realis),
+  #534 latein-satz-im-satz (AcI).
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+Chapter `moduszeichen` „Das Moduszeichen“:
+
+- `das-brauchst-du` – recap: `latein/passiv-praesensstamm`, `latein/passiv-perfektstamm`, `latein/infinitiv-praesens`,
+  `latein/infinitiv-perfekt`.
+- `konjunktiv-praesens` – „Ich kann den Konjunktiv Präsens Aktiv und Passiv an seinem Kennzeichen erkennen, zum
+  Beispiel vocet und mittat.“
+- `konjunktiv-imperfekt` – „Ich kann den Konjunktiv Imperfekt Aktiv und Passiv bilden und erkennen, zum Beispiel
+  vocaret und vocaretur.“
+- `konjunktiv-perfekt` – „Ich kann den Konjunktiv Perfekt Aktiv und Passiv bilden und erkennen, zum Beispiel
+  vocaverit und vocatus sit.“
+- `konjunktiv-plusquamperfekt` – „Ich kann den Konjunktiv Plusquamperfekt Aktiv und Passiv bilden und erkennen, zum
+  Beispiel vocavisset und vocatus esset.“
+
+Chapter `kompass` „Wollen, wünschen, vermuten“:
+
+- `das-brauchst-du` – recap: `latein/satzarten`, `latein/konditionalsaetze`.
+- `aufforderung-im-konjunktiv` – „Ich kann Aufforderungen und Verbote im Konjunktiv (Hortativ, Jussiv, Prohibitiv)
+  erkennen und übersetzen.“
+- `wunschsaetze` – „Ich kann erfüllbare und unerfüllbare Wünsche mit utinam (Optativ) erkennen und übersetzen.“
+- `potentialis-und-deliberativ` – „Ich kann den Potentialis („man könnte sagen“) und den Deliberativ („was soll ich
+  tun?“) erkennen und übersetzen.“
+- `irrealis` – „Ich kann einen Irrealis der Gegenwart und der Vergangenheit erkennen und mit „würde“ oder „hätte“
+  übersetzen.“
+
+Later (increment): chapter 3 (recap `hauptsatz-und-nebensatz`, `relativsatz`; `finalsatz`, `konsekutivsatz`,
+`abhaengige-begehrsaetze` incl. verbs of fearing – timeō, nē … „dass“, ut/nē nōn … „dass nicht“, the trap
+nē = „dass“ gets its own message – and `konjunktiv-im-relativsatz`); chapter 4 (recap `adverbialsaetze-indikativ`,
+`interrogativpronomen`, `aci-vorzeitig`, `reflexiv-im-aci`; `cum-mit-konjunktiv`, `indirekter-fragesatz`,
+`consecutio-temporum`, `oratio-obliqua`).
+
+Exercise ids: see each page file; ids are `<kurzname>-<art>` (e.g. `praesens-fallen-wf`).
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+- A learning page has the sections, in this order (ids fixed, titles per page):
+  1. `einstieg` – scene with Livia (2–3 sentences), „Nach dieser Seite kannst du … Du brauchst dafür …“, one task
+     that the page answers later (not solvable from the title or everyday knowledge).
+  2. `baukasten` (chapter 1) or `kompass` (chapter 2) – the growing figure, a table of at most 2 columns, a `note`
+     „Merke“ with the traps.
+  3. `woerter` „Wörter für die Übungen“ – a `vocabulary` block.
+  4. `uebungen` „Übungen“ – at least 4 exercises, easy → hard, varied mix; ends with a text „Als Nächstes …“.
+  5. Last page of a chapter: `rueckblick` „Rückblick“ with the full figure.
+- Recap page `das-brauchst-du` „Das brauchst du hier“: no scene, no figure, names each recap competency with its
+  „Ich kann …“, at most 2 exercises.
+- Story: Livia (16, invented, introduced in #535: she writes the day's news on a board at the forum of a Roman
+  town). There she wrote facts (Indikativ); here wishes, demands, guesses and unreal things reach her board
+  (Konjunktiv). Keep age, place and role exactly as in #535 (see `app.yaml` intro). Chapters 3–4 may use scenes
+  „frei nach Caesar“, marked as such.
+- Address: „du“. Words to read ≤ 350 per page.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+- From #531: Konjugationsbaukasten, Stein, Stamm, Perfektstamm, Bindevokal, Tempuszeichen, Personalendung,
+  Infinitivendung. From #535: Passivendung, PPP, Form von esse. From #532: Satzbild, Kern, Baustein, andocken.
+- New here: **Moduszeichen** (the green stone), **Konjunktiv-Kompass** with the directions **Wille, Wunsch,
+  Möglichkeit, Nichtwirklichkeit**, **Consecutio-Tabelle** (chapters 3–4).
+- Latin terms: Indikativ, Konjunktiv, Hortativ (once: „auch Adhortativ“), Jussiv, Prohibitiv, Optativ, Potentialis,
+  Deliberativ, Irrealis. Explain each before first use.
+- Notation: stones in prose with U+2011 (‑e‑, ‑rē‑, ‑eri‑, ‑issē‑); a split form with a bar: `laud|e|t`.
+- Macrons on all Latin words; writing tasks have `accents: ok` and say „Längenzeichen musst du nicht schreiben“;
+  `mistakes` there without macrons. German names without macrons (Livia).
+- Never „‑e‑ heißt immer Konjunktiv“; Konjunktiv ≠ deutscher Konjunktiv.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+- **Form bestimmen**: `matching` form ↔ Bestimmung, or `single-choice` among forms of the same kind; traps
+  (regam = Futur I und Konj. Präs.; regēs ↔ regās; monēs ↔ laudēs; Futur II ↔ Konj. Perf.) as options.
+- **Falle prüfen**: `true-false` with `hint`; the explanation names both readings of an ambiguous form.
+- **Form bilden**: `language-task` mode `write` with `cue` („laudāre · 3. Person Singular · Konj. Präs. Passiv“),
+  or mode `table` with gaps; `accents: ok`.
+- **Umbauen**: `language-task` `write`, cue = indicative form + „→ Konjunktiv“.
+- **Steine trennen / bauen**: component `Baukasten` (modes `zerlegen`, `bauen`) as an extra exercise (does not count
+  as the page's required exercise).
+- **Richtung bestimmen** (chapter 2): `single-choice` or `matching` sentence ↔ Kompass direction.
+- **Übersetzen**: `language-task` la → de, mode `write` (every equivalent German version written out, guarded by
+  `examples`) or mode `choice` (German gap, wrong options ungrammatical or clearly wrong).
+- Position of the right option varies over the app; feedback: one sentence of rule + one question, never the solution.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+- **Baukasten** (from #531/#535, MIT): SVGs `src/images/baukasten-*.svg`, drawn by `scripts/baukasten.ts` from
+  `src/data/steine.yaml`. Stones have colour and shape. New record `modus` „Moduszeichen“: green `#2e7d32`, diamond
+  (Raute), white text; legend „Moduszeichen (grün, Raute)“. Each figure shows the indicative row above the
+  subjunctive row with the German meaning below.
+- **Konjunktiv-Kompass**: SVGs `src/images/kompass-*.svg`, drawn by `scripts/kompass.ts` from `src/data/kompass.yaml`
+  (per direction: name, Fachwort, Tempora, German pattern). Filled direction: green solid frame; open: grey dashed.
+  Legend names both. Chapter 2 pages show it growing; `rueckblick` shows all four.
+- Every figure: caption says what to look at, `alt` says what it shows, licence CC BY 4.0 „eigene Zeichnung“,
+  font ≥ 24 px at 360 px.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+- Learning map `map/latein.yaml` (lernapps/apps).
+- de.wikipedia „Consecutio temporum“ (CC BY-SA 4.0; „Belege fehlen“), „Lateinische Grammatik“ (CC BY-SA 4.0);
+  en.wikipedia „Latin conjugation“ (CC BY-SA). Facts taken, no sentences.
+- Only facts a read source supports go into the app.
+- Lemmas with vowel lengths checked in Wiktionary (list below, filled while writing).
+
+### Lemmas (checked in Wiktionary)
+
+Filled per page while writing.
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+1. Read the competencies of the chapter in the map; recap page `<chapter>/das-brauchst-du` for each `requires` the app
+   does not practise.
+2. Add the chapter to `src/app.yaml` `chapters`, write `src/<chapter>/chapter.yaml` and one page per competency
+   (`competencies: [<id>]`), sections as in „Content structure“.
+3. Figures: new Kompass/Baukasten states via the scripts and data files; Consecutio-Tabelle from
+   `src/data/consecutio.yaml` (two tables of 2 columns: after Haupttempus / after Nebentempus).
+4. Exercises from the patterns above; check lemma lengths; `npx --no -- lernapps check`; commit.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+None yet.
