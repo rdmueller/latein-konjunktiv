@@ -56,7 +56,7 @@ Futur II unterscheiden. Du brauchst dafür den Perfektstamm und das Perfekt Pass
 Im **Konjunktiv Perfekt Aktiv** steht das Moduszeichen ‑erī‑ zwischen Perfektstamm und Endung. Im
 **Passiv** steht das PPP mit dem Konjunktiv Präsens von esse: *sim, sīs, sit …* statt *sum, es, est …*
 
-Bild: Vier Paare aus Steinen, oben Indikativ, unten Konjunktiv Perfekt: laudāv|it und laudāv|eri|t, rēx|it und rēx|eri|t, fu|it und fu|eri|t, laudātus est und laudātus sit. Bildunterschrift: Vergleiche oben und unten: Im Aktiv kommt ein grüner Stein ‑erī‑ (vor ‑t kurz) an den Perfektstamm, im Passiv wird est zu sit. Was ein Konjunktiv bedeutet, hängt vom Satz ab: Das lernst du im nächsten Kapitel.
+Bild: Vier Paare aus Steinen, oben Indikativ, unten Konjunktiv Perfekt: laudāv|it und laudāv|eri|t, rēx|it und rēx|eri|t, fu|it und fu|eri|t, laudātus est und laudātus sit. Bildunterschrift: Vergleiche oben und unten: Im Aktiv kommt ein grüner Stein ‑erī‑ (vor ‑m, ‑t, ‑nt kurz) an den Perfektstamm, im Passiv wird est zu sit. Was ein Konjunktiv bedeutet, hängt vom Satz ab: Das lernst du im nächsten Kapitel.
 
 Auch *esse*, *posse* und *velle* bauen ihn so: *fuerim*, *potuerim*, *voluerim*. In der 1. Person Singular
 endet er auf ‑m. Das Futur II hat fast dieselben Formen:

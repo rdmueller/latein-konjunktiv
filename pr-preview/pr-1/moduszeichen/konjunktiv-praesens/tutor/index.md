@@ -55,7 +55,7 @@ dafür die Konjugationen und die Passivendungen.
 
 Indikativ und Konjunktiv sind zwei **Aussageweisen (Modi**, Einzahl: Modus) des Verbs. Die
 **Wirklichkeitsform (Indikativ)** stellt etwas als Tatsache hin. Die **Möglichkeitsform (Konjunktiv)** zeigt eine Handlung als gewollt, gewünscht,
-möglich oder nicht wirklich. Was er im Satz bedeutet, lernst du im nächsten Kapitel.
+möglich oder nicht wirklich. Was der Konjunktiv im Satz bedeutet, lernst du im nächsten Kapitel.
 
 Bild: Sieben Formen aus Steinen, links Indikativ, rechts Konjunktiv: lauda|t wird laud|e|t, mone|t wird mone|a|t, reg|i|t wird reg|a|t, audi|t wird audi|a|t, capi|t wird capi|a|t, laud|ō wird laud|e|m, laudā|tur wird laud|ē|tur. Im Konjunktiv steht ein grüner Stein vor der Endung. Bildunterschrift: Vergleiche links und rechts: Was kommt dazu, was fällt weg? Was ein Konjunktiv bedeutet, hängt vom Satz ab: Das lernst du im nächsten Kapitel.
 

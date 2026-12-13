@@ -180,6 +180,6 @@ Nr. | Auftrag | Lösung | F1
 3. vīdistis (ihr habt gesehen) → vīderītis
      - vidissetis: Das ist der Konjunktiv Plusquamperfekt. Welches Tempus hat vīdistis?
 4. crēdiderāmus (wir hatten geglaubt) → crēdidissēmus
-     - crediderimus: crediderimus ist Konjunktiv Perfekt oder Futur II. Welches Tempus hat crēdiderāmus?
+     - crediderimus: crēdiderīmus (Konjunktiv Perfekt) und crēdiderimus (Futur II) sehen ohne Längen gleich aus. Welches Tempus hat crēdiderāmus?
 - So hilfst du: Die App prüft Wort für Wort gegen die Lösungen oben und nennt Fehler der Form (zum Beispiel Akzente) mit den Wörtern des Kindes. Sag nicht die Lösung vor: Frag nach der Regel (Endung, Geschlecht, Zeitform) oder nach einem ähnlichen Satz der Seite. Hält die App eine Fassung des Kindes für falsch, die du für richtig hältst, sag es dem Kind: Die App kennt nur die Fassungen oben.
 - Link: [../?via=tutor#plusquamperfekt-umbauen](../?via=tutor#plusquamperfekt-umbauen)

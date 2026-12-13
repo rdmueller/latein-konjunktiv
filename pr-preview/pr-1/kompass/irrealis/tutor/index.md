@@ -130,11 +130,11 @@ Du kannst jetzt den Konjunktiv bilden und im Hauptsatz übersetzen. Ein Konjunkt
 
 ### Aufgabe irrealis-zeit
 
-- Aufgabe: Sī amīcus vēnisset, nōn discessissem. – Dieser Satz spricht über die Vergangenheit.
+- Aufgabe: Sī Mārcus mānsisset, nōn discessissem. – Dieser Satz spricht über die Vergangenheit.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt.
-- Erklärung: Konjunktiv Plusquamperfekt: Nichtwirklichkeit früher. „Wenn der Freund gekommen wäre, wäre ich nicht weggegangen.“
-- Tipp der App: Welches Tempus haben vēnisset und discessissem, und welche Zeit meint es in der Nichtwirklichkeit?
+- Erklärung: Konjunktiv Plusquamperfekt: Nichtwirklichkeit früher. „Wenn Marcus geblieben wäre, wäre ich nicht weggegangen.“
+- Tipp der App: Welches Tempus haben mānsisset und discessissem, und welche Zeit meint es in der Nichtwirklichkeit?
 - Link: [../?via=tutor#irrealis-zeit](../?via=tutor#irrealis-zeit)
 
 ### Aufgabe irrealis-uebersetzen
@@ -143,7 +143,7 @@ Du kannst jetzt den Konjunktiv bilden und im Hauptsatz übersetzen. Ein Konjunkt
 - Antwortformat: die ganze Antwort auf Deutsch schreiben
 - Wie die App Fehler der Form zählt: Groß- und Kleinschreibung egal, Akzente falsch, Bindestrich falsch, Apostroph falsch, Satzzeichen egal
 - Einträge (Vorgabe → Lösung):
-1. Sī Mārcus hīc esset, cīvēs gaudērent. → Wenn Marcus hier wäre, würden sich die Bürger freuen. (auch richtig: Wenn Marcus hier wäre, freuten sich die Bürger.; Wäre Marcus hier, würden sich die Bürger freuen.; Wäre Marcus hier, freuten sich die Bürger.; Die Bürger würden sich freuen, wenn Marcus hier wäre.; Die Bürger freuten sich, wenn Marcus hier wäre.)
+1. Sī Mārcus hīc esset, cīvēs gaudērent. → Wenn Marcus hier wäre, würden sich die Bürger freuen. (auch richtig: Wenn Marcus hier wäre, würden die Bürger sich freuen.; Wenn Marcus hier wäre, freuten sich die Bürger.; Wäre Marcus hier, würden sich die Bürger freuen.; Wäre Marcus hier, würden die Bürger sich freuen.; Wäre Marcus hier, freuten sich die Bürger.; Die Bürger würden sich freuen, wenn Marcus hier wäre.; Die Bürger freuten sich, wenn Marcus hier wäre.)
      - Wenn Marcus hier war, freuten sich die Bürger.: Der Konjunktiv Imperfekt meint in der Nichtwirklichkeit (Irrealis) die Gegenwart. Welche deutschen Formen passen?
      - Wenn Marcus hier ist, freuen sich die Bürger.: Das ist eine offene Bedingung (Realis). Was zeigt der Konjunktiv über die Bedingung?
 2. Nisi Līvia nūntiāvisset, cīvēs nihil audīvissent. → Wenn Livia es nicht gemeldet hätte, hätten die Bürger nichts gehört. (auch richtig: Wenn Livia das nicht gemeldet hätte, hätten die Bürger nichts gehört.; Wenn Livia nicht gemeldet hätte, hätten die Bürger nichts gehört.; Hätte Livia es nicht gemeldet, hätten die Bürger nichts gehört.; Hätte Livia das nicht gemeldet, hätten die Bürger nichts gehört.; Hätte Livia nicht gemeldet, hätten die Bürger nichts gehört.; Die Bürger hätten nichts gehört, wenn Livia es nicht gemeldet hätte.; Die Bürger hätten nichts gehört, wenn Livia das nicht gemeldet hätte.)

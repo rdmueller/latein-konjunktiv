@@ -138,7 +138,7 @@ Als Nächstes: die Richtung Möglichkeit. Livia ist sich nicht sicher und fragt,
 1. Utinam nē discēdās! → Hoffentlich gehst du nicht weg! (auch richtig: Geh hoffentlich nicht weg!; Mögest du nicht weggehen!)
      - Wenn du doch nicht weggingst!: So klingt ein unerfüllbarer Wunsch. Welches Tempus hat discēdās?
      - Geh nicht weg!: Das ist ein Befehl. Was zeigt utinam?
-2. Utinam nē amīcus discessisset! → Wenn der Freund doch nicht weggegangen wäre! (auch richtig: Wenn doch der Freund nicht weggegangen wäre!; Wenn der Freund nur nicht weggegangen wäre!; Wenn der Freund bloß nicht weggegangen wäre!; Wäre der Freund doch nicht weggegangen!; Wäre der Freund nur nicht weggegangen!)
+2. Utinam nē amīcus discessisset! → Wenn der Freund doch nicht weggegangen wäre! (auch richtig: Wenn doch der Freund nicht weggegangen wäre!; Wenn der Freund nur nicht weggegangen wäre!; Wenn der Freund bloß nicht weggegangen wäre!; Wenn der Freund doch bloß nicht weggegangen wäre!; Wäre der Freund doch nicht weggegangen!; Wäre doch der Freund nicht weggegangen!; Wäre der Freund nur nicht weggegangen!; Wäre der Freund bloß nicht weggegangen!)
      - Hoffentlich ist der Freund nicht weggegangen!: So klingt ein erfüllbarer Wunsch. Welches Tempus hat discessisset?
      - Wenn der Freund doch nicht wegginge!: Das meint jetzt. Welche Zeit meint der Konjunktiv Plusquamperfekt?
 - So hilfst du: Die App prüft Wort für Wort gegen die Lösungen oben und nennt Fehler der Form (zum Beispiel Akzente) mit den Wörtern des Kindes. Sag nicht die Lösung vor: Frag nach der Regel (Endung, Geschlecht, Zeitform) oder nach einem ähnlichen Satz der Seite. Hält die App eine Fassung des Kindes für falsch, die du für richtig hältst, sag es dem Kind: Die App kennt nur die Fassungen oben.

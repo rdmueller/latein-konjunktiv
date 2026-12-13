@@ -55,7 +55,7 @@ Nach dieser Seite kannst du vorsichtige Aussagen und Fragen nach dem, was man tu
 In der Richtung **Möglichkeit** stellt der Sprecher etwas als möglich hin, nicht als sicher. Dazu gehören
 zwei Formen.
 
-Bild: Der Konjunktiv-Kompass: Wille und Wunsch sind grün, Möglichkeit ist grün und neu: vorsichtige Aussage (Potentialis), Überlegungsfrage (Deliberativ); Konjunktiv Präsens oder Perfekt; „… könnte, dürfte“, „Was soll ich tun?“. Nichtwirklichkeit ist noch grau. Bildunterschrift: Die neue Richtung Möglichkeit mit ihren zwei Formen.
+Bild: Der Konjunktiv-Kompass: Wille und Wunsch sind grün, Möglichkeit ist grün und neu: vorsichtige Aussage (Potentialis), Überlegungsfrage (Deliberativ); Potentialis mit Konjunktiv Präsens oder Perfekt, Deliberativ mit Konjunktiv Präsens. Nichtwirklichkeit ist noch grau. Bildunterschrift: Die neue Richtung Möglichkeit mit ihren zwei Formen.
 
 Zwei Formen der Richtung Möglichkeit:
 - Form | Was sie zeigt und deutsches Muster

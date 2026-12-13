@@ -149,7 +149,7 @@ Als Nächstes: die Richtung Wunsch. Livia bekommt Zettel mit utinam.
 2. Puer maneat! → Der Junge soll bleiben! (auch richtig: Der Junge möge bleiben!; Möge der Junge bleiben!)
      - Der Junge bleibt!: Das ist eine Meldung. Was drückt der Konjunktiv in der 3. Person aus?
      - Der Junge würde bleiben!: Der lateinische Konjunktiv ist hier kein „würde“. Welches Muster hat die Aufforderung an andere (Jussiv)?
-3. Nē timeāmus! → Lasst uns keine Angst haben! (auch richtig: Lasst uns uns nicht fürchten!; Lasst uns nicht fürchten!; Fürchten wir uns nicht!; Haben wir keine Angst!; Wir wollen keine Angst haben!; Wir wollen uns nicht fürchten!)
+3. Nē timeāmus! → Lasst uns keine Angst haben! (auch richtig: Lasst uns uns nicht fürchten!; Lasst uns nicht ängstlich sein!; Fürchten wir uns nicht!; Haben wir keine Angst!; Wir wollen keine Angst haben!; Wir wollen uns nicht fürchten!)
      - Wir haben keine Angst!: Das ist eine Meldung. Was drückt die 1. Person Plural im Konjunktiv aus?
 - So hilfst du: Die App prüft Wort für Wort gegen die Lösungen oben und nennt Fehler der Form (zum Beispiel Akzente) mit den Wörtern des Kindes. Sag nicht die Lösung vor: Frag nach der Regel (Endung, Geschlecht, Zeitform) oder nach einem ähnlichen Satz der Seite. Hält die App eine Fassung des Kindes für falsch, die du für richtig hältst, sag es dem Kind: Die App kennt nur die Fassungen oben.
 - Link: [../?via=tutor#wille-uebersetzen](../?via=tutor#wille-uebersetzen)

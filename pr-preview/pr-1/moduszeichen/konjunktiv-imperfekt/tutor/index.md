@@ -120,7 +120,7 @@ Als Nächstes: der Konjunktiv Perfekt. Dort kommt das Moduszeichen an den Perfek
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ vīderat – vīderat ist Indikativ Plusquamperfekt: Perfektstamm vīd‑ und Tempuszeichen ‑erā‑.
   - ✗ vidēre – vidēre ist der Infinitiv: Es fehlt eine Endung.
-  - ✗ vīderit – vīderit ist Futur II: Es baut auf dem Perfektstamm vīd‑ auf.
+  - ✗ vīderit – vīderit ist Futur II oder Konjunktiv Perfekt: Es baut auf dem Perfektstamm vīd‑ auf.
   - ✓ vidēret – Infinitiv vidēre + Endung ‑t: Konjunktiv Imperfekt.
 - Lösung: vidēret
 - Erklärung: Nur vidēret ist aus dem Infinitiv Präsens und einer Endung gebaut.
