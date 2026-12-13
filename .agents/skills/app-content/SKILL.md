@@ -179,7 +179,10 @@ laetus · fēlīx · nēmō · hīc · Mārcus · Līvia.
    (`competencies: [<id>]`), sections as in „Content structure“.
 3. Figures: new Kompass/Baukasten states via the scripts and data files; Consecutio-Tabelle from
    `scripts/data/consecutio.yaml` (two tables of 2 columns: after Haupttempus / after Nebentempus).
-4. Exercises from the patterns above; check lemma lengths; `npx --no -- lernapps check`; commit.
+4. Exercises from the patterns above; check lemma lengths.
+5. 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt (today:
+   two per learning page, steps of three; only exercises solvable without the page's word list and glosses, rule 96).
+6. `node scripts/baukasten.ts`, `node scripts/kompass.ts`, `npx vp build`, `npx --no -- lernapps check`; commit.
 
 ## Rules learned from mistakes
 
