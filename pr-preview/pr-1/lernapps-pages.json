@@ -1,0 +1,81 @@
+{
+  "format": 1,
+  "subject": "latein",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "moduszeichen/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "latein/passiv-praesensstamm",
+        "latein/passiv-perfektstamm",
+        "latein/infinitiv-praesens",
+        "latein/infinitiv-perfekt"
+      ]
+    },
+    {
+      "path": "moduszeichen/konjunktiv-praesens/",
+      "title": "Konjunktiv Präsens",
+      "competencies": [
+        "konjunktiv-praesens"
+      ]
+    },
+    {
+      "path": "moduszeichen/konjunktiv-imperfekt/",
+      "title": "Konjunktiv Imperfekt",
+      "competencies": [
+        "konjunktiv-imperfekt"
+      ]
+    },
+    {
+      "path": "moduszeichen/konjunktiv-perfekt/",
+      "title": "Konjunktiv Perfekt",
+      "competencies": [
+        "konjunktiv-perfekt"
+      ]
+    },
+    {
+      "path": "moduszeichen/konjunktiv-plusquamperfekt/",
+      "title": "Konjunktiv Plusquamperfekt",
+      "competencies": [
+        "konjunktiv-plusquamperfekt"
+      ]
+    },
+    {
+      "path": "kompass/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "latein/satzarten",
+        "latein/konditionalsaetze"
+      ]
+    },
+    {
+      "path": "kompass/aufforderung-im-konjunktiv/",
+      "title": "Aufforderungen und Verbote",
+      "competencies": [
+        "aufforderung-im-konjunktiv"
+      ]
+    },
+    {
+      "path": "kompass/wunschsaetze/",
+      "title": "Wünsche mit utinam",
+      "competencies": [
+        "wunschsaetze"
+      ]
+    },
+    {
+      "path": "kompass/potentialis-und-deliberativ/",
+      "title": "Vermuten und überlegen",
+      "competencies": [
+        "potentialis-und-deliberativ"
+      ]
+    },
+    {
+      "path": "kompass/irrealis/",
+      "title": "Wenn es so wäre",
+      "competencies": [
+        "irrealis"
+      ]
+    }
+  ]
+}
