@@ -43,6 +43,7 @@ einem späteren Inkrement – im Gliedsatz richtig ins Deutsche.
   zusätzlich in de.wikipedia (Potentialis, Irrealis, Optativ, Hortativ) und en.wikipedia Latin syntax belegt.
 - Nur Deutsch (Reflexionssprache), lateinische Beispiele mit Makrons.
 - Keine Audiodateien: für Latein gibt es keine Stimme (guess).
+- Kein `scope`: die App hat keine `open-task` und folgt keinem Material des Creators (structure.md, „scope“).
 
 ## Notes
 
@@ -170,6 +171,17 @@ Passivendungen und PPP (#535), Satzarten und Bedingungssätze (#532), deutscher 
   nicht; nur ‑ūrus sim/essem in Kap. 4), Gliedsätze im Indikativ (#532), AcI (#534), Passivformen an sich (#535) –
   verlinken statt erklären; keine Audio-Dateien (keine Stimme für Latein).
 - Sprachen: Deutsch; lateinische Beispiele mit Makrons, Schreibaufgaben ohne Makronpflicht (`accents: ok`).
+
+- Nachrecherche (2026-12-13, Rohtext gelesen, CC BY-SA 4.0): de.wikipedia **Optativ** (Abschnitt Latein: Präs./Perf.
+  erfüllbar, Impf./Plqpf. unerfüllbar; utinam kann/muss), **Adhortativ** (Cantēmus! Eāmus!; 1. Pl.), **Jussiv**
+  (Adiuvet „Er soll helfen“), **Prohibitiv** (nē + Konj. Perf., nōlī + Inf.), **Potentialis** (Gegenwart: Konj.
+  Präs./Perf., dīxerit „man könnte sagen“), **Deliberativ** (Quid faciam? Konj. Präs.), **Irrealis** (nur dt. Analogie);
+  en.wikipedia **Latin syntax** „The subjunctive mood“ (Potentialis Verneinung nōn; Optativ Verneinung nē; Irrealis
+  der Vergangenheit mit Plqpf.; nē nach Verben des Fürchtens ohne „nicht“).
+- **Nicht belegt → kommt nicht hinein (Creator-Regel):** Potentialis der Vergangenheit mit Konj. Impf. („man hätte
+  … können“), Deliberativ der Vergangenheit, Irrealis der Gegenwart mit lateinischem Beispiel (nur dt. Analogie +
+  gemischtes en-Beispiel; Kap.-2-Seite stützt sich auf Karte + Analogie, Creator wird gefragt), timeō ut/nē nōn
+  (Kap. 3, später nachrecherchieren). Meldung an den Creator.
 
 ### Wie Lernende üben (Muster aus lernapps-exercise-patterns, Fremdsprachen)
 
@@ -355,10 +367,10 @@ Stellenangabe und Textausgabe, Übersetzung eigen.
       `npx --no -- lernapps create --archetype explainer`.
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [ ] Baukasten aus latein-passiv übernehmen (steine.yaml mit grünem Stein modus, scripts/baukasten.ts, Baukasten.vue mit Test), Kompass-Script und kompass.yaml anlegen; Musterseite moduszeichen/konjunktiv-praesens mit Wiederholungsseite moduszeichen/das-brauchst-du bauen – zeigt Einstieg, Baukasten-Bild Indikativ über Konjunktiv, Fallen, Wörter, mind. 4 Übungen
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->

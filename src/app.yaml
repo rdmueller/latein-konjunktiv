@@ -1,10 +1,22 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
+# A unit app across the strands of Latin (the map says explainerFocus: competency): each page names its competencies.
+subject: latein
+title: "Der Konjunktiv: Formen und Gebrauch"
+intro: |
+  Livia ist 16 Jahre alt und lebt in einer römischen Stadt (sie ist eine erfundene Figur). Sie schreibt die
+  Neuigkeiten des Tages auf eine Tafel am Forum. Bisher standen dort Tatsachen: Wer hat was getan, was ist geschehen?
+  Jetzt bringen ihr die Leute auch Wünsche, Forderungen und Vermutungen. Für so etwas hat das Lateinische eine eigene
+  Aussageweise: den **Konjunktiv**.
+
+  Du baust seine Formen im Konjugationsbaukasten, den du schon kennst, jetzt mit einem neuen grünen Stein. Danach
+  lernst du, was ein Konjunktiv im Satz bedeutet und wie du ihn ins Deutsche übersetzt.
 languages: [de]
-chapters: [thema]
+chapters: [moduszeichen]
+sources:
+  - title: "Lernlandkarte Latein (lernapps.net)"
+    url: "https://github.com/lernapps/apps/blob/main/map/latein.yaml"
+  - title: "Lateinische Grammatik (Wikipedia)"
+    url: "https://de.wikipedia.org/wiki/Lateinische_Grammatik"
+  - title: "Latin conjugation (Wikipedia, englisch)"
+    url: "https://en.wikipedia.org/wiki/Latin_conjugation"

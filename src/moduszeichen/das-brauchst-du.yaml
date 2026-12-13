@@ -1,0 +1,52 @@
+title: Das brauchst du hier
+description: "Wiederholung vor dem Konjunktiv: Passivendungen, Perfekt Passiv, Infinitiv Präsens und Infinitiv Perfekt."
+recap:
+  - latein/passiv-praesensstamm
+  - latein/passiv-perfektstamm
+  - latein/infinitiv-praesens
+  - latein/infinitiv-perfekt
+blocks:
+  - type: text
+    text: |
+      Der Konjunktiv baut auf Formen auf, die du schon kennst. Kannst du das schon?
+
+      - **Passiv im Präsensstamm:** Ich kann das Passiv im Präsens, Imperfekt und Futur I an den Passivendungen
+        erkennen und bilden.
+      - **Passiv im Perfektstamm:** Ich kann Perfekt, Plusquamperfekt und Futur II Passiv aus PPP und esse bilden
+        und erkennen.
+      - **Infinitiv Präsens Aktiv:** Ich kann den Infinitiv Präsens Aktiv bilden und erkennen.
+      - **Infinitiv Perfekt Aktiv:** Ich kann den Infinitiv Perfekt Aktiv wie vocavisse bilden und erkennen.
+  - type: table
+    caption: Die Passivendungen
+    header: [Person, Passivendung]
+    rows:
+      - [1. Person Singular, "‑r (amor: ich werde geliebt)"]
+      - [2. Person Singular, ‑ris]
+      - [3. Person Singular, ‑tur]
+      - [1. Person Plural, ‑mur]
+      - [2. Person Plural, ‑minī]
+      - [3. Person Plural, ‑ntur]
+  - type: text
+    text: |
+      Im **Perfekt Passiv** stehen zwei Wörter: das PPP und eine Form von esse, zum Beispiel *amātus est* „er ist
+      geliebt worden“. Das PPP richtet sich nach dem Subjekt: *amāta est* „sie ist geliebt worden“.
+  - type: table
+    caption: Die Infinitive im Aktiv
+    header: [Infinitiv, Beispiel]
+    rows:
+      - [Infinitiv Präsens, "amāre „lieben“, tenēre „halten“, dūcere „führen“"]
+      - [Infinitiv Perfekt, "amāvisse „geliebt haben“: Perfektstamm + ‑isse"]
+  - type: self-test
+    question: Welche Form ist Passiv?
+    options:
+      - text: amātur
+        correct: true
+        info: Die Endung ‑tur ist eine Passivendung. amātur heißt „er wird geliebt“.
+      - text: amāvit
+        correct: false
+        info: "amāvit ist Perfekt Aktiv: „er hat geliebt“. ‑it ist eine Personalendung des Perfekts."
+      - text: amāre
+        correct: false
+        info: amāre ist der Infinitiv Präsens Aktiv „lieben“.
+    right: Gut, die Passivendungen sitzen.
+    wrong: "Schau dir die Tabelle der Passivendungen noch einmal an."
