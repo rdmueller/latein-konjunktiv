@@ -20,15 +20,80 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ## Goal
 
-<!-- 1–2 sentences: what learners do, what they learn. -->
+Lernende der Klassen 9/10 (Latein als 2. Fremdsprache, 4./5. Lernjahr) bilden und erkennen den Konjunktiv in allen vier
+Tempora, Aktiv und Passiv, und übersetzen ihn im Hauptsatz (Wille, Wunsch, Möglichkeit, Nichtwirklichkeit) und – in
+einem späteren Inkrement – im Gliedsatz richtig ins Deutsche.
 
 ## Key decisions
 
-<!-- One line each: decision and reason. Archetype first. Your own choice without the creator: mark "(guess)". -->
+- Archetyp `explainer` (vom Orchestrator vor dem Start gesetzt): Lernende brauchen Erklärungen mit wachsenden Bildern
+  (Baukasten, Kompass, Tabelle) vor den Übungen; das ist kein Spiel und kein reiner Fragenkatalog.
+- Einheiten-App `subject: latein` ohne `strand`: Die Bausteine stehen im Strang Formenlehre (Kap. 1) und Satzlehre
+  (Kap. 2–4); die Karte sagt `explainerFocus: competency`.
+- Erste Version = Kapitel 1–2 (8 Seiten + 2 Wiederholungsseiten); Kapitel 3–4 als `increment/gliedsaetze` nach Go.
+- Konjugationsbaukasten aus #531/#535 übernehmen (MIT, gleicher Autor), neuer grüner Stein „Moduszeichen“.
+- Konjunktiv-Kompass als eigenes Bild mit vier Richtungen; jede Seite von Kap. 2 füllt eine Richtung (guess: als
+  Vue-Komponente ohne Eingabe oder als SVG, Entscheidung im Plan).
+- Keine durchgehende Geschichte, keine erfundenen Figuren; Lehrsätze und Sätze frei nach antiken Stoffen,
+  gekennzeichnet (guess: Klasse 9/10, Grammatik-Explainer wie die Schwester-Apps).
+- Nur Deutsch (Reflexionssprache), lateinische Beispiele mit Makrons.
+- Keine Audiodateien: für Latein gibt es keine Stimme (guess).
 
 ## Notes
 
-<!-- Strand or subject, competencies by chapter (ids), didactic approach, scope, sources and licences, open questions. -->
+### Lernlandkarte (map/latein.yaml, gelesen am 2026-12-13, unverändert)
+
+Fach `latein`, `explainerFocus: competency` → Einheiten-App `subject: latein`. Alle 16 Bausteine: Richtstufe 9-10,
+keiner ist bisher von einer App geübt.
+
+| Kap. | id | „Ich kann …“ (Karte) | requires |
+|---|---|---|---|
+| 1 | `konjunktiv-praesens` | … den Konjunktiv Präsens Aktiv und Passiv an seinem Kennzeichen erkennen, zum Beispiel vocet und mittat. | passiv-praesensstamm |
+| 1 | `konjunktiv-imperfekt` | … den Konjunktiv Imperfekt Aktiv und Passiv bilden und erkennen, zum Beispiel vocaret und vocaretur. | infinitiv-praesens, passiv-praesensstamm |
+| 1 | `konjunktiv-perfekt` | … den Konjunktiv Perfekt Aktiv und Passiv bilden und erkennen, zum Beispiel vocaverit und vocatus sit. | passiv-perfektstamm, konjunktiv-praesens |
+| 1 | `konjunktiv-plusquamperfekt` | … den Konjunktiv Plusquamperfekt Aktiv und Passiv bilden und erkennen, zum Beispiel vocavisset und vocatus esset. | infinitiv-perfekt, passiv-perfektstamm |
+| 2 | `aufforderung-im-konjunktiv` | … Aufforderungen und Verbote im Konjunktiv (Hortativ, Jussiv, Prohibitiv) erkennen und übersetzen. | konjunktiv-perfekt, satzarten |
+| 2 | `wunschsaetze` | … erfüllbare und unerfüllbare Wünsche mit utinam (Optativ) erkennen und übersetzen. | konj.-praesens, -imperfekt, -plusquamperfekt |
+| 2 | `potentialis-und-deliberativ` | … den Potentialis („man könnte sagen“) und den Deliberativ („was soll ich tun?“) erkennen und übersetzen. | konjunktiv-perfekt |
+| 2 | `irrealis` | … einen Irrealis der Gegenwart und der Vergangenheit erkennen und mit „würde“ oder „hätte“ übersetzen. | konditionalsaetze, konj.-imperfekt, -plusquamperfekt |
+| 3 | `finalsatz` | … einen Finalsatz mit ut oder ne erkennen und als Absicht („damit“, „um zu“) übersetzen. | konj.-praesens, -imperfekt, hauptsatz-und-nebensatz |
+| 3 | `konsekutivsatz` | … einen Konsekutivsatz mit ut oder ut non an Signalwörtern wie tam oder ita erkennen und als Folge übersetzen. | finalsatz |
+| 3 | `abhaengige-begehrsaetze` | … einen ut- oder ne-Satz nach Verben des Bittens, Forderns und Fürchtens erkennen und übersetzen. | finalsatz |
+| 3 | `konjunktiv-im-relativsatz` | … einen Relativsatz mit Konjunktiv erkennen und seine Sinnrichtung bestimmen, zum Beispiel final oder kausal. | relativsatz, finalsatz |
+| 4 | `cum-mit-konjunktiv` | … einen cum-Satz mit Konjunktiv als temporal, kausal oder konzessiv deuten und passend übersetzen. | konj.-imperfekt, -plusquamperfekt, adverbialsaetze-indikativ |
+| 4 | `indirekter-fragesatz` | … einen indirekten Fragesatz mit Konjunktiv erkennen und im Deutschen meist mit dem Indikativ übersetzen. | interrogativpronomen, konj.-perfekt, -imperfekt, -plusquamperfekt |
+| 4 | `consecutio-temporum` | … mit der Zeitenfolge (consecutio temporum) bestimmen, ob ein konjunktivischer Nebensatz gleichzeitig oder vorzeitig ist. | indirekter-fragesatz, cum-mit-konjunktiv |
+| 4 | `oratio-obliqua` | … eine indirekte Rede (oratio obliqua) mit AcI und Konjunktiv erkennen und in direkte Rede zurückverwandeln. | aci-vorzeitig, consecutio-temporum, reflexiv-im-aci |
+
+Die Reihenfolge im Issue folgt `requires`; kein Neuschnitt nötig. Auffällig für Kap. 3: Das „Ich kann“ von
+`abhaengige-begehrsaetze` nennt auch Verben des Fürchtens (timeō nē = „dass“, nē nōn/ut = „dass nicht“); der Auftrag
+nennt nur Bitten/Fordern. Kap. 3 nimmt die Verben des Fürchtens deshalb mit auf.
+
+### Wie Lernende üben (Muster aus lernapps-exercise-patterns, Fremdsprachen)
+
+- **Formen erkennen** (Kap. 1): Form bestimmen – `single-choice`/`multiple-choice` mit Formen derselben Art
+  (laudēs/monēs/regēs), `matching` Form ↔ Bestimmung, `true-false` mit `hint` zu den Verwechslungsfallen.
+- **Formen bilden** (Kap. 1): `language-task` mode `write` mit `cue` („laudāre · 3. Sg. · Konj. Impf. Passiv“) und
+  mode `table` (Formenreihe mit Lücken); Indikativ ↔ Konjunktiv umbauen als `write` mit Ausgangsform als `cue`.
+  Immer `accents: ok`, `mistakes` ohne Makron.
+- **Bausteine zerlegen**: Konjugationsbaukasten als Bild (Komponente aus #531/#535, grüner Stein neu); ggf.
+  Baukasten-Übung (Steine in Reihenfolge) als `ordering`.
+- **Gebrauch bestimmen** (Kap. 2): Satz → Kompass-Richtung (`single-choice`, `matching`), Tempus → erfüllbar/unerfüllbar,
+  Gegenwart/Vergangenheit (`single-choice`).
+- **Übersetzen** (Kap. 2): `language-task` mode `choice` (deutsche Lücke: „Lasst uns …“, „hätte … können“) und mode
+  `write` Latein → Deutsch mit allen gleichwertigen Übersetzungen ausgeschrieben; deutsche Ablenker ungrammatisch
+  oder eindeutig falsch.
+- Jede Seite: Einstiegsaufgabe → Erklärung mit wachsendem Bild → `vocabulary`-Block → ≥ 4 Übungen leicht → schwer,
+  wechselnde Mischung.
+
+### Wiederholungsseiten (`recap`)
+
+- Kap. 1 „Das brauchst du hier“: `latein/passiv-praesensstamm`, `latein/passiv-perfektstamm` (#535),
+  `latein/infinitiv-praesens`, `latein/infinitiv-perfekt`.
+- Kap. 2 „Das brauchst du hier“: `latein/satzarten`, `latein/konditionalsaetze` (#532).
+- Kap. 3 (später): `latein/hauptsatz-und-nebensatz`, `latein/relativsatz`.
+- Kap. 4 (später): `latein/adverbialsaetze-indikativ`, `latein/interrogativpronomen`, `latein/aci-vorzeitig`,
+  `latein/reflexiv-im-aci`.
 
 ## Explore
 
@@ -39,21 +104,21 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Tasks
 
-- [ ] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
+- [x] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
       was not started with `init`), and `git branch --show-current` prints `work` (else `git switch -c work`).
-- [ ] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live,
+- [x] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live,
       and that you do the technical part (GitHub) at the end.
-- [ ] Interview: ask the topics "Goal" and "Learners" of "Answers".
-- [ ] Load skill `lernapps-map-assignment` and do what it says: the map's competencies under "Notes", or its
+- [x] Interview: ask the topics "Goal" and "Learners" of "Answers".
+- [x] Load skill `lernapps-map-assignment` and do what it says: the map's competencies under "Notes", or its
       assignment. A subject without a map: skip this task and say so.
-- [ ] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
+- [x] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
       will practise what the goal names.
-- [ ] Choose the archetype as skill `lernapps-app` says. Write it and its reason under "Key decisions".
-- [ ] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
+- [x] Choose the archetype as skill `lernapps-app` says. Write it and its reason under "Key decisions".
+- [x] (skipped: Archetyp vom Orchestrator vor dem Start gesetzt) Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
       skills and adds the archetype's tasks to this plan.
-- [ ] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
+- [x] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
       archetype" under the topic "Look and feel" of "Answers".
-- [ ] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
+- [x] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
 - [ ] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
@@ -70,19 +135,28 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Answers
 
-<!-- The interview: per topic the creator's answer, in their words. Keep the topics. -->
-
-- Goal: what learners do in the app, what they learn.
-- Learners: subject, school year, prior knowledge.
-- Model and focus: an app of the catalog (https://lernapps.net/apps/llms.txt) as model; what matters most (exercises,
-  visualisations, game feel).
-- Hurdles: misconceptions and mistakes of the learners; the creator's examples and experiments.
-- Content: who writes it (creator, you, from sources); own material (worksheets, tests).
-- Amount: how much content in the first version; what comes later.
-- Languages: German only, or German and English. Never English only.
-- Look and feel: calm like a worksheet, or like a game (colours, praise, effects); dark mode.
-- Terms: the creator's words for the main things in the app, used everywhere.
-- Finding the app: what teachers and parents would search for.
+- Goal: „Ich weiß, dass der Konjunktiv eine Handlung als gewollt, gewünscht, möglich oder nicht wirklich zeigt oder
+  von einer Subjunktion verlangt wird. Ich kann ihn bilden, erkennen und im Haupt- und Gliedsatz richtig übersetzen.“
+- Learners: „Lernende: Klasse 9/10.“ „Latein ist die 2. Fremdsprache; 9-10 = 4. und 5. Lernjahr. Reflexionssprache
+  Deutsch.“ Vorwissen: Konjugation (#531), Passiv (#535), Gliedsätze im Indikativ (#532), AcI (#534).
+- Model and focus: „Der Konjugationsbaukasten von #531 (mit der Passiv-Erweiterung von #535) bekommt einen neuen grünen
+  Stein, das Moduszeichen … Ein Konjunktiv-Kompass mit vier Richtungen … Eine Consecutio-Tabelle für Gliedsätze, die
+  Kapitel für Kapitel wächst. Jede Übersetzung wird am Deutschen geprüft.“
+- Hurdles: „Verwechslungsfallen ausdrücklich zeigen, nie ‚-e- heißt immer Konjunktiv‘: regam, audiam, capiam (1. Sg.)
+  sind Futur I und Konj. Präs.; regēs (Futur) ↔ regās (Konj.); monēs ↔ laudēs; Konj. Perf. und Futur II
+  unterscheiden sich nur in der 1. Sg.“ „Konjunktiv im Gliedsatz meist mit deutschem Indikativ … Konjunktiv ≠
+  deutscher Konjunktiv.“
+- Content: „Texte: eigene Lehrsätze oder frei nach antiken Stoffen (gekennzeichnet); Caesar-Stellen im Original sind
+  gemeinfrei, Übersetzungen eigene. Wortschatz der Schwester-Apps, sonst Glosse.“ Inhalt schreibt der Builder.
+- Amount: „Erste Version = Kapitel 1–2. Kapitel 3–4 als increment/gliedsaetze, erst nach meinem Go.“ „4 Kapitel · 16
+  Bausteine.“
+- Languages: „Reflexionssprache Deutsch.“ (Deutsch, lateinische Beispiele.)
+- Look and feel: fixed by the archetype.
+- Terms: „Begriffe der Schwester-Apps übernehmen … Konjugationsbaukasten von #531: Stein, Stamm, Perfektstamm,
+  Bindevokal, Tempuszeichen, Personalendung; #535: eigene Form für die Passiv-Endung, PPP.“ Neu: „Moduszeichen“,
+  „Konjunktiv-Kompass“ (Wille, Wunsch, Möglichkeit, Nichtwirklichkeit), „Consecutio-Tabelle“.
+- Finding the app: (guess) Konjunktiv Latein, Moduszeichen, Hortativ, Optativ, Potentialis, Irrealis, Finalsatz,
+  cum mit Konjunktiv, consecutio temporum, oratio obliqua.
 
 ## Plan
 
