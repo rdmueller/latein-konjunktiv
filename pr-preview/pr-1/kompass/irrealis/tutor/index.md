@@ -72,8 +72,8 @@ Offene Bedingung und Nichtwirklichkeit:
 **Merke: Merke: Eine Stufe zurück**
 
 Wie im Wunsch rückt das Tempus eine Stufe zurück: Der Konjunktiv **Imperfekt** meint die **Gegenwart**,
-der Konjunktiv **Plusquamperfekt** die **Vergangenheit**. Übersetze das Imperfekt nie mit
-„war“: *adesset* heißt „wäre da“ – jetzt. Im Deutschen hilft der Konjunktiv II: „wäre, hätte, würde“.
+der Konjunktiv **Plusquamperfekt** die **Vergangenheit**. Im Irrealis übersetzt du den
+Konjunktiv Imperfekt nicht mit „war“: *adesset* heißt „wäre da“ – jetzt. Im Deutschen hilft der Konjunktiv II: „wäre, hätte, würde“.
 *nisi* heißt auch hier „wenn nicht“.
 
 ### Wörter für die Übungen
@@ -113,8 +113,8 @@ Du kannst jetzt den Konjunktiv bilden und im Hauptsatz übersetzen. Ein Konjunkt
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Marcus ist vielleicht da. – Offen lässt das der erste Satz, die offene Bedingung (Realis) im Indikativ.
-  - ✓ Marcus ist nicht da. – adesset ist Konjunktiv Imperfekt: Die Bedingung ist nicht erfüllt. Marcus ist nicht da, seine Freunde freuen sich nicht.
-  - ✗ Marcus war früher einmal da. – Der Konjunktiv Imperfekt meint hier nicht die Vergangenheit, sondern jetzt.
+  - ✓ Marcus ist nicht da. – adesset ist Konjunktiv Imperfekt: Die Bedingung ist nicht erfüllt. Marcus ist nicht da, seine Freunde freuen sich darum nicht.
+  - ✗ Marcus war früher einmal da. – In der Nichtwirklichkeit (Irrealis) meint der Konjunktiv Imperfekt jetzt. Von früher spricht er hier nicht.
 - Lösung: Marcus ist nicht da.
 - Erklärung: Der zweite Satz spricht von etwas, das nicht wirklich ist. Wie man das übersetzt, zeigt der Kompass.
 - Link: [../?via=tutor#irrealis-einstieg](../?via=tutor#irrealis-einstieg)
