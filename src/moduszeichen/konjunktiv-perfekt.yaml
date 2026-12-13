@@ -33,12 +33,12 @@ blocks:
     blocks:
       - type: text
         text: |
-          Im **Konjunktiv Perfekt Aktiv** steht das Moduszeichen ‑eri‑ zwischen Perfektstamm und Endung. Im
+          Im **Konjunktiv Perfekt Aktiv** steht das Moduszeichen ‑erī‑ zwischen Perfektstamm und Endung. Im
           **Passiv** steht das PPP mit dem Konjunktiv Präsens von esse: *sim, sīs, sit …* statt *sum, es, est …*
       - type: figure
         image: images/baukasten-konjunktiv-perfekt.svg
         alt: "Vier Paare aus Steinen, oben Indikativ, unten Konjunktiv Perfekt: laudāv|it und laudāv|eri|t, rēx|it und rēx|eri|t, fu|it und fu|eri|t, laudātus est und laudātus sit."
-        caption: "Vergleiche oben und unten: Im Aktiv kommt ein grüner Stein an den Perfektstamm, im Passiv wird est zu sit. Die deutsche Zeile zeigt nur eine von mehreren Bedeutungen."
+        caption: "Vergleiche oben und unten: Im Aktiv kommt ein grüner Stein an den Perfektstamm, im Passiv wird est zu sit. Was ein Konjunktiv bedeutet, hängt vom Satz ab: Das lernst du in Kapitel 2."
         source: eigene Zeichnung
         author: Ralf D. Müller
         licence: CC-BY-4.0

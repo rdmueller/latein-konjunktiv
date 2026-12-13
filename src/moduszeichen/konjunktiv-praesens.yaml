@@ -33,13 +33,13 @@ blocks:
     blocks:
       - type: text
         text: |
-          Indikativ und Konjunktiv sind zwei **Modi** (Einzahl: Modus), also Aussageweisen des Verbs. Der
-          **Indikativ** stellt etwas als Tatsache hin. Der **Konjunktiv** zeigt eine Handlung als gewollt, gewünscht,
+          Indikativ und Konjunktiv sind zwei **Aussageweisen (Modi**, Einzahl: Modus) des Verbs. Die
+          **Wirklichkeitsform (Indikativ)** stellt etwas als Tatsache hin. Die **Möglichkeitsform (Konjunktiv)** zeigt eine Handlung als gewollt, gewünscht,
           möglich oder nicht wirklich. Was er im Satz bedeutet, lernst du im nächsten Kapitel.
       - type: figure
         image: images/baukasten-konjunktiv-praesens.svg
         alt: "Sieben Formen aus Steinen, links Indikativ, rechts Konjunktiv: lauda|t wird laud|e|t, mone|t wird mone|a|t, reg|i|t wird reg|a|t, audi|t wird audi|a|t, capi|t wird capi|a|t, laud|ō wird laud|e|m, laudā|tur wird laud|ē|tur. Im Konjunktiv steht ein grüner Stein vor der Endung."
-        caption: "Vergleiche links und rechts: Was kommt dazu, was fällt weg? Die deutsche Zeile zeigt nur eine von mehreren Bedeutungen."
+        caption: "Vergleiche links und rechts: Was kommt dazu, was fällt weg? Was ein Konjunktiv bedeutet, hängt vom Satz ab: Das lernst du in Kapitel 2."
         source: eigene Zeichnung
         author: Ralf D. Müller
         licence: CC-BY-4.0

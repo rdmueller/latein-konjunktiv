@@ -1,5 +1,5 @@
 title: Aufforderungen und Verbote
-description: "Hortativ, Jussiv und Prohibitiv erkennen und übersetzen: die Richtung Wille im Konjunktiv-Kompass."
+description: "Aufforderungen und Verbote (Hortativ, Jussiv, Prohibitiv) erkennen und übersetzen: die Richtung Wille im Konjunktiv-Kompass."
 competencies: [aufforderung-im-konjunktiv]
 blocks:
   - type: section
@@ -38,30 +38,32 @@ blocks:
           **Wille**: Jemand fordert etwas oder verbietet etwas.
       - type: figure
         image: images/kompass-wille.svg
-        alt: "Der Konjunktiv-Kompass mit vier Richtungen: Wille oben, Wunsch rechts, Möglichkeit unten, Nichtwirklichkeit links. Nur Wille ist grün und neu: Hortativ, Jussiv, Prohibitiv; Konjunktiv Präsens, Verbot mit nē und Konjunktiv Perfekt; „Lasst uns …!“, „Er soll …“, „Tu das nicht!“."
-        caption: "Grün ist, was du schon kennst. Die drei anderen Richtungen füllst du auf den nächsten Seiten."
+        alt: "Der Konjunktiv-Kompass mit vier Richtungen: Wille oben, Wunsch rechts, Möglichkeit unten, Nichtwirklichkeit links. Nur Wille ist grün und neu: Aufforderung an uns (Hortativ), Aufforderung an andere (Jussiv), Verbot (Prohibitiv) mit nē und Konjunktiv Perfekt."
+        caption: "Grün mit „neu“: die Richtung dieser Seite. Die drei grauen Richtungen füllst du auf den nächsten Seiten."
         source: eigene Zeichnung
         author: Ralf D. Müller
         licence: CC-BY-4.0
       - type: table
-        caption: Die Richtung Wille hat drei Fachwörter.
-        header: [Fachwort, Person und deutsches Muster]
+        caption: Die Richtung Wille hat drei Formen
+        header: [Form, Person und deutsches Muster]
         rows:
-          - [Hortativ (auch Adhortativ), "1. Person Plural, Konj. Präsens: *Eāmus!* „Lasst uns gehen!“"]
-          - [Jussiv, "3. Person, Konj. Präsens: *Puer veniat!* „Der Junge soll kommen!“"]
-          - [Prohibitiv, "2. Person, nē + Konj. Perfekt: *Nē discesseris!* „Geh nicht weg!“"]
+          - [Aufforderung an uns (Hortativ), "1. Person Plural, Konj. Präsens: *Cantēmus!* „Lasst uns singen!“"]
+          - [Aufforderung an andere (Jussiv), "3. Person, Konj. Präsens: *Puer veniat!* „Der Junge soll kommen!“"]
+          - [Verbot (Prohibitiv), "2. Person, nē + Konj. Perfekt: *Nē discesseris!* „Geh nicht weg!“"]
       - type: text
         text: |
-          Verneint wird mit *nē*: *Nē dormiāmus!* „Lasst uns nicht schlafen!“ Ein Verbot kannst du auch mit *nōlī*
-          (Plural *nōlīte*) und dem Infinitiv bilden: *Nōlī discēdere!* „Geh nicht weg!“
+          Verneint wird mit *nē*: *Nē dormiāmus!* „Lasst uns nicht schlafen!“
+
+          Ein Verbot geht auch anders: *nōlī* (Plural *nōlīte*) mit dem Infinitiv: *Nōlī discēdere!* „Geh nicht
+          weg!“ Statt Hortativ liest du in manchen Büchern auch Adhortativ.
       - type: note
         title: "Merke: Kein „würde“"
         blocks:
           - type: text
             text: |
               - Der lateinische Konjunktiv ist nicht der deutsche: *Eāmus!* heißt nicht „Wir würden gehen“.
-              - Im Prohibitiv steht der Konjunktiv **Perfekt**, aber er meint ein Verbot für jetzt.
-              - Bei Deponentien sieht der Hortativ passiv aus: *sequāmur* „Lasst uns folgen!“ (siehe
+              - Im Verbot (Prohibitiv) steht der Konjunktiv **Perfekt**, aber er meint ein Verbot für jetzt.
+              - Bei Deponentien sieht die Aufforderung an uns (Hortativ) passiv aus: *sequāmur* „Lasst uns folgen!“ (siehe
                 [Verkleidete Verben](https://rdmueller.github.io/latein-passiv/verkleidet/deponentien/)).
   - type: section
     id: woerter
@@ -85,14 +87,14 @@ blocks:
     blocks:
       - type: matching
         id: wille-zuordnen
-        text: Ordne jedem Satz sein Fachwort zu.
+        text: Ordne jedem Satz seine Form zu.
         pairs:
-          - { left: Labōrēmus!, right: Hortativ }
-          - { left: Cīvēs taceant!, right: Jussiv }
-          - { left: Nē dēspērāveris!, right: Prohibitiv }
-          - { left: Labōrāte!, right: "Imperativ, kein Konjunktiv" }
+          - { left: Labōrēmus!, right: Aufforderung an uns (Hortativ) }
+          - { left: Cīvēs taceant!, right: Aufforderung an andere (Jussiv) }
+          - { left: Nē dēspērāveris!, right: Verbot (Prohibitiv) }
+          - { left: Labōrāte!, right: "Befehlsform (Imperativ), kein Konjunktiv" }
         hint: "Welche Person? Steht nē mit dem Konjunktiv Perfekt?"
-        explanation: "Hortativ: 1. Person Plural; Jussiv: 3. Person; Prohibitiv: nē + Konj. Perfekt; labōrāte ist ein Imperativ."
+        explanation: "An uns: 1. Person Plural; an andere: 3. Person; Verbot: nē + Konj. Perfekt; labōrāte ist eine Befehlsform."
       - type: single-choice
         id: wille-auswaehlen
         text: "Welcher Satz heißt „Die Bürger sollen arbeiten!“?"
@@ -108,8 +110,8 @@ blocks:
             info: "‑bu‑ ist Futur: „Die Bürger werden arbeiten.“"
           - text: Cīvēs labōrent!
             correct: true
-            info: "3. Person, Konjunktiv Präsens: Jussiv."
-        explanation: "„sollen“ für die 3. Person ist das Muster des Jussivs."
+            info: "3. Person, Konjunktiv Präsens: Aufforderung an andere (Jussiv)."
+        explanation: "„sollen“ ist das Muster der Aufforderung an andere (Jussiv)."
       - type: language-task
         id: wille-uebersetzen
         task: "Übersetze ins Deutsche."
@@ -121,7 +123,7 @@ blocks:
             mistakes:
               - {
                   answer: "Du hast nicht geschwiegen!",
-                  message: "nē + Konj. Perfekt ist ein Verbot für jetzt. Was verbietet der Satz?",
+                  message: "nē + Konj. Perfekt ist ein Verbot (Prohibitiv) für jetzt. Was verbietet der Satz?",
                 }
               - {
                   answer: "Du würdest nicht schweigen!",
@@ -129,7 +131,7 @@ blocks:
                 }
           - source: "Puer maneat!"
             target: "Der Junge soll bleiben!"
-            accepted: ["Der Junge möge bleiben!"]
+            accepted: ["Der Junge möge bleiben!", "Möge der Junge bleiben!"]
             mistakes:
               - {
                   answer: "Der Junge bleibt!",
@@ -137,10 +139,10 @@ blocks:
                 }
               - {
                   answer: "Der Junge würde bleiben!",
-                  message: "Der lateinische Konjunktiv ist hier kein „würde“. Welches Muster hat der Jussiv?",
+                  message: "Der lateinische Konjunktiv ist hier kein „würde“. Welches Muster hat die Aufforderung an andere (Jussiv)?",
                 }
           - source: "Nē timeāmus!"
-            target: "Lasst uns (nicht ängstlich sein|keine Angst haben|uns nicht fürchten)!"
+            target: "(Lasst uns keine Angst haben|Lasst uns uns nicht fürchten|Fürchten wir uns nicht|Haben wir keine Angst)!"
             accepted: ["Wir wollen keine Angst haben!", "Wir wollen uns nicht fürchten!"]
             mistakes:
               - {
@@ -148,8 +150,21 @@ blocks:
                   message: "Das ist eine Meldung. Was drückt die 1. Person Plural im Konjunktiv aus?",
                 }
       - type: language-task
+        id: wille-noli
+        task: "Übersetze ins Deutsche."
+        languages: { source: la, target: de }
+        form: { case: ok, punctuation: ok }
+        items:
+          - source: "Nōlīte timēre!"
+            target: "(Fürchtet euch nicht|Habt keine Angst)!"
+            mistakes:
+              - {
+                  answer: "Ihr wollt euch nicht fürchten.",
+                  message: "nōlīte mit Infinitiv ist ein Verbot. Was verbietet der Satz?",
+                }
+      - type: language-task
         id: wille-verbot-bilden
-        task: "Mach aus dem Befehl ein Verbot mit nē und dem Konjunktiv Perfekt. Längenzeichen musst du nicht schreiben."
+        task: "Mach aus dem Befehl ein Verbot (Prohibitiv) mit nē und dem Konjunktiv Perfekt. Längenzeichen musst du nicht schreiben."
         languages: { source: de, target: la }
         form: { accents: ok, case: ok, punctuation: ok }
         items:
@@ -158,22 +173,22 @@ blocks:
             mistakes:
               - {
                   answer: "Ne labora!",
-                  message: "nē steht nicht mit dem Imperativ. Welches Tempus braucht der Prohibitiv?",
+                  message: "nē steht nicht mit dem Imperativ. Welches Tempus braucht das Verbot (Prohibitiv)?",
                 }
               - {
                   answer: "Ne labores!",
-                  message: "Das ist der Konjunktiv Präsens. Welches Tempus braucht der Prohibitiv?",
+                  message: "Das ist der Konjunktiv Präsens. Welches Tempus braucht das Verbot (Prohibitiv)?",
                 }
           - cue: "Timē! (Fürchte dich!) → Fürchte dich nicht!"
             target: "Nē timueris!"
             mistakes:
               - {
                   answer: "Ne time!",
-                  message: "nē steht nicht mit dem Imperativ. Welches Tempus braucht der Prohibitiv?",
+                  message: "nē steht nicht mit dem Imperativ. Welches Tempus braucht das Verbot (Prohibitiv)?",
                 }
               - {
                   answer: "Ne timeas!",
-                  message: "Das ist der Konjunktiv Präsens. Welches Tempus braucht der Prohibitiv?",
+                  message: "Das ist der Konjunktiv Präsens. Welches Tempus braucht das Verbot (Prohibitiv)?",
                 }
       - type: text
         text: "Als Nächstes: die Richtung Wunsch. Livia bekommt Zettel mit utinam."

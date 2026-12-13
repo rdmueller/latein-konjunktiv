@@ -109,21 +109,21 @@ const figures: Record<string, () => string> = {
     kompass(
       ["wille"],
       "wille",
-      "Konjunktiv-Kompass mit vier Richtungen; gelernt ist die Richtung Wille: Hortativ, Jussiv, Prohibitiv.",
+      "Konjunktiv-Kompass mit vier Richtungen; gelernt ist die Richtung Wille: Aufforderung an uns (Hortativ), an andere (Jussiv), Verbot (Prohibitiv).",
     ),
   "kompass-wunsch": () =>
-    kompass(["wille", "wunsch"], "wunsch", "Konjunktiv-Kompass; gelernt sind Wille und, neu, Wunsch: Optativ."),
+    kompass(["wille", "wunsch"], "wunsch", "Konjunktiv-Kompass; gelernt sind Wille und, neu, Wunsch (Optativ)."),
   "kompass-moeglichkeit": () =>
     kompass(
       ["wille", "wunsch", "moeglichkeit"],
       "moeglichkeit",
-      "Konjunktiv-Kompass; gelernt sind Wille, Wunsch und, neu, Möglichkeit: Potentialis und Deliberativ.",
+      "Konjunktiv-Kompass; gelernt sind Wille, Wunsch und, neu, Möglichkeit: vorsichtige Aussage (Potentialis) und Überlegungsfrage (Deliberativ).",
     ),
   "kompass-voll": () =>
     kompass(
       ["wille", "wunsch", "moeglichkeit", "nichtwirklichkeit"],
       "nichtwirklichkeit",
-      "Der volle Konjunktiv-Kompass mit Wille, Wunsch, Möglichkeit und, neu, Nichtwirklichkeit: Irrealis.",
+      "Der volle Konjunktiv-Kompass mit Wille, Wunsch, Möglichkeit und, neu, Nichtwirklichkeit (Irrealis).",
     ),
 };
 

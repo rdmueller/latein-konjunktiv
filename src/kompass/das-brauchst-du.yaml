@@ -21,8 +21,8 @@ blocks:
   - type: text
     text: |
       Ein **Bedingungssatz** nennt, unter welcher Bedingung etwas geschieht: *sī* „wenn, falls“, *nisi* „wenn nicht“.
-      Stehen beide Prädikate im Indikativ, ist es ein **Realis**: Der Sprecher lässt offen, ob die Bedingung erfüllt
-      ist, und hält sie für wirklich möglich. *Sī puer dormit, māter gaudet.* „Wenn der Junge schläft, freut sich die
+      Stehen beide Prädikate im Indikativ, ist es eine **offene Bedingung (Realis)**: Der Sprecher sagt nicht, ob die
+      Bedingung erfüllt ist. *Sī puer dormit, māter gaudet.* „Wenn der Junge schläft, freut sich die
       Mutter.“ Mehr dazu in [Sätze bauen](https://rdmueller.github.io/latein-saetze/satz-im-satz/konditionalsaetze/).
   - type: self-test
     question: "Nisi puer dormit, māter nōn gaudet. Was heißt nisi?"
@@ -36,5 +36,5 @@ blocks:
       - text: ob
         correct: false
         info: "nisi fragt nicht. Es nennt eine Bedingung: „wenn nicht“."
-    right: Gut, der Realis sitzt.
+    right: Gut, die offene Bedingung (Realis) sitzt.
     wrong: "Lies den Absatz über Bedingungssätze noch einmal."

@@ -33,17 +33,17 @@ blocks:
     blocks:
       - type: text
         text: |
-          Ein Konjunktiv kann einen **Wunsch** ausdrücken. Das Fachwort dafür ist **Optativ**. Oft steht *utinam*
+          Ein Konjunktiv kann einen **Wunsch (Optativ)** ausdrücken. Oft steht *utinam*
           davor: „hoffentlich“ oder „wenn doch“. Verneint wird mit *nē*: *utinam nē*.
       - type: figure
         image: images/kompass-wunsch.svg
-        alt: "Der Konjunktiv-Kompass: Wille ist grün, Wunsch ist grün und neu: Optativ, oft mit utinam; Präsens und Perfekt erfüllbar, Imperfekt und Plusquamperfekt unerfüllbar. Möglichkeit und Nichtwirklichkeit sind noch grau."
+        alt: "Der Konjunktiv-Kompass: Wille ist grün, Wunsch ist grün und neu: Wunsch (Optativ), oft mit utinam; Präsens und Perfekt erfüllbar, Imperfekt und Plusquamperfekt unerfüllbar. Möglichkeit und Nichtwirklichkeit sind noch grau."
         caption: "Die neue Richtung Wunsch: Das Tempus entscheidet, ob der Wunsch erfüllbar ist."
         source: eigene Zeichnung
         author: Ralf D. Müller
         licence: CC-BY-4.0
       - type: table
-        caption: Das Tempus im Wunsch
+        caption: Das Tempus im Wunsch (Optativ)
         header: [Konjunktiv, Wunsch und deutsches Muster]
         rows:
           - [Präsens, "erfüllbar, jetzt oder später: „Hoffentlich …“"]
@@ -56,9 +56,9 @@ blocks:
           - type: text
             text: |
               Im unerfüllbaren Wunsch rückt das Tempus eine Stufe zurück: Der Konjunktiv **Imperfekt** meint die
-              **Gegenwart**, der Konjunktiv Plusquamperfekt die Vergangenheit. *Utinam adessēs!* „Wenn du doch da
-              wärst!“ – jetzt, nicht früher. Bei einem unerfüllbaren Wunsch steht *utinam* immer, beim erfüllbaren
-              kann es fehlen.
+              **Gegenwart**, der Konjunktiv Plusquamperfekt die Vergangenheit. *Utinam hīc essēs!* „Wenn du doch hier
+              wärst!“ – jetzt, nicht früher. Bei einem unerfüllbaren Wunsch steht in der Regel *utinam*, beim
+              erfüllbaren kann es fehlen.
   - type: section
     id: woerter
     title: Wörter für die Übungen
@@ -88,12 +88,24 @@ blocks:
         distractors: ["Aufforderung an die Freunde"]
         hint: "Bestimme zuerst das Tempus des Konjunktivs."
         explanation: "Präsens und Perfekt: erfüllbar; Imperfekt: unerfüllbar jetzt; Plusquamperfekt: unerfüllbar früher."
-      - type: true-false
+      - type: single-choice
         id: wunsch-zeit
-        text: "Der Wunsch Utinam Mārcus hīc esset! meint die Vergangenheit."
-        answer: false
-        hint: "Welche Zeit meint der Konjunktiv Imperfekt im Wunsch?"
-        explanation: "esset ist Konjunktiv Imperfekt: unerfüllbar, jetzt. „Wenn Marcus doch hier wäre!“"
+        text: "Marcus ist gestern weggegangen. Jemand bedauert das. Welcher Wunsch passt?"
+        options:
+          - text: Utinam Mārcus maneat!
+            correct: false
+            info: "Konjunktiv Präsens: Der Wunsch kann sich noch erfüllen. Marcus ist aber schon weg."
+          - text: Utinam Mārcus manēret!
+            correct: false
+            info: "Konjunktiv Imperfekt: unerfüllbar, aber jetzt. Das Weggehen war gestern."
+          - text: Utinam Mārcus mānsisset!
+            correct: true
+            info: "Konjunktiv Plusquamperfekt: unerfüllbar, früher. „Wenn Marcus doch geblieben wäre!“"
+          - text: Utinam Mārcus mānserit!
+            correct: false
+            info: "Konjunktiv Perfekt: erfüllbar, schon geschehen. Wer das wünscht, weiß nicht, ob Marcus blieb."
+        hint: "Ist der Wunsch erfüllbar? Und meint er jetzt oder früher?"
+        explanation: "Unerfüllbar und früher: Konjunktiv Plusquamperfekt."
       - type: language-task
         id: wunsch-uebersetzen
         task: "Übersetze ins Deutsche."
@@ -109,44 +121,34 @@ blocks:
                   message: "So klingt ein unerfüllbarer Wunsch. Welches Tempus hat discēdās?",
                 }
               - { answer: "Geh nicht weg!", message: "Das ist ein Befehl. Was zeigt utinam?" }
-          - source: "Utinam Līvia mānsisset!"
-            target: "(Wenn Livia doch geblieben wäre|Wäre Livia doch geblieben|Wäre doch Livia geblieben)!"
+          - source: "Utinam nē Līvia discessisset!"
+            target: "(Wenn Livia doch nicht weggegangen wäre|Wenn doch Livia nicht weggegangen wäre|Wenn Livia nur nicht weggegangen wäre|Wenn Livia bloß nicht weggegangen wäre|Wäre Livia doch nicht weggegangen|Wäre Livia nur nicht weggegangen)!"
             mistakes:
               - {
-                  answer: "Hoffentlich ist Livia geblieben!",
-                  message: "So klingt ein erfüllbarer Wunsch. Welches Tempus hat mānsisset?",
+                  answer: "Hoffentlich ist Livia nicht weggegangen!",
+                  message: "So klingt ein erfüllbarer Wunsch. Welches Tempus hat discessisset?",
                 }
               - {
-                  answer: "Wenn Livia doch bliebe!",
+                  answer: "Wenn Livia doch nicht wegginge!",
                   message: "Das meint jetzt. Welche Zeit meint der Konjunktiv Plusquamperfekt?",
                 }
       - type: language-task
         id: wunsch-bilden
-        task: "Mach aus der Meldung einen Wunsch mit utinam. Längenzeichen musst du nicht schreiben."
+        task: "Wähle die Form, die zum Wunsch passt."
         languages: { source: de, target: la }
-        form: { accents: ok, case: ok, punctuation: ok }
+        mode: choice
         items:
-          - cue: "Amīcus adest. → erfüllbar, jetzt"
-            target: "Utinam amīcus adsit!"
+          - cue: "erfüllbar, jetzt oder später"
+            target: "Utinam amīcus [adsit]!"
+            distractors: [[adest, adesset, adfuisset]]
             mistakes:
-              - {
-                  answer: "Utinam amicus adesset!",
-                  message: "Das ist unerfüllbar. Welches Tempus braucht ein erfüllbarer Wunsch?",
-                }
-              - {
-                  answer: "Utinam amicus adest!",
-                  message: "Das ist noch der Indikativ. Welchen Modus braucht der Wunsch?",
-                }
-          - cue: "Amīcus adest. → unerfüllbar, jetzt"
-            target: "Utinam amīcus adesset!"
+              - { answer: adesset, message: "Das ist unerfüllbar. Welches Tempus braucht ein erfüllbarer Wunsch?" }
+              - { answer: adest, message: "Das ist der Indikativ. Welchen Modus braucht ein Wunsch?" }
+          - cue: "unerfüllbar, jetzt"
+            target: "Utinam amīcus [adesset]!"
+            distractors: [[adsit, adfuisset, aderat]]
             mistakes:
-              - {
-                  answer: "Utinam amicus adsit!",
-                  message: "Das ist erfüllbar. Welches Tempus braucht ein unerfüllbarer Wunsch jetzt?",
-                }
-              - {
-                  answer: "Utinam amicus adfuisset!",
-                  message: "Das meint früher. Welches Tempus meint im Wunsch jetzt?",
-                }
+              - { answer: adsit, message: "Das ist erfüllbar. Welches Tempus braucht ein unerfüllbarer Wunsch jetzt?" }
+              - { answer: adfuisset, message: "Das meint früher. Welches Tempus meint im Wunsch jetzt?" }
       - type: text
         text: "Als Nächstes: die Richtung Möglichkeit. Livia ist sich nicht sicher und fragt, was sie tun soll."
