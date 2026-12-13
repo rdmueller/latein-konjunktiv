@@ -383,7 +383,7 @@ Stellenangabe und Textausgabe, Übersetzung eigen.
 - [x] Seite moduszeichen/konjunktiv-perfekt – zeigt -eri- und PPP + sim, Falle Futur II
 - [x] Seite moduszeichen/konjunktiv-plusquamperfekt – zeigt -issē- und PPP + essem, Umbauen in allen Tempora, Rückblick Baukasten
 - [x] Kapitel kompass – Wiederholungsseite kompass/das-brauchst-du und Seite kompass/aufforderung-im-konjunktiv mit Kompass Richtung Wille
-- [ ] Seite kompass/wunschsaetze – zeigt utinam, erfüllbar und unerfüllbar, Kompass Richtung Wunsch
+- [x] Seite kompass/wunschsaetze – zeigt utinam, erfüllbar und unerfüllbar, Kompass Richtung Wunsch
 - [ ] Seite kompass/potentialis-und-deliberativ – zeigt Potentialis und Deliberativ, Kompass Richtung Möglichkeit
 - [ ] Seite kompass/irrealis – zeigt Irrealis mit Tempusverschiebung auf dem Satzbild, voller Kompass im Rückblick; consecutio.yaml für Kap. 3–4 anlegen
 <!-- tasks: pages (7 added): the other pages or screens, after the pattern -->
