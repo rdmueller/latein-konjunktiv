@@ -387,7 +387,7 @@ Stellenangabe und Textausgabe, Übersetzung eigen.
 - [x] Seite kompass/potentialis-und-deliberativ – zeigt Potentialis und Deliberativ, Kompass Richtung Möglichkeit
 - [x] Seite kompass/irrealis – zeigt Irrealis mit Tempusverschiebung auf dem Satzbild, voller Kompass im Rückblick; consecutio.yaml für Kap. 3–4 anlegen
 <!-- tasks: pages (7 added): the other pages or screens, after the pattern -->
-- [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
+- [x] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.

@@ -50,7 +50,23 @@ nē = „dass“ gets its own message – and `konjunktiv-im-relativsatz`); chap
 `interrogativpronomen`, `aci-vorzeitig`, `reflexiv-im-aci`; `cum-mit-konjunktiv`, `indirekter-fragesatz`,
 `consecutio-temporum`, `oratio-obliqua`).
 
-Exercise ids: see each page file; ids are `<kurzname>-<art>` (e.g. `praesens-fallen-wf`).
+Pages and exercise ids as built (file `src/<chapter>/<page>.yaml`):
+
+| Page | Exercises (in order) |
+|---|---|
+| `moduszeichen/das-brauchst-du` | self-test only |
+| `moduszeichen/konjunktiv-praesens` | `praesens-einstieg`, `praesens-erkennen`, `praesens-zuordnen`, `praesens-futur-oder-konjunktiv`, `praesens-zerlegen` (Baukasten), `praesens-bilden`, `praesens-umbauen` |
+| `moduszeichen/konjunktiv-imperfekt` | `imperfekt-einstieg`, `imperfekt-erkennen`, `imperfekt-zuordnen`, `imperfekt-bauen` (Baukasten), `imperfekt-bilden`, `imperfekt-umbauen` |
+| `moduszeichen/konjunktiv-perfekt` | `perfekt-einstieg`, `perfekt-erkennen`, `perfekt-passiv-tabelle`, `perfekt-zerlegen` (Baukasten), `perfekt-bilden`, `perfekt-umbauen` |
+| `moduszeichen/konjunktiv-plusquamperfekt` | `plusquamperfekt-einstieg`, `plusquamperfekt-ordnen`, `plusquamperfekt-zuordnen`, `plusquamperfekt-bauen` (Baukasten), `plusquamperfekt-bilden`, `plusquamperfekt-umbauen` (all four tenses); section `rueckblick` |
+| `kompass/das-brauchst-du` | self-test only |
+| `kompass/aufforderung-im-konjunktiv` | `wille-einstieg`, `wille-zuordnen`, `wille-auswaehlen`, `wille-uebersetzen`, `wille-verbot-bilden` |
+| `kompass/wunschsaetze` | `wunsch-einstieg`, `wunsch-zuordnen`, `wunsch-zeit`, `wunsch-uebersetzen`, `wunsch-bilden` |
+| `kompass/potentialis-und-deliberativ` | `moeglichkeit-einstieg`, `moeglichkeit-frage`, `moeglichkeit-uebersetzung`, `moeglichkeit-zuordnen`, `moeglichkeit-uebersetzen` |
+| `kompass/irrealis` | `irrealis-einstieg`, `irrealis-zuordnen`, `irrealis-zeit`, `irrealis-uebersetzen`, `irrealis-umbauen`; section `rueckblick` |
+
+Not in the app on purpose (no read source supports it, creator's rule): Potentialis der Vergangenheit (Konj. Impf.,
+„man hätte … können“), Deliberativ der Vergangenheit; timeō ut / nē nōn still needs a source before chapter 3.
 
 ## Content structure
 
@@ -64,10 +80,13 @@ Exercise ids: see each page file; ids are `<kurzname>-<art>` (e.g. `praesens-fal
   5. Last page of a chapter: `rueckblick` „Rückblick“ with the full figure.
 - Recap page `das-brauchst-du` „Das brauchst du hier“: no scene, no figure, names each recap competency with its
   „Ich kann …“, at most 2 exercises.
-- Story: Livia (16, invented, introduced in #535: she writes the day's news on a board at the forum of a Roman
-  town). There she wrote facts (Indikativ); here wishes, demands, guesses and unreal things reach her board
-  (Konjunktiv). Keep age, place and role exactly as in #535 (see `app.yaml` intro). Chapters 3–4 may use scenes
-  „frei nach Caesar“, marked as such.
+- Story: Livia (16, invented, introduced in #535 with the same words as in `src/app.yaml` `intro`: she writes the
+  day's news on a board at the forum of „einer römischen Stadt“; no city, no date). There she wrote facts
+  (Indikativ); here notes with forms she does not know (chapter 1), then demands, wishes, guesses and unreal things
+  (chapter 2) reach her board. Marcus (17, lives in her street, #535) appears only as „Mārcus“ in sentences. The
+  Redner of #535 (invented, „bewirbt sich um ein Amt in der Stadt“) speaks on `aufforderung-im-konjunktiv`. Other
+  people in sentences: puer, māter, amīcus, cīvēs – never another name. Chapters 3–4 may use scenes „frei nach
+  Caesar“, marked as such.
 - Address: „du“. Words to read ≤ 350 per page.
 
 ## Terminology
@@ -96,28 +115,46 @@ Exercise ids: see each page file; ids are `<kurzname>-<art>` (e.g. `praesens-fal
 - **Richtung bestimmen** (chapter 2): `single-choice` or `matching` sentence ↔ Kompass direction.
 - **Übersetzen**: `language-task` la → de, mode `write` (every equivalent German version written out, guarded by
   `examples`) or mode `choice` (German gap, wrong options ungrammatical or clearly wrong).
+- **Formen einer Reihe**: `language-task` mode `table` with gaps (e.g. `perfekt-passiv-tabelle`), never directly
+  under a table of the same forms.
+- **Tempora ordnen**: `ordering` of four subjunctive forms of one verb by tense (`plusquamperfekt-ordnen`).
+- **Mehrdeutige Formen**: `multiple-choice` „Welche Formen können … sein?“ (`praesens-futur-oder-konjunktiv`).
+- **Zeit bestimmen** (chapter 2): `true-false` with `hint` on the tense shift (`wunsch-zeit`) or `single-choice`
+  Gegenwart/Vergangenheit/Zukunft (`irrealis-zeit`).
+- **Umbauen im Satz** (chapter 2): `language-task` `write` la, cue = indicative sentence + target type
+  (`wunsch-bilden`, `irrealis-umbauen`, `wille-verbot-bilden`).
 - Position of the right option varies over the app; feedback: one sentence of rule + one question, never the solution.
 
 ## Figures
 
 - **Baukasten** (taken over from rdmueller/latein-passiv, commit 0ba8b19e74bc26ec7ca849dc53736dd16d3615a1, MIT, same
   author; there from #531): SVGs `src/images/baukasten-*.svg`, drawn by `node scripts/baukasten.ts` from
-  `src/data/steine.yaml`; component `src/components/Baukasten.vue` (+ `.ts`, `.test.ts`). Stones have colour and
+  `src/data/steine.yaml` (the only data file in `src/`; it feeds the component); component `src/components/Baukasten.vue` (+ `.ts`, `.test.ts`). Stones have colour and
   shape. New record `modus` „Moduszeichen“: green `#2e7d32` (contrast with white text 5.1:1), form `raute` drawn as a
   stone with slanted edges on both sides (parallelogram); legend „Moduszeichen (grün, schräge Kanten)“. Figure
   function `vergleich` draws two columns (Indikativ → Konjunktiv) with an arrow per row. Each figure shows the indicative row above the
   subjunctive row with the German meaning below.
-- **Konjunktiv-Kompass**: SVGs `src/images/kompass-*.svg`, drawn by `scripts/kompass.ts` from `src/data/kompass.yaml`
-  (per direction: name, Fachwort, Tempora, German pattern). Filled direction: green solid frame; open: grey dashed.
-  Legend names both. Chapter 2 pages show it growing; `rueckblick` shows all four.
+- Figure functions in `scripts/baukasten.ts`: `vergleich` (two columns with arrow, width ≤ 560; Präsens,
+  Imperfekt) and `paare` (stacked pairs, form with its meaning beside it; Perfekt, Plusquamperfekt) for forms too
+  wide for two columns at 360 px.
+- **Konjunktiv-Kompass**: SVGs `src/images/kompass-{wille,wunsch,moeglichkeit,voll}.svg`, drawn by
+  `node scripts/kompass.ts` from `scripts/data/kompass.yaml` (script data outside `src/`; per direction `richtung`
+  and three lines `z1`–`z3`: Fachwort, Tempora, German pattern). Learnt direction: green solid frame, light green
+  fill; open: grey dashed; the new one has a black „neu“ badge; the legend names all three. Boxes for the learnt
+  directions below the compass. One figure per chapter-2 page, in section `kompass`.
+- **Consecutio-Tabelle**: data prepared in `scripts/data/consecutio.yaml` (not shown yet; chapters 3–4 make two
+  `table` blocks of two columns from it).
 - Every figure: caption says what to look at, `alt` says what it shows, licence CC BY 4.0 „eigene Zeichnung“,
   font ≥ 24 px at 360 px.
 
 ## Sources
 
 - Learning map `map/latein.yaml` (lernapps/apps).
-- de.wikipedia „Consecutio temporum“ (CC BY-SA 4.0; „Belege fehlen“), „Lateinische Grammatik“ (CC BY-SA 4.0);
-  en.wikipedia „Latin conjugation“ (CC BY-SA). Facts taken, no sentences.
+- de.wikipedia „Consecutio temporum“ (CC BY-SA 4.0; „Belege fehlen“), „Lateinische Grammatik“, and the Latin
+  sections of „Adhortativ“, „Jussiv“, „Prohibitiv“, „Optativ“, „Potentialis“, „Deliberativ“, „Irrealis“ (only the
+  German analogy); en.wikipedia „Latin conjugation“, „Latin syntax“ (The subjunctive mood), „Latin conditional
+  clauses“ (Unreal conditions: Konj. Impf. = present, Konj. Plqpf. = past). All CC BY-SA 4.0, read 2026-12-13.
+  Facts taken, no sentences; the app's Latin sentences are own Lehrsätze. `src/app.yaml` `sources` lists them.
 - Only facts a read source supports go into the app.
 - Lemmas with vowel lengths checked in Wiktionary (list below, filled while writing).
 
@@ -127,7 +164,12 @@ laudō, laudāre · moneō, monēre · regō, regere, rēxī, rēctum · audiō,
 vocō, vocāre, vocāvī, vocātum · nūntiō, nūntiāre · teneō, tenēre, tenuī, tentum · mittō, mittere, mīsī, missum ·
 dīcō, dīcere, dīxī, dictum · scrībō, scrībere, scrīpsī, scrīptum · veniō, venīre, vēnī, ventum ·
 faciō, facere, fēcī, factum · sum, esse · possum, posse · volō, velle · nōlō, nōlle · mālō, mālle · eō, īre ·
-ferō, ferre · amō, amāre · dūcō, dūcere.
+ferō, ferre · amō, amāre · dūcō, dūcere · videō, vidēre, vīdī, vīsum · legō, legere, lēgī, lēctum ·
+dormiō, dormīre, dormīvī, dormītum · clāmō, clāmāre · maneō, manēre, mānsī, mānsum · crēdō, crēdere, crēdidī,
+crēditum · pugnō, pugnāre · servō, servāre · exspectō, exspectāre · timeō, timēre, timuī · taceō, tacēre, tacuī,
+tacitum · discēdō, discēdere, discessī, discessum · labōrō, labōrāre · dēspērō, dēspērāre · adsum, adesse, adfuī ·
+gaudeō, gaudēre, gāvīsus sum · respondeō, respondēre, respondī, respōnsum · cīvis · urbs · amīcus · puer · māter ·
+laetus · fēlīx · nēmō · hīc · Mārcus · Līvia.
 
 ## Adding a chapter or round
 
@@ -136,7 +178,7 @@ ferō, ferre · amō, amāre · dūcō, dūcere.
 2. Add the chapter to `src/app.yaml` `chapters`, write `src/<chapter>/chapter.yaml` and one page per competency
    (`competencies: [<id>]`), sections as in „Content structure“.
 3. Figures: new Kompass/Baukasten states via the scripts and data files; Consecutio-Tabelle from
-   `src/data/consecutio.yaml` (two tables of 2 columns: after Haupttempus / after Nebentempus).
+   `scripts/data/consecutio.yaml` (two tables of 2 columns: after Haupttempus / after Nebentempus).
 4. Exercises from the patterns above; check lemma lengths; `npx --no -- lernapps check`; commit.
 
 ## Rules learned from mistakes
