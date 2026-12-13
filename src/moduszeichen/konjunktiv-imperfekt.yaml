@@ -92,7 +92,7 @@ blocks:
             info: "vidēre ist der Infinitiv: Es fehlt eine Endung."
           - text: vīderit
             correct: false
-            info: "vīderit ist Futur II: Es baut auf dem Perfektstamm vīd‑ auf."
+            info: "vīderit ist Futur II oder Konjunktiv Perfekt: Es baut auf dem Perfektstamm vīd‑ auf."
           - text: vidēret
             correct: true
             info: "Infinitiv vidēre + Endung ‑t: Konjunktiv Imperfekt."

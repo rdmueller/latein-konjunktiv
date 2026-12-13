@@ -106,10 +106,10 @@ blocks:
         explanation: "scrīberet steht zweimal: Mit utinam ist es ein Wunsch, mit sī eine Bedingung, die nicht erfüllt ist."
       - type: true-false
         id: irrealis-zeit
-        text: "Sī amīcus vēnisset, nōn discessissem. – Dieser Satz spricht über die Vergangenheit."
+        text: "Sī Mārcus mānsisset, nōn discessissem. – Dieser Satz spricht über die Vergangenheit."
         answer: true
-        hint: "Welches Tempus haben vēnisset und discessissem, und welche Zeit meint es in der Nichtwirklichkeit?"
-        explanation: "Konjunktiv Plusquamperfekt: Nichtwirklichkeit früher. „Wenn der Freund gekommen wäre, wäre ich nicht weggegangen.“"
+        hint: "Welches Tempus haben mānsisset und discessissem, und welche Zeit meint es in der Nichtwirklichkeit?"
+        explanation: "Konjunktiv Plusquamperfekt: Nichtwirklichkeit früher. „Wenn Marcus geblieben wäre, wäre ich nicht weggegangen.“"
       - type: language-task
         id: irrealis-uebersetzen
         task: "Übersetze ins Deutsche."
@@ -117,7 +117,7 @@ blocks:
         form: { case: ok, punctuation: ok }
         items:
           - source: "Sī Mārcus hīc esset, cīvēs gaudērent."
-            target: "(Wenn Marcus hier wäre|Wäre Marcus hier), (würden sich die Bürger freuen|freuten sich die Bürger)."
+            target: "(Wenn Marcus hier wäre|Wäre Marcus hier), (würden sich die Bürger freuen|würden die Bürger sich freuen|freuten sich die Bürger)."
             accepted:
               [
                 "Die Bürger würden sich freuen, wenn Marcus hier wäre.",

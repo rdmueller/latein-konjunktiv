@@ -142,7 +142,7 @@ blocks:
                   message: "Der lateinische Konjunktiv ist hier kein „würde“. Welches Muster hat die Aufforderung an andere (Jussiv)?",
                 }
           - source: "Nē timeāmus!"
-            target: "(Lasst uns keine Angst haben|Lasst uns uns nicht fürchten|Lasst uns nicht fürchten|Fürchten wir uns nicht|Haben wir keine Angst)!"
+            target: "(Lasst uns keine Angst haben|Lasst uns uns nicht fürchten|Lasst uns nicht ängstlich sein|Fürchten wir uns nicht|Haben wir keine Angst)!"
             accepted: ["Wir wollen keine Angst haben!", "Wir wollen uns nicht fürchten!"]
             mistakes:
               - {

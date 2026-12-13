@@ -2,9 +2,9 @@
 # detail box under the compass (Fachwort, Tempora, German pattern), at most about 40 characters each.
 - id: wille
   richtung: Wille
-  z1: "Aufforderung an uns (Hortativ)"
-  z2: "Aufforderung an andere (Jussiv)"
-  z3: "Verbot (Prohibitiv): nē + Konj. Perfekt"
+  z1: "Aufforderung (Hortativ, Jussiv): Konj. Präsens"
+  z2: "Verbot (Prohibitiv): nē + Konj. Perfekt"
+  z3: "Verbot auch: nōlī / nōlīte + Infinitiv"
 - id: wunsch
   richtung: Wunsch
   z1: "Wunsch (Optativ), oft mit utinam"
@@ -14,9 +14,9 @@
   richtung: Möglichkeit
   z1: "vorsichtige Aussage (Potentialis)"
   z2: "Überlegungsfrage (Deliberativ)"
-  z3: "Konj. Präsens oder Perfekt"
+  z3: "Potentialis: Präs./Perf. · Deliberativ: Präs."
 - id: nichtwirklichkeit
   richtung: Nichtwirklichkeit
-  z1: "Bedingung nicht erfüllt (Irrealis)"
+  z1: "Nichtwirklichkeit (Irrealis): sī, nisi"
   z2: "Konj. Imperfekt: Gegenwart"
   z3: "Konj. Plusquamperfekt: Vergangenheit"

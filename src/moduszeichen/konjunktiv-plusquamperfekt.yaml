@@ -185,7 +185,7 @@ blocks:
             mistakes:
               - {
                   answer: crediderimus,
-                  message: "crediderimus ist Konjunktiv Perfekt oder Futur II. Welches Tempus hat crēdiderāmus?",
+                  message: "crēdiderīmus (Konjunktiv Perfekt) und crēdiderimus (Futur II) sehen ohne Längen gleich aus. Welches Tempus hat crēdiderāmus?",
                 }
   - type: section
     id: rueckblick
