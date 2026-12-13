@@ -10,8 +10,8 @@ blocks:
         text: |
           Livia schreibt zwei Sätze über Marcus auf ihre Tafel:
 
-          1. *Sī Mārcus adest, Līvia gaudet.*
-          2. *Sī Mārcus adesset, Līvia gaudēret.*
+          1. *Sī Mārcus adest, amīcī gaudent.*
+          2. *Sī Mārcus adesset, amīcī gaudērent.*
 
           Nach dieser Seite kannst du eine Nichtwirklichkeit (Irrealis) jetzt und früher erkennen und übersetzen. Du
           brauchst dafür die Bedingungssätze im Indikativ und den Konjunktiv Imperfekt und Plusquamperfekt.
@@ -24,7 +24,7 @@ blocks:
             info: "Offen lässt das der erste Satz, die offene Bedingung (Realis) im Indikativ."
           - text: Marcus ist nicht da.
             correct: true
-            info: "adesset ist Konjunktiv Imperfekt: Die Bedingung ist nicht erfüllt. Marcus ist nicht da, Livia freut sich nicht."
+            info: "adesset ist Konjunktiv Imperfekt: Die Bedingung ist nicht erfüllt. Marcus ist nicht da, seine Freunde freuen sich nicht."
           - text: Marcus war früher einmal da.
             correct: false
             info: "Der Konjunktiv Imperfekt meint hier nicht die Vergangenheit, sondern jetzt."
@@ -38,8 +38,8 @@ blocks:
           In der **offenen Bedingung (Realis)** stehen beide Prädikate im Indikativ: Ob die Bedingung erfüllt ist,
           bleibt offen. In der **Nichtwirklichkeit (Irrealis)** stehen meist beide im Konjunktiv: Der Sprecher weiß,
           dass die Bedingung **nicht** erfüllt ist. Im Satzbild aus
-          [Sätze bauen](https://rdmueller.github.io/latein-saetze/satz-im-satz/konditionalsaetze/) dockt der sī-Satz
-          in beiden Fällen als Bedingung an den Kern an.
+          [Sätze bauen](https://rdmueller.github.io/latein-saetze/satz-im-satz/konditionalsaetze/) hängt der sī-Satz
+          in beiden Fällen als Bedingung am Prädikat.
       - type: figure
         image: images/kompass-voll.svg
         alt: "Der volle Konjunktiv-Kompass: Wille, Wunsch, Möglichkeit und, neu, Nichtwirklichkeit sind grün. Nichtwirklichkeit: Bedingung nicht erfüllt (Irrealis); Konjunktiv Imperfekt für die Gegenwart, Konjunktiv Plusquamperfekt für die Vergangenheit."

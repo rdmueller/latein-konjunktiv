@@ -95,7 +95,7 @@ function kompass(learnt: string[], neu: string, title: string): string {
     y += 132;
   }
   b += `<rect x="16" y="${y + 6}" width="40" height="24" rx="6" fill="#e8f5e9" stroke="${GREEN}" stroke-width="4"/>`;
-  b += text(68, y + 26, "grün, durchgezogen: schon gelernt", 20);
+  b += text(68, y + 26, "grün, durchgezogen: gelernt", 20);
   b += `<rect x="16" y="${y + 42}" width="40" height="24" rx="6" fill="#ffffff" stroke="${GREY}" stroke-width="2" stroke-dasharray="8 6"/>`;
   b += text(68, y + 62, "grau, gestrichelt: kommt noch", 20);
   b += `<rect x="16" y="${y + 78}" width="50" height="26" rx="13" fill="${INK}"/>${text(41, y + 98, "neu", 18, 700, "middle", "#ffffff")}`;

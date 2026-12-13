@@ -11,7 +11,7 @@ blocks:
           Ein Bote erzählt Livia ein Gerücht. Sie weiß nicht, ob es stimmt. Sie fragt sich: *Quid nūntiem?*
 
           Nach dieser Seite kannst du vorsichtige Aussagen und Fragen nach dem, was man tun soll, erkennen und
-          übersetzen. Du brauchst dafür den Konjunktiv Präsens und Perfekt aus Kapitel 1.
+          übersetzen. Du brauchst dafür den Konjunktiv Präsens und Perfekt aus dem Kapitel „Das Moduszeichen“.
       - type: single-choice
         id: moeglichkeit-einstieg
         text: Was fragt sich Livia?
@@ -45,7 +45,10 @@ blocks:
         caption: Zwei Formen der Richtung Möglichkeit
         header: [Form, Was sie zeigt und deutsches Muster]
         rows:
-          - [vorsichtige Aussage (Potentialis), "Konj. Präsens oder Perfekt: *Aliquis dīcat.* „Jemand könnte sagen.“"]
+          - [
+              vorsichtige Aussage (Potentialis),
+              "Konj. Präsens oder Perfekt: *Aliquis dīcat.* „Jemand könnte sagen.“ In der 1. Person passt oft „ich möchte“.",
+            ]
           - [
               Überlegungsfrage (Deliberativ),
               "Frage, was man tun soll, Konj. Präsens: *Quid faciam?* „Was soll ich tun?“",

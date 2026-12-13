@@ -12,7 +12,7 @@ blocks:
           *Utinam Mārcus venīret!* Beide wünschen sich, dass Marcus kommt.
 
           Nach dieser Seite kannst du erfüllbare und unerfüllbare Wünsche erkennen und übersetzen. Du brauchst dafür
-          alle vier Tempora des Konjunktivs aus Kapitel 1.
+          alle vier Tempora des Konjunktivs aus dem Kapitel „Das Moduszeichen“.
       - type: single-choice
         id: wunsch-einstieg
         text: Wer glaubt, dass Marcus noch kommen kann?
@@ -121,15 +121,15 @@ blocks:
                   message: "So klingt ein unerfüllbarer Wunsch. Welches Tempus hat discēdās?",
                 }
               - { answer: "Geh nicht weg!", message: "Das ist ein Befehl. Was zeigt utinam?" }
-          - source: "Utinam nē Līvia discessisset!"
-            target: "(Wenn Livia doch nicht weggegangen wäre|Wenn doch Livia nicht weggegangen wäre|Wenn Livia nur nicht weggegangen wäre|Wenn Livia bloß nicht weggegangen wäre|Wäre Livia doch nicht weggegangen|Wäre Livia nur nicht weggegangen)!"
+          - source: "Utinam nē amīcus discessisset!"
+            target: "(Wenn der Freund doch nicht weggegangen wäre|Wenn doch der Freund nicht weggegangen wäre|Wenn der Freund nur nicht weggegangen wäre|Wenn der Freund bloß nicht weggegangen wäre|Wäre der Freund doch nicht weggegangen|Wäre der Freund nur nicht weggegangen)!"
             mistakes:
               - {
-                  answer: "Hoffentlich ist Livia nicht weggegangen!",
+                  answer: "Hoffentlich ist der Freund nicht weggegangen!",
                   message: "So klingt ein erfüllbarer Wunsch. Welches Tempus hat discessisset?",
                 }
               - {
-                  answer: "Wenn Livia doch nicht wegginge!",
+                  answer: "Wenn der Freund doch nicht wegginge!",
                   message: "Das meint jetzt. Welche Zeit meint der Konjunktiv Plusquamperfekt?",
                 }
       - type: language-task

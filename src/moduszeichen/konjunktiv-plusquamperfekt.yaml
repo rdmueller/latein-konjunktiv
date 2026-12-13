@@ -40,7 +40,7 @@ blocks:
       - type: figure
         image: images/baukasten-konjunktiv-plusquamperfekt.svg
         alt: "Vier Paare aus Steinen, oben Indikativ Plusquamperfekt, unten Konjunktiv: laudāv|era|t und laudāv|isse|t, rēx|era|t und rēx|isse|t, fu|era|t und fu|isse|t, laudātus erat und laudātus esset."
-        caption: "Vergleiche oben und unten: Der orange Stein ‑erā‑ wird zum grünen ‑isse‑, im Passiv wird erat zu esset. Was ein Konjunktiv bedeutet, hängt vom Satz ab: Das lernst du in Kapitel 2."
+        caption: "Vergleiche oben und unten: Der orange Stein ‑erā‑ wird zum grünen ‑issē‑ (vor ‑t kurz), im Passiv wird erat zu esset. Was ein Konjunktiv bedeutet, hängt vom Satz ab: Das lernst du im nächsten Kapitel."
         source: eigene Zeichnung
         author: Ralf D. Müller
         licence: CC-BY-4.0
@@ -69,6 +69,8 @@ blocks:
           - { target: crēdere, source: glauben, forms: [crēdō, crēdidī, crēditum] }
           - { target: manēre, source: bleiben, forms: [maneō, mānsī, mānsum] }
           - { target: pugnāre, source: kämpfen, forms: [pugnō, pugnāvī, pugnātum] }
+          - { target: dormīre, source: schlafen, forms: [dormiō, dormīvī, dormītum] }
+          - { target: clāmāre, source: "rufen, schreien", forms: [clāmō, clāmāvī, clāmātum] }
   - type: section
     id: uebungen
     title: Übungen

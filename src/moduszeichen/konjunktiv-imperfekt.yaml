@@ -36,22 +36,22 @@ blocks:
       - type: figure
         image: images/baukasten-konjunktiv-imperfekt.svg
         alt: "Sieben Paare aus Steinen, links Infinitiv, rechts Konjunktiv Imperfekt: laudā|re wird laudā|re|t, monē|re wird monē|re|t, reg|e|re wird reg|e|re|t, audī|re wird audī|re|t, cap|e|re wird cap|e|re|t, laudā|re wird laudā|rē|tur, es|se wird es|se|t."
-        caption: "Vergleiche links und rechts: Die magentafarbene Infinitivendung wird grün, eine Endung kommt dazu. Was ein Konjunktiv bedeutet, hängt vom Satz ab: Das lernst du in Kapitel 2."
+        caption: "Vergleiche links und rechts: Die magentafarbene Infinitivendung wird grün, eine Endung kommt dazu. Was ein Konjunktiv bedeutet, hängt vom Satz ab: Das lernst du im nächsten Kapitel."
         source: eigene Zeichnung
         author: Ralf D. Müller
         licence: CC-BY-4.0
       - type: text
         text: |
-          Das gilt für die fünf Konjugationen und für die eigenen Verben, nicht aber für die Deponentien. Die Länge folgt derselben Regel wie im
+          Das gilt für die fünf Konjugationen und für die eigenen Verben, nicht aber für die Deponentien (Verben mit passiven Formen und aktiver Bedeutung). Die Länge folgt derselben Regel wie im
           Präsens: kurz vor ‑m, ‑r, ‑t am Wortende und vor ‑nt (*laudāret*), sonst lang (*laudārēs*, *laudārētur*).
       - type: table
         caption: "Auch die eigenen Verben bauen den Konjunktiv Imperfekt aus dem Infinitiv"
         header: [Infinitiv, Konjunktiv Imperfekt]
         rows:
-          - [velle (wollen), vellem]
-          - [nōlle (nicht wollen), nōllem]
-          - [mālle (lieber wollen), māllem]
-          - [ferre (tragen), ferrem]
+          - [esse (sein), essem]
+          - [posse (können), possem]
+          - ["velle (wollen), nōlle (nicht wollen), mālle (lieber wollen)", "vellem, nōllem, māllem"]
+          - ["īre (gehen), ferre (tragen)", "īrem, ferrem"]
       - type: note
         title: "Merke: Zwei Imperfekte, ein Infinitiv"
         blocks:
@@ -75,6 +75,7 @@ blocks:
           - { target: dormīre, source: schlafen, forms: [dormiō, dormīvī, dormītum] }
           - { target: clāmāre, source: "rufen, schreien", forms: [clāmō, clāmāvī, clāmātum] }
           - { target: audīre, source: hören, forms: [audiō, audīvī, audītum] }
+          - { target: capere, source: "fassen, nehmen", forms: [capiō, cēpī, captum] }
   - type: section
     id: uebungen
     title: Übungen

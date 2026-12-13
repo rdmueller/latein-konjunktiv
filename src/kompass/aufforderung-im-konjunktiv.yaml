@@ -12,7 +12,7 @@ blocks:
           schreibt mit. Er ruft: *Cīvēs urbem servent!*
 
           Nach dieser Seite kannst du Aufforderungen und Verbote im Konjunktiv erkennen und übersetzen. Du brauchst
-          dafür den Konjunktiv Präsens und Perfekt aus Kapitel 1.
+          dafür den Konjunktiv Präsens und Perfekt aus dem Kapitel „Das Moduszeichen“.
       - type: single-choice
         id: wille-einstieg
         text: "Was will der Redner mit Cīvēs urbem servent!?"
@@ -61,9 +61,9 @@ blocks:
         blocks:
           - type: text
             text: |
-              - Der lateinische Konjunktiv ist nicht der deutsche: *Eāmus!* heißt nicht „Wir würden gehen“.
+              - Der lateinische Konjunktiv ist nicht der deutsche: *Cantēmus!* heißt nicht „Wir würden singen“.
               - Im Verbot (Prohibitiv) steht der Konjunktiv **Perfekt**, aber er meint ein Verbot für jetzt.
-              - Bei Deponentien sieht die Aufforderung an uns (Hortativ) passiv aus: *sequāmur* „Lasst uns folgen!“ (siehe
+              - Bei Deponentien (Verben mit passiven Formen und aktiver Bedeutung) sieht die Aufforderung an uns (Hortativ) passiv aus: *sequāmur* „Lasst uns folgen!“ (siehe
                 [Verkleidete Verben](https://rdmueller.github.io/latein-passiv/verkleidet/deponentien/)).
   - type: section
     id: woerter
@@ -142,7 +142,7 @@ blocks:
                   message: "Der lateinische Konjunktiv ist hier kein „würde“. Welches Muster hat die Aufforderung an andere (Jussiv)?",
                 }
           - source: "Nē timeāmus!"
-            target: "(Lasst uns keine Angst haben|Lasst uns uns nicht fürchten|Fürchten wir uns nicht|Haben wir keine Angst)!"
+            target: "(Lasst uns keine Angst haben|Lasst uns uns nicht fürchten|Lasst uns nicht fürchten|Fürchten wir uns nicht|Haben wir keine Angst)!"
             accepted: ["Wir wollen keine Angst haben!", "Wir wollen uns nicht fürchten!"]
             mistakes:
               - {
