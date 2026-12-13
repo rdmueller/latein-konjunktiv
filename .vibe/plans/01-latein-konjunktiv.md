@@ -372,10 +372,10 @@ Stellenangabe und Textausgabe, Übersetzung eigen.
       skill `lernapps-explainer` names for this app's content.
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Baukasten aus latein-passiv übernehmen (steine.yaml mit grünem Stein modus, scripts/baukasten.ts, Baukasten.vue mit Test), Kompass-Script und kompass.yaml anlegen; Musterseite moduszeichen/konjunktiv-praesens mit Wiederholungsseite moduszeichen/das-brauchst-du bauen – zeigt Einstieg, Baukasten-Bild Indikativ über Konjunktiv, Fallen, Wörter, mind. 4 Übungen
+- [x] Baukasten aus latein-passiv übernehmen (steine.yaml mit grünem Stein modus, scripts/baukasten.ts, Baukasten.vue mit Test), Kompass-Script und kompass.yaml anlegen; Musterseite moduszeichen/konjunktiv-praesens mit Wiederholungsseite moduszeichen/das-brauchst-du bauen – zeigt Einstieg, Baukasten-Bild Indikativ über Konjunktiv, Fallen, Wörter, mind. 4 Übungen
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
 - [ ] Seite moduszeichen/konjunktiv-imperfekt – zeigt Konj. Impf. aus Infinitiv + Endung, Aktiv und Passiv, eigene Formen
