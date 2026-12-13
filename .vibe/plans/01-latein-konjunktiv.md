@@ -445,10 +445,36 @@ Stellenangabe und Textausgabe, Übersetzung eigen.
 
 ### Entry draft
 
-<!-- YAML valid against the entry schema the listing skill names. Only known values, never invented. -->
-
 ```yaml
+# yaml-language-server: $schema=https://lernapps.net/apps/schemas/entry.v1.schema.json
+title: "Latein: Der Konjunktiv – Formen und Gebrauch"
+subject: latein
+grades: [9, 10]
+summary: >-
+  Mit Livia und ihrer Nachrichtentafel lernst du den lateinischen Konjunktiv: Im Konjugationsbaukasten baust du ihn
+  mit dem grünen Moduszeichen in allen vier Tempora, im Aktiv und Passiv. Mit dem Konjunktiv-Kompass übersetzt du
+  ihn im Hauptsatz: Aufforderung und Verbot, Wunsch mit utinam, vorsichtige Aussage, Überlegungsfrage und
+  Nichtwirklichkeit (Irrealis).
+url: https://rdmueller.github.io/latein-konjunktiv/
+keywords:
+  - Konjunktiv Latein
+  - Konjunktiv Präsens
+  - Konjunktiv Imperfekt
+  - Moduszeichen
+  - Hortativ
+  - Prohibitiv
+  - Optativ
+  - Potentialis
+  - Deliberativ
+  - Irrealis
+  - Latein 9. Klasse
+creator: { name: "Ralf D. Müller", url: "https://github.com/rdmueller" }
+source: https://github.com/rdmueller/latein-konjunktiv
+fitness: { account: false, install: false, storage: device, thirdParty: none, checked: false }
 ```
+
+(`commit` folgt nach dem Veröffentlichen. Finalsatz, cum mit Konjunktiv, consecutio temporum, oratio obliqua
+kommen mit `increment/gliedsaetze` in die Suchwörter.)
 
 ## Retrospective
 
