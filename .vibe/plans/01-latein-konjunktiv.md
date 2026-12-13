@@ -69,6 +69,24 @@ Die Reihenfolge im Issue folgt `requires`; kein Neuschnitt nötig. Auffällig f�
 `abhaengige-begehrsaetze` nennt auch Verben des Fürchtens (timeō nē = „dass“, nē nōn/ut = „dass nicht“); der Auftrag
 nennt nur Bitten/Fordern. Kap. 3 nimmt die Verben des Fürchtens deshalb mit auf.
 
+### Quellen (geöffnet am 2026-12-13; Fakten übernommen, keine Sätze)
+
+- Lernlandkarte Latein: https://github.com/lernapps/apps/blob/main/map/latein.yaml (verified).
+- https://de.wikipedia.org/wiki/Consecutio_temporum (CC BY-SA 4.0, verified; Banner „Belege fehlen“): Haupt-/Nebentempus;
+  gleichzeitig Konj. Präs./Impf., vorzeitig Konj. Perf./Plqpf., nachzeitig -ūrus sim/essem v. a. im indirekten
+  Fragesatz, sonst oft Konj. Präs./Impf.; Konsekutivsätze oft frei im Tempus.
+- https://de.wikipedia.org/wiki/Lateinische_Grammatik (CC BY-SA 4.0, teilweise gelesen): Moduszeichen -e-/-a-,
+  -rē-, -eri-, -issē-; Optativ, Adhortativ, Jussiv; Prohibitiv nē + Konj. Perf. oder nōlī + Inf.
+- https://en.wikipedia.org/wiki/Latin_conjugation (CC BY-SA, verified): Formentabellen amem/videam/dūcam/audiam,
+  amārem, amāverim, amāvissem, amātus sim/essem; sim, possim, velim, nōlim, mālim, eam, feram.
+- https://en.wikipedia.org/wiki/Latin_tenses, https://en.wikipedia.org/wiki/Latin_syntax (CC BY-SA, nur Zusammenfassung
+  gelesen → **nicht geprüft**): Irrealis Impf. = Gegenwart, Plqpf. = Vergangenheit; Potentialis mit Verneinung nōn.
+- **Nicht geprüft / Abweichungen:** Potentialis der Vergangenheit, Deliberativ und Verben des Fürchtens in keiner
+  gelesenen deutschen Quelle belegt; Fachwort „Hortativ“ (Karte, BY) vs. „Adhortativ“ (HE, Wikipedia) – die App nimmt
+  „Hortativ“ wie die Karte und nennt „Adhortativ“ einmal. Nachzeitigkeit -ūrus sim/essem: Auftrag nennt sie allgemein,
+  Wikipedia v. a. für indirekte Fragen → Kap. 4 sagt „vor allem im indirekten Fragesatz“. Lemmalängen prüfe ich in Code
+  in Wiktionary.
+
 ### Wie Lernende üben (Muster aus lernapps-exercise-patterns, Fremdsprachen)
 
 - **Formen erkennen** (Kap. 1): Form bestimmen – `single-choice`/`multiple-choice` mit Formen derselben Art
