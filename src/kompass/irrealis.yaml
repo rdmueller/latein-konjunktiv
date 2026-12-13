@@ -24,10 +24,10 @@ blocks:
             info: "Offen lässt das der erste Satz, die offene Bedingung (Realis) im Indikativ."
           - text: Marcus ist nicht da.
             correct: true
-            info: "adesset ist Konjunktiv Imperfekt: Die Bedingung ist nicht erfüllt. Marcus ist nicht da, seine Freunde freuen sich nicht."
+            info: "adesset ist Konjunktiv Imperfekt: Die Bedingung ist nicht erfüllt. Marcus ist nicht da, seine Freunde freuen sich darum nicht."
           - text: Marcus war früher einmal da.
             correct: false
-            info: "Der Konjunktiv Imperfekt meint hier nicht die Vergangenheit, sondern jetzt."
+            info: "In der Nichtwirklichkeit (Irrealis) meint der Konjunktiv Imperfekt jetzt. Von früher spricht er hier nicht."
         explanation: "Der zweite Satz spricht von etwas, das nicht wirklich ist. Wie man das übersetzt, zeigt der Kompass."
   - type: section
     id: kompass
@@ -69,8 +69,8 @@ blocks:
           - type: text
             text: |
               Wie im Wunsch rückt das Tempus eine Stufe zurück: Der Konjunktiv **Imperfekt** meint die **Gegenwart**,
-              der Konjunktiv **Plusquamperfekt** die **Vergangenheit**. Übersetze das Imperfekt nie mit
-              „war“: *adesset* heißt „wäre da“ – jetzt. Im Deutschen hilft der Konjunktiv II: „wäre, hätte, würde“.
+              der Konjunktiv **Plusquamperfekt** die **Vergangenheit**. Im Irrealis übersetzt du den
+              Konjunktiv Imperfekt nicht mit „war“: *adesset* heißt „wäre da“ – jetzt. Im Deutschen hilft der Konjunktiv II: „wäre, hätte, würde“.
               *nisi* heißt auch hier „wenn nicht“.
   - type: section
     id: woerter
