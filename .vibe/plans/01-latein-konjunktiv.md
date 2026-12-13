@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: explore
+phase: code
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -34,8 +34,13 @@ einem späteren Inkrement – im Gliedsatz richtig ins Deutsche.
 - Konjugationsbaukasten aus #531/#535 übernehmen (MIT, gleicher Autor), neuer grüner Stein „Moduszeichen“.
 - Konjunktiv-Kompass als eigenes Bild mit vier Richtungen; jede Seite von Kap. 2 füllt eine Richtung (guess: als
   Vue-Komponente ohne Eingabe oder als SVG, Entscheidung im Plan).
-- Keine durchgehende Geschichte, keine erfundenen Figuren; Lehrsätze und Sätze frei nach antiken Stoffen,
-  gekennzeichnet (guess: Klasse 9/10, Grammatik-Explainer wie die Schwester-Apps).
+- Geschichte (Creator): Kap. 1–2 führen Livia (16) aus #535 weiter – dort Tatsachen im Indikativ, hier Wünsche,
+  Forderungen, Vermutungen; Alter, Ort und Rolle wie live in #535. Kap. 3–4 dürfen Szenen „frei nach Caesar“ nehmen.
+- Moduszeichen: sim, possim, velim, nōlim, mālim haben ‑i‑ (Regel 93, ausdrücklich nennen); eam, feram regelmäßig ‑a‑.
+- Deponentien draußen; ein Satz Hinweis auf hortative Deponentien (sequāmur, loquāmur) mit Link auf #535 (Creator).
+- Grün #2e7d32 als Raute (Creator); Kontrast auf Weiß prüfen, Legende nennt Farbe und Form.
+- Nur Fakten, die eine gelesene Quelle stützt (Creator); Potentialis der Vergangenheit und Deliberativ werden
+  zusätzlich in de.wikipedia (Potentialis, Irrealis, Optativ, Hortativ) und en.wikipedia Latin syntax belegt.
 - Nur Deutsch (Reflexionssprache), lateinische Beispiele mit Makrons.
 - Keine Audiodateien: für Latein gibt es keine Stimme (guess).
 
@@ -67,7 +72,7 @@ keiner ist bisher von einer App geübt.
 
 Die Reihenfolge im Issue folgt `requires`; kein Neuschnitt nötig. Auffällig für Kap. 3: Das „Ich kann“ von
 `abhaengige-begehrsaetze` nennt auch Verben des Fürchtens (timeō nē = „dass“, nē nōn/ut = „dass nicht“); der Auftrag
-nennt nur Bitten/Fordern. Kap. 3 nimmt die Verben des Fürchtens deshalb mit auf.
+nennt nur Bitten/Fordern. Kap. 3 nimmt die Verben des Fürchtens deshalb mit auf (Creator: ja; timeō, nē … = „dass“; ut/nē nōn … = „dass nicht“; Falle nē = „dass“ eigens melden).
 
 ### Quellen (geöffnet am 2026-12-13; Fakten übernommen, keine Sätze)
 
@@ -107,8 +112,8 @@ nennt nur Bitten/Fordern. Kap. 3 nimmt die Verben des Fürchtens deshalb mit auf
 Kapitel `moduszeichen` „Das Moduszeichen“ – der grüne Stein:
 
 1. `das-brauchst-du` – recap: passiv-praesensstamm, passiv-perfektstamm, infinitiv-praesens, infinitiv-perfekt.
-2. `konjunktiv-praesens` – -e-/-a-, Passiv (laudētur, regātur), eigene Formen sim, possim, velim, nōlim, mālim, eam,
-   feram; Fallen regam/audiam/capiam (Futur I = Konj.), regēs ↔ regās, monēs ↔ laudēs. Was „Konjunktiv“ heißt, nur
+2. `konjunktiv-praesens` – -e-/-a-, Passiv (laudētur, regātur), Ausnahmen mit ‑i‑: sim, possim, velim, nōlim, mālim;
+   eam, feram regelmäßig; Fallen regam/audiam/capiam (Futur I = Konj.), regēs ↔ regās, monēs ↔ laudēs. Was „Konjunktiv“ heißt, nur
    als Ausblick (Bedeutung → Kap. 2).
 3. `konjunktiv-imperfekt` – Infinitiv Präsens + Endung (‑rē‑): laudārem, essem, possem, vellem, īrem, ferrem;
    laudārētur. Falle: laudāre (Infinitiv) ↔ laudārem.
@@ -157,6 +162,7 @@ Passivendungen und PPP (#535), Satzarten und Bedingungssätze (#532), deutscher 
 
 ### Umfang
 
+- Deponentien: draußen; ein Satz mit Link auf #535 bei hortativen Formen (sequāmur, loquāmur).
 - Drin: alle vier Konjunktiv-Tempora Aktiv und Passiv der a-, e-, i-, konsonantischen und gemischten Konjugation,
   dazu esse, posse, velle, nōlle, mālle, īre, ferre; Konjunktiv im Hauptsatz (vier Kompass-Richtungen).
 - Später (Inkrement): Gliedsätze im Konjunktiv bis zur Oratio obliqua.
@@ -225,9 +231,10 @@ Passivendungen und PPP (#535), Satzarten und Bedingungssätze (#532), deutscher 
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Recherche und Plan: ja, mit diesen Punkten. Geschichte: Kap. 1–2 mit Livia (16) aus #535 weiterführen. Suchwörter: deine Liste plus Konjunktiv Präsens, Konjunktiv Imperfekt, Prohibitiv, Deliberativ, Latein 9. Klasse.
 
 ### Answers
 
@@ -251,7 +258,7 @@ Passivendungen und PPP (#535), Satzarten und Bedingungssätze (#532), deutscher 
 - Terms: „Begriffe der Schwester-Apps übernehmen … Konjugationsbaukasten von #531: Stein, Stamm, Perfektstamm,
   Bindevokal, Tempuszeichen, Personalendung; #535: eigene Form für die Passiv-Endung, PPP.“ Neu: „Moduszeichen“,
   „Konjunktiv-Kompass“ (Wille, Wunsch, Möglichkeit, Nichtwirklichkeit), „Consecutio-Tabelle“.
-- Finding the app: (guess) Konjunktiv Latein, Moduszeichen, Hortativ, Optativ, Potentialis, Irrealis, Finalsatz,
+- Finding the app: „deine Liste plus ‚Konjunktiv Präsens‘, ‚Konjunktiv Imperfekt‘, ‚Prohibitiv‘, ‚Deliberativ‘, ‚Latein 9. Klasse‘“ – Liste: Konjunktiv Latein, Moduszeichen, Hortativ, Optativ, Potentialis, Irrealis, Finalsatz,
   cum mit Konjunktiv, consecutio temporum, oratio obliqua.
 
 ## Plan
@@ -263,20 +270,21 @@ Passivendungen und PPP (#535), Satzarten und Bedingungssätze (#532), deutscher 
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Recherche und Plan: ja, mit diesen Punkten. … Danach: Go für Code mit der Musterseite (Konjunktiv Präsens).
 
 ### Content method
 
@@ -315,7 +323,7 @@ Stellenangabe und Textausgabe, Übersetzung eigen.
 **Seiten (Einstieg · Wechsel · Belohnung · Szene)**
 1. das-brauchst-du (Kap. 1): Wiederholung, keine Szene, ≤ 2 Selbsttests.
 2. konjunktiv-praesens: Einstieg Satzpaar Ind./Konj. „welcher Stein ist neu?“ · Bild → Tabelle → zerlegen → schreiben ·
-   „Du erkennst den grünen Stein“ · Szene: ein Feldherr plant (frei nach Caesar).
+   „Du erkennst den grünen Stein“ · Szene: Livia (16) – neben Tatsachen kommen auf ihre Tafel jetzt Wünsche und Forderungen.
 3. konjunktiv-imperfekt: Einstieg „aus welchem Teil ist laudārem gebaut?“ (Inf. bekannt) · Bild → bauen → Tabelle ·
    eigene Formen essem/possem · Szene weiter.
 4. konjunktiv-perfekt: Einstieg Futur II vs. Konj. Perf. nebeneinander, „wo unterscheiden sie sich?“ · Bild → Fallen ·
@@ -324,7 +332,7 @@ Stellenangabe und Textausgabe, Übersetzung eigen.
    alle vier grünen Steine.
 6. das-brauchst-du (Kap. 2): Wiederholung Satzarten, Realis.
 7. aufforderung-im-konjunktiv: Einstieg Satz mit Konj. → „Befehl oder Aussage?“ · Kompass (Wille) · Person → Muster ·
-   Szene: eine Rede vor der Schlacht (frei nach antikem Stoff).
+   Szene: Livia, Forderungen auf der Tafel.
 8. wunschsaetze: Einstieg zwei utinam-Sätze, Tempus vergleichen · Kompass (Wunsch) · erfüllbar/unerfüllbar.
 9. potentialis-und-deliberativ: Einstieg „Quid faciam?“ – Frage nach Fakt oder nach dem Sollen? · Kompass
    (Möglichkeit).
@@ -352,12 +360,20 @@ Stellenangabe und Textausgabe, Übersetzung eigen.
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Baukasten aus latein-passiv übernehmen (steine.yaml mit grünem Stein modus, scripts/baukasten.ts, Baukasten.vue mit Test), Kompass-Script und kompass.yaml anlegen; Musterseite moduszeichen/konjunktiv-praesens mit Wiederholungsseite moduszeichen/das-brauchst-du bauen – zeigt Einstieg, Baukasten-Bild Indikativ über Konjunktiv, Fallen, Wörter, mind. 4 Übungen
+<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Seite moduszeichen/konjunktiv-imperfekt – zeigt Konj. Impf. aus Infinitiv + Endung, Aktiv und Passiv, eigene Formen
+- [ ] Seite moduszeichen/konjunktiv-perfekt – zeigt -eri- und PPP + sim, Falle Futur II
+- [ ] Seite moduszeichen/konjunktiv-plusquamperfekt – zeigt -issē- und PPP + essem, Umbauen in allen Tempora, Rückblick Baukasten
+- [ ] Kapitel kompass – Wiederholungsseite kompass/das-brauchst-du und Seite kompass/aufforderung-im-konjunktiv mit Kompass Richtung Wille
+- [ ] Seite kompass/wunschsaetze – zeigt utinam, erfüllbar und unerfüllbar, Kompass Richtung Wunsch
+- [ ] Seite kompass/potentialis-und-deliberativ – zeigt Potentialis und Deliberativ, Kompass Richtung Möglichkeit
+- [ ] Seite kompass/irrealis – zeigt Irrealis mit Tempusverschiebung auf dem Satzbild, voller Kompass im Rückblick; consecutio.yaml für Kap. 3–4 anlegen
+<!-- tasks: pages (7 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
