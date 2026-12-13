@@ -151,3 +151,17 @@ Taken over from the content guide of latein-passiv (same Baukasten, same author)
   „Achte auf die Akzente“).
 - No claim of completeness without a source („vier wichtige“, not „die vier“).
 - Each figure (Livia, Marcus) has one role; another person in a sentence has another name.
+
+From the checks of this app (page `konjunktiv-praesens`):
+
+- „Futur I = Konj. Präs. in der 1. Sg.“ only for the consonantal, i- and mixed conjugation (and ferre: feram); never
+  general (subject check 1.1).
+- Every Latin word on a page has its meaning there (velle, nōlle, mālle, posse, capere) (subject check 1.1).
+- The opening task names exactly as many notes/items as it shows (learner check 1.1).
+- The figure shows every conjugation an exercise asks (mixed: capi|a|t) and the 1. Sg. ‑m (learner check 1.1).
+- Short or long Moduszeichen: say the rule (short before final ‑m, ‑r, ‑t and before ‑nt) (learner check 1.1).
+- `zerlegen` tasks say that the stones are grey on purpose (learner check 1.1).
+- Every writing item has a mistake for the unchanged form, and true-false is not used for „kann … sein“ questions
+  (guessable); use multiple-choice „Welche Formen können … sein?“ (both checks 1.1).
+- Keep tasks and messages under 350 words per page: short `info`, one-sentence `explanation`, 3–4 items per
+  writing task (lernapps check).

@@ -8,14 +8,16 @@ recap:
 blocks:
   - type: text
     text: |
-      Der Konjunktiv baut auf Formen auf, die du schon kennst. Kannst du das schon?
+      Der Konjunktiv baut auf Formen auf, die du schon kennst: auf den Konjugationen mit ihren Lernformen und auf
+      dem [Konjugationsbaukasten](https://rdmueller.github.io/latein-konjugation/). Außerdem brauchst du diese vier
+      Dinge. Kannst du das schon?
 
       - **Passiv im Präsensstamm:** Ich kann das Passiv im Präsens, Imperfekt und Futur I an den Passivendungen
         erkennen und bilden.
       - **Passiv im Perfektstamm:** Ich kann Perfekt, Plusquamperfekt und Futur II Passiv aus PPP und esse bilden
         und erkennen.
       - **Infinitiv Präsens Aktiv:** Ich kann den Infinitiv Präsens Aktiv bilden und erkennen.
-      - **Infinitiv Perfekt Aktiv:** Ich kann den Infinitiv Perfekt Aktiv wie vocavisse bilden und erkennen.
+      - **Infinitiv Perfekt Aktiv:** Ich kann den Infinitiv Perfekt Aktiv wie vocāvisse bilden und erkennen.
   - type: table
     caption: Die Passivendungen
     header: [Person, Passivendung]
@@ -39,14 +41,14 @@ blocks:
   - type: self-test
     question: Welche Form ist Passiv?
     options:
-      - text: amātur
+      - text: amābis
+        correct: false
+        info: "amābis ist Futur I Aktiv: „du wirst lieben“. ‑bi‑ ist das Tempuszeichen."
+      - text: amāris
         correct: true
-        info: Die Endung ‑tur ist eine Passivendung. amātur heißt „er wird geliebt“.
-      - text: amāvit
+        info: "‑ris ist die Passivendung der 2. Person Singular: amāris heißt „du wirst geliebt“."
+      - text: amāvistī
         correct: false
-        info: "amāvit ist Perfekt Aktiv: „er hat geliebt“. ‑it ist eine Personalendung des Perfekts."
-      - text: amāre
-        correct: false
-        info: amāre ist der Infinitiv Präsens Aktiv „lieben“.
+        info: "amāvistī ist Perfekt Aktiv: „du hast geliebt“."
     right: Gut, die Passivendungen sitzen.
     wrong: "Schau dir die Tabelle der Passivendungen noch einmal an."

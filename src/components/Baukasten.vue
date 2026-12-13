@@ -306,7 +306,7 @@ function toggle(index: number): void {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-width: 1.375rem;
+  min-width: 1.5rem;
   min-height: 2.75rem;
   padding: 0;
 }

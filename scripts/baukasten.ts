@@ -234,7 +234,7 @@ function vergleich(
   kinds: string[],
   svgTitle: string,
 ): string {
-  const col = Math.round(width / 2);
+  const col = Math.round(width / 2) + 5;
   let b = text(16, 40, title, 28, 700);
   b += text(16, 80, spalten[0], 24, 700) + text(col, 80, spalten[1], 24, 700);
   let y = 100;
@@ -266,8 +266,8 @@ function vergleich(
 const figures: Record<string, () => string> = {
   "baukasten-konjunktiv-praesens": () =>
     vergleich(
-      600,
-      "Ein grüner Stein vor der Endung",
+      530,
+      "Indikativ und Konjunktiv",
       ["Indikativ", "Konjunktiv"],
       [
         {
@@ -295,6 +295,18 @@ const figures: Record<string, () => string> = {
           deRechts: "er soll hören",
         },
         {
+          links: [[s("stamm", "capi"), s("endung", "t")]],
+          rechts: [[s("stamm", "capi"), s("modus", "a"), s("endung", "t")]],
+          deLinks: "er fasst",
+          deRechts: "er soll fassen",
+        },
+        {
+          links: [[s("stamm", "laud"), s("endung", "ō")]],
+          rechts: [[s("stamm", "laud"), s("modus", "e"), s("endung", "m")]],
+          deLinks: "ich lobe",
+          deRechts: "ich soll loben",
+        },
+        {
           links: [[s("stamm", "laudā"), s("passiv-endung", "tur")]],
           rechts: [[s("stamm", "laud"), s("modus", "ē"), s("passiv-endung", "tur")]],
           deLinks: "er wird gelobt",
@@ -302,7 +314,7 @@ const figures: Record<string, () => string> = {
         },
       ],
       ["stamm", "bindevokal", "modus", "endung", "passiv-endung"],
-      "Indikativ und Konjunktiv Präsens von laudāre, monēre, regere und audīre aus Steinen: Im Konjunktiv steht ein grünes Moduszeichen vor der Endung.",
+      "Indikativ und Konjunktiv Präsens von laudāre, monēre, regere, audīre und capere aus Steinen: Im Konjunktiv steht ein grünes Moduszeichen vor der Endung.",
     ),
 };
 
